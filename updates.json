@@ -1,16 +1,17 @@
 {
-  "versionCode": 6,
-  "versionName": "1.4.1",
-  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.4.1.apk",
-  "sha256": "7966137a1c4a329945154053e76f4cc9422668dfdf2d3721d63c0b65946ba8c5",
-  "size": 18972960,
+  "versionCode": 7,
+  "versionName": "1.4.2",
+  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.4.2.apk",
+  "sha256": "5465e19ed81fb447421f86e9330769b4160a5023375da53cf8cd7ca9f4356f67",
+  "size": 20676319,
   "minSupportedVersion": "1.0.0",
   "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
   "publishedAt": "2026-12-05",
   "changelog": [
-    "修复批改失败：AI 把请求字段原样回显、data 为空——现把每个任务的精确输出结构写进系统提示词（teacher-4），模型不再照抄请求",
-    "新增一次纠错重试：模型回显请求时，自动把错误响应贴回并要求按 data 结构重做",
-    "（含 v1.4.0）检查更新绕过 raw 的 5 分钟 CDN 缓存，刚发版即可读到最新清单",
-    "（含 v1.4.0）\"我的\"页版本号改为读取真实安装版本；有新版才显示\"下载并安装\""
+    "移除阅读/听力页的语音复述标题与麦克风按钮，只保留纯文字输入",
+    "文本长度动态调整：CEFR/JLPT 六档初始范围（英按词/日按字符），听力按独立听力轴取阅读的50-70%；支持手动选短/中/长；长度与难度作为两个独立参数",
+    "连续准确才增篇幅、理解困难先降词汇句式不缩短、不同时大幅提高长度/词汇/语法；提示显示等级参考（标注非认证）",
+    "语音升级：优先微软神经网络语音（英语Aria/日语Nanami），失败/离线自动降级 Google TTS，缺语音包给出安装引导",
+    "AI出题注入权威素材风格依据（英British Council/VOA/StoryWeaver，日IRODORI/Tadoku/NHK），原创改写不照抄；个人学习非商用"
   ]
 }
