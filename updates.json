@@ -1,17 +1,16 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3.0",
-  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.3.0.apk",
-  "sha256": "ef84849a684226e2611a229ed033e0dd8702ffdbcca7621899c1d598dc881552",
-  "size": 19187053,
+  "versionCode": 5,
+  "versionName": "1.4.0",
+  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.4.0.apk",
+  "sha256": "f52c82dbe6844b82f5e2bebe08f88445068577d0634d06cb19eb474260c3c3a8",
+  "size": 18972964,
   "minSupportedVersion": "1.0.0",
   "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
   "publishedAt": "2026-12-05",
   "changelog": [
-    "加入中文语音复述 ASR：阅读/听力可语音作答，转写可编辑确认；引擎无置信度时按不确定处理，不算语言错误",
-    "出题→独立审核双角色流水线：同一 AI 分别调用，审核老师不看命题/答案独立复查，程序终审合格才发布",
-    "权威标准 + 词典依据：英语 CEFR / 日语 JLPT 只作难度参考；词义/搭配/日语读音以词典依据为准",
-    "螺旋复现：偏差表达入队，下一篇新情境自然复用；采用认可的讲解风格（先肯定、讲透偏差、融入下一篇）",
-    "修复：AI 返回 error 空对象被误判非法导致无法结算（API 实际生效）"
+    "修复检查更新：绕过 GitHub raw 的 5 分钟 CDN 缓存，刚发版也能立刻读到最新清单（之前误报\"已是最新1.2.0\"的根因）",
+    "修复按钮逻辑：只有真正发现新版本才显示\"下载并安装\"，已是最新时只显示\"知道了\"",
+    "修复\"我的\"页左下角版本号：改为读取真实安装版本，不再写死 v1.1.0/build 2",
+    "更新提示同时显示版本代码，便于确认是否真正升级"
   ]
 }
