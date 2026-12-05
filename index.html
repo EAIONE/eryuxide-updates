@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>二语习得 · 下载与更新</title>
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<style>
+  :root{
+    --blue:#3BB4F0; --blue-d:#1B7FC4; --ink:#14364d; --muted:#5b7183;
+    --bg:#f2faff; --card:#ffffff; --line:#dcecf6; --ok:#34C759; --warn:#FF9F0A;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+  .wrap{max-width:720px;margin:0 auto;padding:32px 20px 60px}
+  header{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+  .logo{width:52px;height:52px;border-radius:16px;background:var(--blue);display:flex;align-items:center;justify-content:center;color:#fff;font-size:24px;font-weight:700;box-shadow:0 4px 0 var(--blue-d)}
+  h1{font-size:22px;font-weight:800}
+  header p{font-size:13px;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;margin-bottom:18px;box-shadow:0 4px 16px rgba(27,127,196,.06)}
+  .tag{display:inline-block;background:#e5f5ff;color:var(--blue-d);font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px;margin-bottom:12px}
+  .ver{font-size:30px;font-weight:800;letter-spacing:.5px}
+  .ver small{font-size:14px;color:var(--muted);font-weight:500}
+  .meta{display:flex;flex-wrap:wrap;gap:18px;margin:14px 0 20px;font-size:13px;color:var(--muted)}
+  .meta b{color:var(--ink);font-weight:600}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--blue);color:#fff;font-size:15px;font-weight:700;text-decoration:none;padding:13px 26px;border-radius:14px;box-shadow:0 4px 0 var(--blue-d);transition:transform .08s}
+  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--blue-d)}
+  .btn.disabled{background:#b9c7d1;box-shadow:0 4px 0 #9aaab6;pointer-events:none}
+  .btn.small{font-size:13px;padding:9px 18px}
+  h2{font-size:16px;font-weight:800;margin-bottom:12px}
+  .log{list-style:none}
+  .log li{padding:10px 0;border-bottom:1px dashed var(--line);font-size:14px}
+  .log li:last-child{border-bottom:0}
+  .log .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--blue);margin-right:9px}
+  .safe{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--muted);margin-top:6px}
+  .safe .ic{flex:none;width:22px;height:22px;border-radius:7px;background:#e5f5ff;color:var(--blue-d);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px}
+  code{font-family:ui-monospace,Consolas,monospace;background:#eef5fa;padding:2px 6px;border-radius:6px;font-size:12px;word-break:break-all}
+  .note{font-size:12px;color:var(--muted);margin-top:14px}
+  footer{text-align:center;font-size:12px;color:#93a8b8;margin-top:26px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">语</div>
+    <div>
+      <h1>二语习得</h1>
+      <p>在真实语境里，学会一门语言</p>
+    </div>
+  </header>
+
+  <section class="card">
+    <span class="tag">最新版本</span>
+    <div class="ver" id="verName">1.0.0 <small id="verCode">versionCode 1</small></div>
+    <div class="meta">
+      <span>大小 <b id="apkSize">待打包</b></span>
+      <span>发布 <b id="pubDate">2026-12-05</b></span>
+      <span>最低支持 <b id="minVer">1.0.0</b></span>
+    </div>
+    <a class="btn" id="dlBtn" href="https://github.com/EAIONE/eryuxide-updates">下载 APK</a>
+    <div class="safe">
+      <span class="ic">✓</span>
+      <span>安装后可在「我的」里检查更新。更新包经 SHA-256 与签名指纹双重校验，非官方包会被拒绝安装。</span>
+    </div>
+    <p class="note">校验指纹 <code id="fp">发布证书指纹待生成</code></p>
+  </section>
+
+  <section class="card">
+    <h2>更新日志</h2>
+    <ul class="log" id="logList">
+      <li><span class="dot"></span>首个版本：阅读与听力训练闭环、错词本、金币与水族养成</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>关于应用内更新</h2>
+    <div class="safe"><span class="ic">1</span><span>App 读取更新仓库的 <code>updates.json</code>（GitHub 公开仓库），比对版本号。</span></div>
+    <div class="safe"><span class="ic">2</span><span>有新版时提示下载，下载完成后校验摘要与签名指纹。</span></div>
+    <div class="safe"><span class="ic">3</span><span>校验通过才发起安装，需要你确认系统的安装权限；失败则保留旧版本。</span></div>
+  </section>
+
+  <footer>二语习得 · 用户自配 DeepSeek API · 本地存储</footer>
+</div>
+
+<script>
+  var FALLBACK = {
+    versionName:"1.0.0", versionCode:1, apkSize:"待打包", publishedAt:"2026-12-05",
+    minSupportedVersion:"1.0.0", signatureFingerprint:"发布证书指纹待生成",
+    changelog:["首个版本：阅读与听力训练闭环、错词本、金币与水族养成"]
+  };
+  function render(d){
+    document.getElementById("verName").firstChild.nodeValue = d.versionName+" ";
+    document.getElementById("verCode").textContent = "versionCode "+d.versionCode;
+    document.getElementById("apkSize").textContent = d.apkSize || "待打包";
+    document.getElementById("pubDate").textContent = d.publishedAt || "—";
+    document.getElementById("minVer").textContent = d.minSupportedVersion || "—";
+    document.getElementById("fp").textContent = d.signatureFingerprint || "发布证书指纹待生成";
+    var ul = document.getElementById("logList"); ul.innerHTML="";
+    (d.changelog||[]).forEach(function(x){
+      var li=document.createElement("li"); li.innerHTML='<span class="dot"></span>'+x; ul.appendChild(li);
+    });
+    if(d.apkUrl){ document.getElementById("dlBtn").href=d.apkUrl; }
+  }
+  fetch("updates.json",{cache:"no-store"}).then(function(r){return r.json()}).then(render).catch(function(){render(FALLBACK)});
+</script>
+</body>
+</html>
