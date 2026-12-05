@@ -1,16 +1,17 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
-  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.2.0.apk",
-  "sha256": "7f7ddadaa1eb34106a4660e069f952a4fbc458831ab46e011fc2776ada8a8cda",
-  "size": 18956476,
+  "versionCode": 4,
+  "versionName": "1.3.0",
+  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.3.0.apk",
+  "sha256": "ef84849a684226e2611a229ed033e0dd8702ffdbcca7621899c1d598dc881552",
+  "size": 19187053,
   "minSupportedVersion": "1.0.0",
   "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
   "publishedAt": "2026-12-05",
   "changelog": [
-    "按 AI 教学行为规范实现：四轴独立能力档案与证据门控",
-    "阅读/听力接真实 DeepSeek 评分，不确定零数值影响",
-    "错词权重/掌握度/复习调度与专项训练落地",
-    "金币幂等账本、日上限、能力检测、学习记录与数据导出"
+    "加入中文语音复述 ASR：阅读/听力可语音作答，转写可编辑确认；引擎无置信度时按不确定处理，不算语言错误",
+    "出题→独立审核双角色流水线：同一 AI 分别调用，审核老师不看命题/答案独立复查，程序终审合格才发布",
+    "权威标准 + 词典依据：英语 CEFR / 日语 JLPT 只作难度参考；词义/搭配/日语读音以词典依据为准",
+    "螺旋复现：偏差表达入队，下一篇新情境自然复用；采用认可的讲解风格（先肯定、讲透偏差、融入下一篇）",
+    "修复：AI 返回 error 空对象被误判非法导致无法结算（API 实际生效）"
   ]
 }
