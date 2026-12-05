@@ -1,17 +1,14 @@
 {
-  "versionCode": 8,
-  "versionName": "1.5.0",
-  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.5.0.apk",
-  "sha256": "0e257397ba2a0019951dbe23a2aa1c2ac76cc1271a8d090aaf4008e8eb1c05d0",
+  "versionCode": 9,
+  "versionName": "1.5.1",
+  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.5.1.apk",
+  "sha256": "721df3145a94473587c730862a100148fd059f95502ad65b8c34ad56b998f76c",
   "size": 19839435,
   "minSupportedVersion": "1.0.0",
   "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
   "publishedAt": "2026-12-05",
   "changelog": [
-    "分级词汇库（真实开放数据）：英语 CEFR-J v1.5 + Octanove C1/C2（8653词，A1-C2），日语 OpenJLPT（7695词，N5-N1，CC BY-SA4.0）；注明来源，个人非商用",
-    "本地难度校验：分词+词形还原+等级占比+句长+目标错词命中+篇幅，超标返回具体原因，程序判定不采信AI自报",
-    "分级重试机制：网络/内容分别计数+总请求上限；首次带具体错误改、再次重生成全文、第三次降复杂度；全程日志、支持取消",
-    "校验通过前不发布（不落库/不发金币/不调权重），耗尽降级本地已校验素材；全部阈值参数化不硬编码",
-    "（含 v1.4.2）文本长度六档、听力50-70%、手动短中长；微软神经语音优先+Google TTS降级；移除ASR麦克风按钮"
+    "修复检查更新反复读到旧清单（一直显示1.4.2）：根因是 raw 的 CDN 缓存 key 忽略 query 参数，?_t=时间戳破缓存无效。改用 GitHub Contents API 读清单（不受该缓存影响），API 失败才降级 raw",
+    "落后任意多个版本都能一次跳到最新版，无需逐个升级"
   ]
 }
