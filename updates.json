@@ -1,14 +1,15 @@
 {
-  "versionCode": 9,
-  "versionName": "1.5.1",
-  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.5.1.apk",
-  "sha256": "721df3145a94473587c730862a100148fd059f95502ad65b8c34ad56b998f76c",
-  "size": 19839435,
+  "versionCode": 10,
+  "versionName": "1.5.2",
+  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.5.2.apk",
+  "sha256": "5afe61899c121e0d994e485ecfadbca4312cf2ab02ef4aa750ec34fca569075d",
+  "size": 19937739,
   "minSupportedVersion": "1.0.0",
   "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
   "publishedAt": "2026-12-05",
   "changelog": [
-    "修复检查更新反复读到旧清单（一直显示1.4.2）：根因是 raw 的 CDN 缓存 key 忽略 query 参数，?_t=时间戳破缓存无效。改用 GitHub Contents API 读清单（不受该缓存影响），API 失败才降级 raw",
-    "落后任意多个版本都能一次跳到最新版，无需逐个升级"
+    "能力检测重做：四轴独立题库（英日×阅读听力），阅读含填空/选择，听力只播放音频不显示原文",
+    "每题可跳过，跳过不计分不写档案；每轴8题后按答对情况写粗测 theta（30起步、步长8）",
+    "新增客观回归门禁脚本 tools/anchor_regression.py：冻结基线一致性回归 + 日语读音客观校验，改提示词/换模型后重跑，低于85%不发版"
   ]
 }
