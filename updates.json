@@ -1,0 +1,13 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.0.0.apk",
+  "sha256": "PLACEHOLDER_64位十六进制_SHA256",
+  "size": 0,
+  "minSupportedVersion": "1.0.0",
+  "signatureFingerprint": "PLACEHOLDER_发布证书SHA256指纹",
+  "publishedAt": "2026-12-05",
+  "changelog": [
+    "首个版本：阅读与听力训练闭环、错词本、金币与水族养成"
+  ]
+}
