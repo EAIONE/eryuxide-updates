@@ -1,13 +1,16 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.0.0.apk",
-  "sha256": "PLACEHOLDER_64位十六进制_SHA256",
-  "size": 0,
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.1.0.apk",
+  "sha256": "7825b1f7e54cf9d87be06b568fec19d25838c6c72e87b804677f9897f79adde3",
+  "size": 18858172,
   "minSupportedVersion": "1.0.0",
-  "signatureFingerprint": "PLACEHOLDER_发布证书SHA256指纹",
+  "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
   "publishedAt": "2026-12-05",
   "changelog": [
-    "首个版本：阅读与听力训练闭环、错词本、金币与水族养成"
+    "错词本格子紧凑重做，点开词条看权威释义与发音",
+    "听力页原文默认隐藏，支持变速播放与重播",
+    "英文用 CEFR / 日文用 JLPT 官方能力等级",
+    "接通应用内更新：检查、下载、SHA-256 与签名校验"
   ]
 }
