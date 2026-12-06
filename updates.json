@@ -1,19 +1,15 @@
 {
- "versionCode": 30,
- "versionName": "1.10.2",
- "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.2.apk",
- "size": 33140720,
- "sha256": "858dfa43d9b28f9dd6426797b7a98dea621e0f33ecdd7384a962012ceeac33ad",
+ "versionCode": 32,
+ "versionName": "1.10.4",
+ "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.4.apk",
+ "size": 31800937,
+ "sha256": "54f458b1b3084b729e926cb1a6c60f0ecd136d4f7cd5f446e12bb46cbbfdc9c2",
  "minSupportedVersion": "1.5.0",
  "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
- "publishedAt": "2026-12-06T23:08:00+08:00",
+ "publishedAt": "2026-12-06T23:20:00+08:00",
  "changelog": [
-  "语音改成边合成边播放：不再等整段音频合成完才出声，可用片段一到就开始读",
-  "网络慢时最多等两三秒，还没出音就先用手机自带的语音读出来，同时在后台把在线语音备好，再点一次就是原声秒播",
-  "进入阅读页会自动把每一句的读音提前备好，点哪句都是即点即读",
-  "在线语音连续失败会自动暂停一段时间，不再让你反复空等；网络恢复后自动重新启用",
-  "新增语音来源选择：微软语音（免费、可调速）或 DeepSeek 语音（国内节点，需要填 Key），在设置里切换",
-  "超过半秒还没出声会显示「语音准备中」，不用再靠反复点判断有没有反应",
-  "修复：听力长文章原来会把慢速、正常、快速三档各合成一遍，互相排队，导致点播放要等很久"
+  "主页新增「今日任务」框：四条任务一眼看到做到哪、完成没有，做完的直接打勾",
+  "点这个任务框可以看全部任务，每条写清奖励和当前进度",
+  "错词本现在点单词本身就会朗读，不用再找右边的小喇叭"
  ]
 }
