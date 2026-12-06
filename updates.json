@@ -1,16 +1,16 @@
 {
- "versionCode": 23,
- "versionName": "1.8.0",
- "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.8.0.apk",
- "size": 32332367,
- "sha256": "f7de39901e8007c8d306a5d9dcc292d37d3291fb5e3075660310155466a8194a",
+ "versionCode": 24,
+ "versionName": "1.8.1",
+ "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.8.1.apk",
+ "size": 31340928,
+ "sha256": "3546d4886c5d262bba39c909deca748592b0e5de2bb067ff97937b946a55026f",
  "minSupportedVersion": "1.0.0",
  "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
  "publishedAt": "2026-12-06",
  "changelog": [
-  "专项训练改成「读句子」：围绕这个词给 3 个不同场景的句子，读懂就往下走，没读懂当场看译文——不再反复点听发音、不再有阶段 5/5",
-  "训练页和错词详情不再显示 W/M 这类内部数字，换成「比较熟了 · 今天练过」这种人话",
-  "句子优先用你自己做过的原句；不够时按这个词生成新句子（需在「我的」里填 AI Key），生成过就缓存，同一个词不再重复生成",
-  "（含 1.7.0）检测结果显示 CEFR / JLPT 等级并细分，重测按当前水平现场换题"
+  "评估反馈不再把整句标成错的：只有真正读错的词、搭配才标色，句子里读对的词保持原样",
+  "模型只给了整句判定时，改为句尾标记，并写明「这一句整体意思没对上，不是每个词都错了」",
+  "顶部说明补上「没标出来的词就是你读对的部分」，一眼分得清哪些对、哪些不对",
+  "（含 1.8.0）专项训练改成读句子：围绕目标词给 3 个不同场景的句子，读懂往下走"
  ]
 }
