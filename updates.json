@@ -1,15 +1,15 @@
 {
- "versionCode": 32,
- "versionName": "1.10.4",
- "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.4.apk",
+ "versionCode": 33,
+ "versionName": "1.10.5",
+ "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.5.apk",
  "size": 31800937,
- "sha256": "54f458b1b3084b729e926cb1a6c60f0ecd136d4f7cd5f446e12bb46cbbfdc9c2",
+ "sha256": "b4b1286477ec3a93fe5877998eefaf7c62693a38d7b1c8cdbcdfe764cd6dab46",
  "minSupportedVersion": "1.5.0",
  "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
- "publishedAt": "2026-12-06T23:20:00+08:00",
+ "publishedAt": "2026-12-06T23:30:12+08:00",
  "changelog": [
-  "主页新增「今日任务」框：四条任务一眼看到做到哪、完成没有，做完的直接打勾",
-  "点这个任务框可以看全部任务，每条写清奖励和当前进度",
-  "错词本现在点单词本身就会朗读，不用再找右边的小喇叭"
+  "首页「今日任务」改成一眼看进度：显示已完成几个，点「全部」能看到四条任务的明细",
+  "任务明细页每条写清做什么、奖励多少、做到哪一步；完成的直接标「已完成 · 奖励已到账」",
+  "每天 0 点自动重置，完成后奖励自动到账，不用手动领取"
  ]
 }
