@@ -1,16 +1,15 @@
 {
- "versionCode": 34,
- "versionName": "1.10.6",
- "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.6.apk",
- "size": 31833705,
- "sha256": "7df26a105d991dfc24bb63ad1a1188a938902639035392f37a31989f9a804cce",
+ "versionCode": 35,
+ "versionName": "1.10.7",
+ "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.7.apk",
+ "size": 33303855,
+ "sha256": "c4c3858177c80ab9d6d727dc79020dccf612df8ccca3fe61ba18cc6a2438c0ae",
  "minSupportedVersion": "1.5.0",
  "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
- "publishedAt": "2026-12-06T23:42:24+08:00",
+ "publishedAt": "2026-12-06T23:51:40+08:00",
  "changelog": [
-  "语音修好了：以前网速慢的时候，系统会把「慢」当成「失败」把整条语音通道关掉 5 分钟，于是点了完全没声音；现在慢只是多等一会儿，不会再被关掉",
-  "DeepSeek 音源合成失败会自动改用微软音源，不会再出现「点了就是没声音、也不告诉你为什么」",
-  "坏掉的语音缓存会自动清掉并重新生成，不用卸载重装 App",
-  "后台正在准备下一篇时点播放，会明确提示「稍等一下」，不再毫无反应"
+  "「有些词明明不在错词本里却标紫」修好了：以前从错词本移除的词只是被隐藏、正文照样标紫；现在移除了就不再标紫，正文里紫的每个词都能在错词本找到",
+  "「整句没读懂」改成只垫一层浅色底，不再把整句染成紫字，和错词本的词一眼分得开",
+  "错词本里的词进正文时仍保留紫字，按错了多少次、该不该复习都由错词本那边管"
  ]
 }
