@@ -1,16 +1,16 @@
 {
- "versionCode": 24,
- "versionName": "1.8.1",
- "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.8.1.apk",
- "size": 31340928,
- "sha256": "3546d4886c5d262bba39c909deca748592b0e5de2bb067ff97937b946a55026f",
- "minSupportedVersion": "1.0.0",
+ "versionCode": 25,
+ "versionName": "1.9.0",
+ "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.9.0.apk",
+ "size": 32444552,
+ "sha256": "69de7597630a53046f4a255d9a171a4900207d954981989f4eca9d12865deef7",
+ "minSupportedVersion": "1.5.0",
  "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
  "publishedAt": "2026-12-06",
  "changelog": [
-  "评估反馈不再把整句标成错的：只有真正读错的词、搭配才标色，句子里读对的词保持原样",
-  "模型只给了整句判定时，改为句尾标记，并写明「这一句整体意思没对上，不是每个词都错了」",
-  "顶部说明补上「没标出来的词就是你读对的部分」，一眼分得清哪些对、哪些不对",
-  "（含 1.8.0）专项训练改成读句子：围绕目标词给 3 个不同场景的句子，读懂往下走"
+  "评估改成逐句判断：每句单独判核心语义，整句红＝这句核心意思错、红字＝局部错、橙＝漏读、蓝虚线＝待确认、没标＝读对；整句红优先于局部标色",
+  "评分拆成「语义准确率」和「信息覆盖率」两项，全部由程序按固定公式算（语义 65%＋覆盖 35%，核心语义错总分封顶 60%），AI 不再自己给分",
+  "原文与参考译文逐句排列；点标色处弹出正确含义、我的理解、具体偏差、相关知识点；没有把握的只进待验证库，换语境再验，不直接判错",
+  "缺句或「整句判错但命题全对」这类矛盾会自动重评一次，仍不一致就按证据不足处理、不罚用户（含 1.8.1 的整句不连坐修复）"
  ]
 }
