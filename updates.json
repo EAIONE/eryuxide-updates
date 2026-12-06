@@ -1,15 +1,16 @@
 {
- "versionCode": 33,
- "versionName": "1.10.5",
- "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.5.apk",
- "size": 31800937,
- "sha256": "b4b1286477ec3a93fe5877998eefaf7c62693a38d7b1c8cdbcdfe764cd6dab46",
+ "versionCode": 34,
+ "versionName": "1.10.6",
+ "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.6.apk",
+ "size": 31833705,
+ "sha256": "7df26a105d991dfc24bb63ad1a1188a938902639035392f37a31989f9a804cce",
  "minSupportedVersion": "1.5.0",
  "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
- "publishedAt": "2026-12-06T23:30:12+08:00",
+ "publishedAt": "2026-12-06T23:42:24+08:00",
  "changelog": [
-  "首页「今日任务」改成一眼看进度：显示已完成几个，点「全部」能看到四条任务的明细",
-  "任务明细页每条写清做什么、奖励多少、做到哪一步；完成的直接标「已完成 · 奖励已到账」",
-  "每天 0 点自动重置，完成后奖励自动到账，不用手动领取"
+  "语音修好了：以前网速慢的时候，系统会把「慢」当成「失败」把整条语音通道关掉 5 分钟，于是点了完全没声音；现在慢只是多等一会儿，不会再被关掉",
+  "DeepSeek 音源合成失败会自动改用微软音源，不会再出现「点了就是没声音、也不告诉你为什么」",
+  "坏掉的语音缓存会自动清掉并重新生成，不用卸载重装 App",
+  "后台正在准备下一篇时点播放，会明确提示「稍等一下」，不再毫无反应"
  ]
 }
