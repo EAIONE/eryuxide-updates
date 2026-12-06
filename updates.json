@@ -1,15 +1,16 @@
 {
- "versionCode": 35,
- "versionName": "1.10.7",
- "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.7.apk",
- "size": 33303855,
- "sha256": "c4c3858177c80ab9d6d727dc79020dccf612df8ccca3fe61ba18cc6a2438c0ae",
- "minSupportedVersion": "1.5.0",
- "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
- "publishedAt": "2026-12-06T23:51:40+08:00",
- "changelog": [
-  "「有些词明明不在错词本里却标紫」修好了：以前从错词本移除的词只是被隐藏、正文照样标紫；现在移除了就不再标紫，正文里紫的每个词都能在错词本找到",
-  "「整句没读懂」改成只垫一层浅色底，不再把整句染成紫字，和错词本的词一眼分得开",
-  "错词本里的词进正文时仍保留紫字，按错了多少次、该不该复习都由错词本那边管"
- ]
+  "versionCode": 36,
+  "versionName": "1.10.8",
+  "apkUrl": "https://eryuxide-updates.app.workbuddy.host/apks/eryuxide_v1.10.8.apk?sharecode=CINRHY6NXG",
+  "size": 33432403,
+  "sha256": "65973b71aa84ccc564673044dd492fffd49abd1c093cc24294dac75cdc671159",
+  "minSupportedVersion": "1.5.0",
+  "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
+  "publishedAt": "2026-12-07T07:45:00+08:00",
+  "changelog": [
+    "不会再读到刚学过的旧文章：每篇生成完就存指纹入库，同一篇、或高度相似的段落会被直接排除，已学过的也排除；备好的篇目跨语种、跨场景统一管理，题库用完了不弹提示，后台自动补货重新生成",
+    "学习记录挂到了具体题目上：每篇有唯一 ID，答题、错词、整句标记都能对回是哪一篇，错题本和阅读进度不再串",
+    "新增「诊断日志」（我的 → 诊断日志）：出题、去重、评判、学习、同步、语音、异常、金币、鱼缸、任务、系统全记，同一轮训练共用一个追踪 ID；可按模块/级别筛，能搜、能展开看前后值、能复制、能导出、能清理，Key 与 Bearer 自动脱敏",
+    "修了两处日志小毛病：题库场景名这类普通字段不再被误当成密钥抹成 ***；一段脱敏正则本身可能抛异常，已改稳"
+  ]
 }
