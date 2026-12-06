@@ -1,17 +1,17 @@
 {
-  "versionCode": 12,
-  "versionName": "1.5.4",
-  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.5.4.apk",
-  "sha256": "a3e741b4a91fba4c82c6ae31a200cf9a43d219a9cd4bae78b59ea82880ca094f",
-  "size": 20597528,
+  "versionCode": 13,
+  "versionName": "1.5.5",
+  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.5.5.apk",
+  "sha256": "1783fdedfb2abd1f712521bfb5386e6878319598066e7a7f5e0e3b251e71026c",
+  "size": 21030381,
   "minSupportedVersion": "1.0.0",
   "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
   "publishedAt": "2026-12-06",
   "changelog": [
-    "App 图标换成圆角方形（深紫底+打开书本+A/あ），桌面不再被裁成圆形",
-    "做过的题不再重复出现：提交即进已做库，答完退出再进自动换新题；内置题库扩到英日各4篇轮换",
-    "下一题针对上次答错的地方出：提取答错的语义点与易错词，融入全新情境重新练，不照抄原句",
-    "首页标语/副标题/贴心提示改由 AI 按真实学习档案生成，每种语言每天最多刷新一次",
-    "答题评估提速（提示词按任务裁剪+连接复用）；我的页 API Key 折叠并挪到底部；听力预加载防叠加；专项训练按词条语言出题"
+    "评估页重做：逐句原文下夹正确译文，答错处原文标红加下划线，点红字看这一处的理解偏差；老师总评放顶部「理解程度」卡，点开查看",
+    "听力连点不再重叠：首次播放锁定一个音源（微软神经语音或本地Google），后续固定使用；三个入口都接了停止逻辑",
+    "首页去掉固定的「读一读听一听」文案；标题过长自动断行、说明文字顶格对齐",
+    "辅助浅色跟随主题：保留主色色相、降饱和提亮度，英语紫/日语绿/自定义色都自动适配",
+    "听力首屏静默生成文章，不再显示无意义的「正在准备」进度条"
   ]
 }
