@@ -1,20 +1,16 @@
 {
-  "versionCode": 22,
-  "versionName": "1.7.0",
-  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.7.0.apk",
-  "sha256": "01bb6eac10d20b008e34ad6657eaea6217f336e2294c96a6c944fae679e23b41",
-  "size": 32297843,
-  "minSupportedVersion": "1.0.0",
-  "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
-  "publishedAt": "2026-12-06",
-  "changelog": [
-    "能力检测结果直接显示 CEFR / JLPT 等级，并在等级内细分（入门/中段/后段），比如「CEFR A2 · 中段」",
-    "每个等级都写了「对应什么范围、大致能读听懂什么」，θ 只作为内部参数放在下面",
-    "重新检测不再固定那 8 道题：从上次水平起步，答对升档、答错降档，下一题按当前水平现场挑",
-    "同一场检测内不会重复考点，去掉「第一题考苹果、第二题又填空苹果」这种同句重复",
-    "题库扩充到约 100 道（四轴各 24～26 道），二次、三次检测能换到新题",
-    "错词本缺释义时先用内置常用词表直接显示中文，不联网也有翻译",
-    "仍缺释义的词会显示「释义待补 · 点此获取」，点一下单独补，不再干等着",
-    "（含 1.6.3）听力题进页即预合成，语音点播基本秒出；答题页去掉情境灰字"
-  ]
+ "versionCode": 23,
+ "versionName": "1.8.0",
+ "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.8.0.apk",
+ "size": 32332367,
+ "sha256": "f7de39901e8007c8d306a5d9dcc292d37d3291fb5e3075660310155466a8194a",
+ "minSupportedVersion": "1.0.0",
+ "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
+ "publishedAt": "2026-12-06",
+ "changelog": [
+  "专项训练改成「读句子」：围绕这个词给 3 个不同场景的句子，读懂就往下走，没读懂当场看译文——不再反复点听发音、不再有阶段 5/5",
+  "训练页和错词详情不再显示 W/M 这类内部数字，换成「比较熟了 · 今天练过」这种人话",
+  "句子优先用你自己做过的原句；不够时按这个词生成新句子（需在「我的」里填 AI Key），生成过就缓存，同一个词不再重复生成",
+  "（含 1.7.0）检测结果显示 CEFR / JLPT 等级并细分，重测按当前水平现场换题"
+ ]
 }
