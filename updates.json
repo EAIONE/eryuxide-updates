@@ -1,16 +1,16 @@
 {
-  "versionCode": 39,
-  "versionName": "1.10.11",
-  "apkUrl": "https://eryuxide-updates.app.workbuddy.host/apks/eryuxide_v1.10.11.apk?sharecode=CINRHY6NXG",
+  "versionCode": 40,
+  "versionName": "1.10.12",
+  "apkUrl": "https://eryuxide-updates.app.workbuddy.host/apks/eryuxide_v1.10.12.apk?sharecode=CINRHY6NXG",
   "size": 31915625,
-  "sha256": "74b8a87a8732d550e913acde14f08dfb1c304bbf0751f3ced9557856c0c42f58",
+  "sha256": "82813dc1403209a70bd62b210beb1d358b0a2c58758414bdae98a1ed206b51c5",
   "minSupportedVersion": "1.5.0",
   "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
-  "publishedAt": "2026-12-07T09:03:00+08:00",
+  "publishedAt": "2026-12-07T09:27:00+08:00",
   "changelog": [
-    "热身屏不再自己跳走：文章一就绪就停在那儿，等你点「开始这一篇」才进；只有文章迟迟取不到时，才会在 8 秒后自动放行，不让你卡在门口",
-    "热身屏现在是真正的整屏：底部那条「学习/训练/错词/鱼缸/我的」导航栏也被盖住了，状态栏一起染成主题色，不再露出下面一层",
-    "热身屏底部新增「开始这一篇」大按钮 + 加载动画：准备好了给按钮，没准备好显示「正在准备这一篇…」，随时可点「先跳过」或按返回键退出",
-    "句子点读、阅读正文、续篇保留、主题切换等上一版功能不变"
+    "热身屏改成 5 秒强制复习：底部一条倒计时进度条，旁边写着「N 秒后自动开始」，走满就自动进正文，手机上也不会一闪而过",
+    "顺手把「先跳过」拿掉了——留着它等于把这 5 秒作废；想提前开始就点白色的「开始这一篇」",
+    "进度条会跟着文章准备情况走：文章没就绪时最多停到 90%，下面写「正在准备这一篇…」，绝不停在「走完了却还没动」",
+    "听力和阅读同一套：听力进来是「听力之前，先热身一下」，同样是 5 秒倒计时后自动开始"
   ]
 }
