@@ -1,16 +1,16 @@
 {
-  "versionCode": 46,
-  "versionName": "1.10.18",
-  "apkUrl": "https://eryuxide-updates.app.workbuddy.host/apks/eryuxide_v1.10.18.apk?sharecode=CINRHY6NXG",
+  "versionCode": 47,
+  "versionName": "1.10.19",
+  "apkUrl": "https://eryuxide-updates.app.workbuddy.host/apks/eryuxide_v1.10.19.apk?sharecode=CINRHY6NXG",
   "size": 32013929,
-  "sha256": "1810f2965138de1f6e8f3586311e61fc9284f9155f16fc1a28b6ad16a753fdb9",
+  "sha256": "e33f4bbfc4234c205180c546b59c3712b232983f508b266f20aef566647c9d3f",
   "minSupportedVersion": "1.5.0",
   "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
-  "publishedAt": "2026-12-07T14:00:00+08:00",
+  "publishedAt": "2026-12-07T14:15:00+08:00",
   "changelog": [
-    "文章终于分行了：新出的短文按 2–4 个自然段写，段间空一行、段首缩进两字，不再是从头到尾一整块",
-    "以前写成一整块的旧文章和学习记录也会自动补上段落（引文位置同步平移，判定与判分不受影响）",
-    "出题提示词里明确要求模型自己分段（App 内置提示词与 skill 包同步改了），程序再做一次兜底",
-    "上一版功能不变：出题前置门、提异议直接打字、原文框排版、逐句对照行距都照旧"
+    "文章不再空行太多：段与段之间只换一行，段首缩进（中文两字、英文一格），旧文章和学习记录也会自动整理",
+    "原文框按内容收紧：短文不再在下面留一大片空白；调高度的手柄挪到右下角，做成一个小圆角角标，正文区留给手指上下滑动浏览",
+    "按钮不再像叠了两个色块：立体底边改成窄一圈、深一档的阴影，「继续练习」「收下」都干净了；结算页说明文字也不再被按钮压住",
+    "上一版功能不变：文章分段、出题前置门、提异议直接打字、逐句对照行距都照旧"
   ]
 }
