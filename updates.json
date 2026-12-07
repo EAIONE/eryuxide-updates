@@ -1,17 +1,17 @@
 {
-  "versionCode": 49,
-  "versionName": "1.10.21",
-  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.21.apk",
-  "size": 32095849,
-  "sha256": "32f216f19488b23fc16749b3d3c2a192d0f96b40421b8b297f13460fed7f51d2",
+  "versionCode": 50,
+  "versionName": "1.10.22",
+  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.22.apk",
+  "size": 32215931,
+  "sha256": "39e36c3d4ed5db265e1d35999b406a20fdec10491d8241d18c1f3fa2090dd2e8",
   "minSupportedVersion": "1.5.0",
   "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
-  "publishedAt": "2026-12-07T15:33:47+08:00",
+  "publishedAt": "2026-12-07T16:25:28+08:00",
   "changelog": [
-    "修好了更新失败：上一版发布时清单里的签名指纹少写了一个字符，点「检查更新」会被安全校验拦下。现在清单已更正，再点一次更新就能正常装上",
-    "更新链路更稳：以后万一某个更新源的清单有问题，App 会自动改用另一个源，不会再卡在「已拒绝」",
-    "阅读页改成行间输入：原文和你写的中文交替显示，读一句写一句，不用在下面的大框里单独打字",
-    "点输入时上下栏自动收起、键盘落下自动恢复，长文滚动位置不会跑",
-    "上一版的判题三重把关、错题本规则全部照旧"
+    "日语词库补了一大块：新增 551 个原来查不到的日常词、72 个中文释义、956 条读音和 34 组多音字读法，查词不用再干等",
+    "生成的日语文章现在贴着这一级真实读物里的用词和句型来写，不再只是单词等级对、句子却不伦不类",
+    "批改老师改用和出题老师同一把尺子：低阶的日语文章不会再被当成高阶文章退回来重写",
+    "多音字按原书里的语境给读法，不用再死记一个读音",
+    "上一版的更新链路修复、行间输入、判题三重把关全部照旧"
   ]
 }
