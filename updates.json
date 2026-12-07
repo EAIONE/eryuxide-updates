@@ -1,16 +1,17 @@
 {
-  "versionCode": 41,
-  "versionName": "1.10.13",
-  "apkUrl": "https://eryuxide-updates.app.workbuddy.host/apks/eryuxide_v1.10.13.apk?sharecode=CINRHY6NXG",
-  "size": 31948393,
-  "sha256": "edfcd7d3b05cad74a4a9450b5a423ac246508b8d87f79956bfdd83ac7adc9e5e",
+  "versionCode": 42,
+  "versionName": "1.10.14",
+  "apkUrl": "https://eryuxide-updates.app.workbuddy.host/apks/eryuxide_v1.10.14.apk?sharecode=CINRHY6NXG",
+  "size": 31981161,
+  "sha256": "4ab984a9a77ae6f6a4559a92616c06b8d5ef5907e78a1b04fdde0c901fef1212",
   "minSupportedVersion": "1.5.0",
   "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
-  "publishedAt": "2026-12-07T09:35:00+08:00",
+  "publishedAt": "2026-12-07T10:22:00+08:00",
   "changelog": [
-    "热身屏改成 5 秒强制复习：底部一条倒计时进度条，走满之前「开始这一篇」是灰的、点不动，走完才允许开始做题",
-    "不再自动进入正文——倒计时要你自己看完，进不进由你按；这屏也不再有「先跳过」，那等于把复习作废",
-    "倒计时旁会写「N 秒后可以开始」，走完变「可以开始了」，按钮同时变白可按",
-    "听力和阅读同一套：听力进来是「听力之前，先热身一下」，同样 5 秒倒计时后才可按开始"
+    "鱼缸可以自己布置了：菜单里新增「布置装饰」，进入布置层后能拖动装饰、缩放大小、逐个确认放置；买来的装饰按摆放位进鱼缸，放过之后不会重复冒出来",
+    "装饰分层更真实：不同深度的装饰各自独立，远景更淡更透、近景更实；不管装饰画得多大，都不会被沙面盖住",
+    "喂食和气泡更自然：鱼会先游向食物、再回到原来的路线，不会瞬移；气泡改成间歇上升，每次位置都不一样",
+    "每日任务换了新视觉：任务徽章与进度环按当前主题色重绘，任务列表页一眼认得出；首页「每日挑战」同步更新",
+    "上一版功能不变：进页热身屏（5 秒倒计时后才能按开始）、点句发音、判定口径都照旧"
   ]
 }
