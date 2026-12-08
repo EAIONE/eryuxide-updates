@@ -2,8 +2,8 @@
   "versionCode": 57,
   "versionName": "1.10.29",
   "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.29.apk",
-  "sha256": "5754948acc4d0e21b95cc4a9a0d8d498426dccaa94f6de8b5159438f8a0e04bb",
-  "size": 19756273,
+  "sha256": "dbad59596eea5f86947411aaa29e4f359badf7f730ac7fa8caa02132658729de",
+  "size": 13054151,
   "minSupportedVersion": "1.5.0",
   "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
   "publishedAt": "2026-12-08",
@@ -12,7 +12,7 @@
     "versionCode": 57,
     "releasedAt": "2026-12-08T08:00:00+08:00",
     "highlights": [
-      "安装包从 33.8MB 瘦身到 19.7MB，下载和安装都快了一大截",
+      "安装包从 33.8MB 瘦身到 13MB，下载和安装都快了一大截",
       "做题详情最上面改成三个数字：几句理解偏差、几句漏掉、几句读懂",
       "逐句对照变成「原文 / 参考译文 / 我的回答」三栏，我的回答可折叠",
       "结算页新增文章评价：难度、题目质量、解析质量各 1~5 星，评价能拿 5 金币"
@@ -102,7 +102,7 @@
       },
       {
         "type": "feature",
-        "title": "安装包体积砍掉 42%（33.8MB → 19.7MB）",
+        "title": "安装包体积砍掉 61%（33.8MB → 13MB）",
         "detail": "开启了代码混淆与无用资源裁剪，图片换成更省体积的格式。功能与画质完全不变，只是下载和安装快了不少。",
         "tags": [
           "性能",
