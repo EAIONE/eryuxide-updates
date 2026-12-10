@@ -1,52 +1,33 @@
 {
-  "versionCode": 82,
-  "versionName": "1.10.54",
-  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.54.apk",
-  "sha256": "df6112b370b0b6c956654bf1ecb48ae63287cd186c850f7bd49aed6ae4c34abb",
-  "size": 18380721,
+  "versionCode": 83,
+  "versionName": "1.10.55",
+  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.55.apk",
+  "sha256": "047d681a2b7fdd7e8ce9bf4af102c09dc6d8771182ff8482f240e7ecc07d6c01",
+  "size": 18449825,
   "minSupportedVersion": "1.5.0",
   "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
   "publishedAt": "2026-12-10",
   "changelog": {
-    "version": "1.10.54",
-    "versionCode": 82,
+    "version": "1.10.55",
+    "versionCode": 83,
     "releasedAt": "2026-12-10",
     "highlights": [
-      "换图标了：一头白色的鲸驮着一颗蓝珠子。",
-      "点进鱼缸不再先停一秒：水层在后台就搬进显存，画面直接出来。"
+      "图标恢复成原图那个比例：白鲸撑满，四周只留一圈蓝边。"
     ],
     "items": [
       {
-        "type": "style",
-        "title": "新图标：白鲸托着蓝珠",
-        "detail": "换成新画的那张蓝底白鲸。自适应图标也跟着重做：蓝色渐变底 + 鲸鱼前景，按最小外接圆定位，圆形、圆角方形遮罩下尾鳍都不会被切掉；方形、圆形两套传统图标按 48/72/96/144/192 各档重新生成。",
+        "type": "fix",
+        "title": "图标换回原图的满版构图",
+        "detail": "上一版为了让尾鳍在圆形桌面下不被切掉，把整条鲸鱼缩小塞进了安全区，结果四面留白太多、比原图小一圈。现在改成把整张原图按系统可见区等比放进去，位置、大小都跟原图一致，圆形和圆角方形桌面下裁出来的就是原图本身，尾鳍也在。",
         "tags": [
           "图标",
           "外观"
-        ]
-      },
-      {
-        "type": "perf",
-        "title": "进鱼缸那 1 秒的停顿没了",
-        "detail": "鱼缸的 6 张水层原来解在普通内存里，第一次画到屏幕上才往显存搬，那一下要 38MB，画面就停住约 1.1 秒。现在 Android 10 以上直接解到显存（后台解码线程干这件事），屏幕线程第一次画它是零成本；实测进缸 0 掉帧。",
-        "tags": [
-          "鱼缸",
-          "性能"
-        ]
-      },
-      {
-        "type": "fix",
-        "title": "老系统上也有兜底",
-        "detail": "Android 9 及以下、或者个别机型硬件解码失败时，自动退回原来的软件解码，同时启动后在首页底下先画一帧鱼缸把贴图预热好（被首页盖住，看不见），进缸同样不卡。",
-        "tags": [
-          "鱼缸",
-          "兼容"
         ]
       }
     ],
     "notes": [
       "签名与历史版本一致，可直接覆盖安装，学习记录、鱼缸、错词本都不会丢。",
-      "进缸流畅度是在模拟器（软件渲染）上量的，真机有 GPU 只会更顺。"
+      "上一版（1.10.54）的鱼缸加速、硬件位图解码都在这版里，没有回退。"
     ]
   }
 }
