@@ -1,20 +1,31 @@
 {
-  "versionCode": 94,
-  "versionName": "1.10.66",
-  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.66.apk",
-  "sha256": "9f1bf805df656a553a53b981f122f071d98a07d3fdd68de401b370b6e8caf372",
-  "size": 18575947,
+  "versionCode": 95,
+  "versionName": "1.10.67",
+  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.67.apk",
+  "sha256": "cadfc13e8597ff06081465323392ac60f9f28939b6cad3b6ee58cccf339b18b3",
+  "size": 18559567,
   "minSupportedVersion": "1.5.0",
   "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
   "publishedAt": "2026-12-11",
   "changelog": {
-    "version": "1.10.66",
+    "version": "1.10.67",
     "highlights": [
-      "装饰物预设摆放：首次打开鱼缸就能看到珊瑚、石景、水草"
+      "布置装饰面板加了「删除」，点一下放回仓库",
+      "鱼缸水面加了缓缓流动的光幕，跟随动态光影开关",
+      "每日挑战卡片更紧凑，任务名和进度排在同一行"
     ],
     "items": [
-      "修复模拟器启动问题（代码预设装饰物替代手动摆放）"
+      "布置模式：选中装饰的拖动面板底部新增「删除（放回仓库）」，点击后摆件从鱼缸移除、物品回到仓库，可再拖出来重新摆",
+      "装饰仓库：物品从上下两排改为单行横向滑动，卡片比例调得更接近方形",
+      "水面光效：顶部一片柔和光幕 + 向下轻压的淡光带，四个方向都自然衰减，没有硬边；明暗、漂移、起伏都是很慢的周期",
+      "水面光效接入「动态光影」开关：关光影时淡出到零，白天最亮，夜间保留六成左右，不会自己亮着",
+      "每日挑战卡片：高度收紧约 25dp，任务名与「进度 x/y」同行，金币奖励标签移到下一行",
+      "修复卡片滑动时相邻两页内容互相溢出、叠在一起的问题"
     ],
-    "notes": []
+    "notes": [
+      "移除鱼缸上叠加的焦散流光、体积光柱、头顶阴影三层特效，沙地与岩石恢复原画",
+      "修复装饰高光层留下的矩形边框（沙地上那圈直角框）",
+      "水母改为伞盖顶部最实、往下渐淡（原来是上虚下实）"
+    ]
   }
 }
