@@ -1,26 +1,20 @@
 {
-  "versionCode": 93,
-  "versionName": "1.10.65",
-  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.65.apk",
-  "sha256": "53c01e765a964070b8d954307b8ba54ec98c6e89e519cf2034026f1f937c9aec",
-  "size": 18559567,
+  "versionCode": 94,
+  "versionName": "1.10.66",
+  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.66.apk",
+  "sha256": "9f1bf805df656a553a53b981f122f071d98a07d3fdd68de401b370b6e8caf372",
+  "size": 18575947,
   "minSupportedVersion": "1.5.0",
   "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
   "publishedAt": "2026-12-11",
   "changelog": {
-    "version": "1.10.65",
+    "version": "1.10.66",
     "highlights": [
-      "逐句对照不再列出「要点」那一栏，原文、译文、我的回答三栏看清就够",
-      "判分依据照旧：要点仍参与判题，只是不再摆到界面上当重点提示"
+      "装饰物预设摆放：首次打开鱼缸就能看到珊瑚、石景、水草"
     ],
     "items": [
-      "逐句对照卡片里去掉了「点」这一栏（每句要答到的命题点），逐句对照恢复成原文 / 参考译文 / 我的回答三栏",
-      "点开「查看全文」的长文对照面板同步去掉同一栏，两处口径一致",
-      "命题点数据本身没有删除，仍通过 sentence_basis 参与逐句判题、命中判定与错词归类，只是不再展示给学习者",
-      "顺手修了两处早失效的界面验收脚本（鱼缸退出改成返回键、顶部统计断言跟上「句子理解」新文案）"
+      "修复模拟器启动问题（代码预设装饰物替代手动摆放）"
     ],
-    "notes": [
-      "这一版只动界面展示，判题口径、金币规则、难度曲线都没有变化"
-    ]
+    "notes": []
   }
 }
