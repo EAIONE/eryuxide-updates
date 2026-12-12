@@ -1,26 +1,24 @@
 {
-  "versionCode": 100,
-  "versionName": "1.10.72",
-  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.72.apk",
-  "sha256": "907228de8c8b8854dba4c35070a05475b093aca5ee89322ca5a45fb810a4edb2",
-  "size": 18683531,
+  "versionCode": 101,
+  "versionName": "1.10.73",
+  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.73.apk",
+  "sha256": "7e37abcb692eaec7a34eecba1558e7587d8a5f6c2db6e7d105aa253706063653",
+  "size": 22360286,
   "minSupportedVersion": "1.5.0",
   "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
-  "publishedAt": "2026-12-12",
+  "publishedAt": "2026-12-13",
   "changelog": {
-    "version": "1.10.72",
+    "version": "1.10.73",
     "highlights": [
-      "点句子听发音不再念出「Tom: / Anna：」这类人名，听到的就是对话本身",
-      "同一段里连着说的话，头像会接着上一句的说话人显示，不再一句有一句空、看着参差不齐"
+      "用自己的话概括几句话，判题时会结合整篇回答来看。",
+      "错词本更注意区分词义误读和记错情节，减少把语法问题当成生词。"
     ],
     "items": [
-      "练习页点句朗读、后台预合成、整篇兜底朗读、结算页点句，全部先剥掉说话人标签再送语音，避免念人名",
-      "预合成缓存同步改用剥过名字的文本，防止缓存里存的还是带人名的旧音频",
-      "逐句填空与逐句对照里，本句没有说话人标签时继承上一句的头像（同一段内生效，换段落重新计算），旁白不会误挂头像",
-      "正文高亮、红划线、长按查词的坐标仍按原句走，加头像不影响位置"
+      "阅读和听力练习中，改进了对话分行和说话人识别。",
+      "遇到一词多义时，会结合上下文和词典核对你理解的意思。",
+      "优化了英文固定搭配和日语词条的收录范围。",
+      "当局部误读与整篇判断不一致时，增加复核。"
     ],
-    "notes": [
-      "分句规则没有改动，输入框数量与判题粒度保持原样；只是让同一人的连续句子在视觉上成组"
-    ]
+    "notes": []
   }
 }
