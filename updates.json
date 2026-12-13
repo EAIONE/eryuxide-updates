@@ -1,24 +1,26 @@
 {
-  "versionCode": 102,
-  "versionName": "1.10.74",
-  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.74.apk",
-  "sha256": "af276c82b3116a50518a7ceaf1b0ebfd528a1357dd91f92a2f19d4bf447f18ca",
-  "size": 22360286,
+  "versionCode": 103,
+  "versionName": "1.10.75",
+  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.75.apk",
+  "sha256": "c44b9cf9ba009729fd198d1db307bfd7fac0d2d27c304408167b9a204aac148d",
+  "size": 22891994,
   "minSupportedVersion": "1.5.0",
   "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
   "publishedAt": "2026-12-13",
   "changelog": {
-    "version": "1.10.74",
+    "version": "1.10.75",
     "highlights": [
-      "判题时，按钮会显示简短的 AI 评阅提示，颜色跟随你的主题。",
-      "投喂后可以自由切换页面，没吃完的鱼粮会从撒下时起保留三分钟。"
+      "逐句阅读时，长按单词可查中文释义，也能下载英英或日日词条，离线查看释义和例句。",
+      "「我的」重新分组，学习记录和钱包放在顶部。"
     ],
     "items": [
-      "题库备好一篇就能开始练习，减少重复出题和等待。",
-      "判题失败时保留当前练习，方便回来继续。",
-      "减少相同学习数据的重复同步。",
-      "进入鱼缸时自动播放已开启的环境声，减少鱼缸图片占用的内存。"
+      "阅读热身页增加朗读和查词提示。",
+      "学习奖励逐枚存入小猪存钱罐，没有金币时默认收起明细。",
+      "修复重新进入鱼缸后没有声音的问题，新增投喂、扭蛋和成长等音效，可单独调节音量。",
+      "白天鱼缸里的漂浮光点改为浅黄色。"
     ],
-    "notes": []
+    "notes": [
+      "词条和例句以维基词典收录内容为准，首次下载需要联网。"
+    ]
   }
 }
