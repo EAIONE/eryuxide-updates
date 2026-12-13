@@ -1,23 +1,23 @@
 {
-  "versionCode": 101,
-  "versionName": "1.10.73",
-  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.73.apk",
-  "sha256": "7e37abcb692eaec7a34eecba1558e7587d8a5f6c2db6e7d105aa253706063653",
+  "versionCode": 102,
+  "versionName": "1.10.74",
+  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.74.apk",
+  "sha256": "af276c82b3116a50518a7ceaf1b0ebfd528a1357dd91f92a2f19d4bf447f18ca",
   "size": 22360286,
   "minSupportedVersion": "1.5.0",
   "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
   "publishedAt": "2026-12-13",
   "changelog": {
-    "version": "1.10.73",
+    "version": "1.10.74",
     "highlights": [
-      "用自己的话概括几句话，判题时会结合整篇回答来看。",
-      "错词本更注意区分词义误读和记错情节，减少把语法问题当成生词。"
+      "判题时，按钮会显示简短的 AI 评阅提示，颜色跟随你的主题。",
+      "投喂后可以自由切换页面，没吃完的鱼粮会从撒下时起保留三分钟。"
     ],
     "items": [
-      "阅读和听力练习中，改进了对话分行和说话人识别。",
-      "遇到一词多义时，会结合上下文和词典核对你理解的意思。",
-      "优化了英文固定搭配和日语词条的收录范围。",
-      "当局部误读与整篇判断不一致时，增加复核。"
+      "题库备好一篇就能开始练习，减少重复出题和等待。",
+      "判题失败时保留当前练习，方便回来继续。",
+      "减少相同学习数据的重复同步。",
+      "进入鱼缸时自动播放已开启的环境声，减少鱼缸图片占用的内存。"
     ],
     "notes": []
   }
