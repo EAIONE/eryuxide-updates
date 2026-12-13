@@ -1,26 +1,25 @@
 {
-  "versionCode": 103,
-  "versionName": "1.10.75",
-  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.75.apk",
-  "sha256": "c44b9cf9ba009729fd198d1db307bfd7fac0d2d27c304408167b9a204aac148d",
-  "size": 22891994,
+  "versionCode": 104,
+  "versionName": "1.10.76",
+  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.76.apk",
+  "sha256": "bb84d0e80a737634f3600370a9ea535fd6addb1149865f88a81c52b6255fc74b",
+  "size": 23374079,
   "minSupportedVersion": "1.5.0",
   "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
   "publishedAt": "2026-12-13",
   "changelog": {
-    "version": "1.10.75",
+    "version": "1.10.76",
     "highlights": [
-      "逐句阅读时，长按单词可查中文释义，也能下载英英或日日词条，离线查看释义和例句。",
-      "「我的」重新分组，学习记录和钱包放在顶部。"
+      "在「我的 → 词典与发音」下载英英、日日词库，离线也能查词。",
+      "对话换上 16 张新头像，按角色微调音高和语速。"
     ],
     "items": [
-      "阅读热身页增加朗读和查词提示。",
-      "学习奖励逐枚存入小猪存钱罐，没有金币时默认收起明细。",
-      "修复重新进入鱼缸后没有声音的问题，新增投喂、扭蛋和成长等音效，可单独调节音量。",
-      "白天鱼缸里的漂浮光点改为浅黄色。"
+      "逐句阅读时，点划线词看中文，长按单词查英英或日日释义。",
+      "调整划线规则，排除说话人姓名，并按单词原形核对难度。",
+      "修复部分对话只显示名字、不显示头像的问题。"
     ],
     "notes": [
-      "词条和例句以维基词典收录内容为准，首次下载需要联网。"
+      "英英词库下载约 10 MB，日日约 62 MB。部分词条没有例句。"
     ]
   }
 }
