@@ -1,25 +1,28 @@
 {
-  "versionCode": 104,
-  "versionName": "1.10.76",
-  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.76.apk",
-  "sha256": "bb84d0e80a737634f3600370a9ea535fd6addb1149865f88a81c52b6255fc74b",
+  "versionCode": 105,
+  "versionName": "1.10.77",
+  "apkUrl": "https://raw.githubusercontent.com/EAIONE/eryuxide-updates/main/apks/eryuxide_v1.10.77.apk",
+  "sha256": "024aba3bc0f4af87befbf4dab549d1598f24815df105704dd6a3cdd53b2db5a7",
   "size": 23374079,
   "minSupportedVersion": "1.5.0",
   "signatureFingerprint": "5f82386f26698f1cdaaf8b1ccb4f1135c14aa44ccdd3c65c99b35556457be818",
   "publishedAt": "2026-12-13",
   "changelog": {
-    "version": "1.10.76",
+    "version": "1.10.77",
     "highlights": [
-      "在「我的 → 词典与发音」下载英英、日日词库，离线也能查词。",
-      "对话换上 16 张新头像，按角色微调音高和语速。"
+      "阅读、听力、测评里的语音不再退成系统机械音：在线原声一时连不上就提示重试，不会拿机器音顶替，也不会算你已经听过",
+      "语音连续失败时只暂停后台偷偷预取，你主动点的一句照样马上请求，缓一会儿自己恢复"
     ],
     "items": [
-      "逐句阅读时，点划线词看中文，长按单词查英英或日日释义。",
-      "调整划线规则，排除说话人姓名，并按单词原形核对难度。",
-      "修复部分对话只显示名字、不显示头像的问题。"
+      "移除阅读、听力、测评、错词本与学习记录等入口的系统 TTS 回退，只用在线原声",
+      "在线合成连续失败（5 分钟内 2 次）自动暂停后台预取，主动点播不受限并复用在途请求，成功一次即恢复",
+      "合成失败时给出可重试提示，不记为已听，重播会重新请求",
+      "手动上传学习记录改走应用自己的后台任务，连点只会传一次，不会排队叠加",
+      "同步成功时间与设备指纹补齐写入，账号页和「我的」页能及时看到最新同步状态",
+      "自动同步开关与手动上传互不干扰"
     ],
     "notes": [
-      "英英词库下载约 10 MB，日日约 62 MB。部分词条没有例句。"
+      "上一版的离线词库、16 张对话头像与角色变调、逐句阅读规则均保留"
     ]
   }
 }
