@@ -939,6 +939,16 @@
       "why": "仅凭两把钥匙就断定伪装，推理跳步；需补上为何假钥匙能证明身份。",
       "logic": 2,
       "status": "revise"
+    },
+    "rubricReviewV3": {
+      "quote": "鍵の数を見た瞬間、迷いが消えたよ",
+      "why": "仅凭两把钥匙就断定伪装，证据链偏薄；宜补上对方行为或道具细节。",
+      "logic": 3,
+      "fit": 4,
+      "level": 3,
+      "natural": 4,
+      "score": 70,
+      "manualReview": false
     }
   },
   {
@@ -995,6 +1005,16 @@
       "why": "同款刀出现后仍写“不确定”，未点明“唯一性”被推翻；应直接写他意识到刀不再能锁定男孩。",
       "logic": 3,
       "status": "revise"
+    },
+    "rubricReviewV3": {
+      "quote": "He had assumed there was only one such knife, but now he was not sure.",
+      "why": "“not sure”未点明同款刀只反驳独特性，削弱证据链的推理略含糊；可补一句“只说明刀不独特”。",
+      "logic": 4,
+      "fit": 4,
+      "level": 4,
+      "natural": 4,
+      "score": 80,
+      "manualReview": true
     }
   },
   {
@@ -1063,6 +1083,16 @@
       "why": "亮点：准确区分“同款可买”只削弱唯一性、不证明无罪；规则直接驱动他重读证词再表决。",
       "logic": 5,
       "status": "candidate"
+    },
+    "rubricReviewV3": {
+      "quote": "“But if anyone could buy one, then the knife alone doesn’t prove he is guilty.”",
+      "why": "亮点：借对话直接点明同款刀只削弱独特性而非证明无罪，并落到重读证词；仅“两街区”细节略突兀。",
+      "logic": 5,
+      "fit": 5,
+      "level": 5,
+      "natural": 4,
+      "score": 95,
+      "manualReview": false
     }
   },
   {
@@ -1097,6 +1127,16 @@
       "why": "B凭直觉拒绝，A追问后B才补出观察，行动依据偏猜；可让B先陈述可疑行为再拒绝。",
       "logic": 3,
       "status": "revise"
+    },
+    "rubricReviewV3": {
+      "quote": "一人では行かない。みんなで一緒に階段の前まで行こう",
+      "why": "以合理疑点避险而非断言身份，且保留“不交钥匙等待”的边界，处理稳妥。",
+      "logic": 5,
+      "fit": 5,
+      "level": 5,
+      "natural": 5,
+      "score": 100,
+      "manualReview": true
     }
   }
 ]
