@@ -484,5 +484,14 @@
     "text": "カーブをゆっくりまわった。ゴールでとけいを見ると、きろくがはやくなっていた。",
     "kind": "generated",
     "cue": "参考1段叙述，保留相似的信息密度。样文约35字，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "十二怒汉",
+    "band": "B1",
+    "mode": "reading",
+    "sourceHash": "616a5ced4bc1c4da5ddcffc3131ae3e6dcef28ff268a2f9fe4d4e2fbc64af193",
+    "kind": "edited",
+    "cue": "先写急于离开的陪审员为何相信证词，再用同类物件动摇唯一性，让他主动要求核对证词。不要虚构鉴定方法。",
+    "text": "One juror kept looking at his watch. He wanted to leave before dinner, and he thought the boy was guilty. Eleven men had voted guilty. Only one had voted against them, but they all had to agree.\n\nThe man with the watch pointed to the knife on the table. The shopkeeper had never seen another one like it. What were the chances that someone else had the same knife?\n\nThe juror who had voted against the others took a knife out of his pocket. He had bought it near the boy's home. He put it beside the first one.\n\nThe man with the watch leaned forward. He could not tell them apart. He still thought the boy might be guilty, but he wanted to hear the shopkeeper's exact words again. This time he took off his watch and put it on the table."
   }
 ]
