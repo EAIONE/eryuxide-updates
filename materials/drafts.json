@@ -893,6 +893,18 @@
       "why": "刀与手痕的质疑缺依据，且未点明全体一致规则。",
       "logic": 3,
       "status": "revise"
+    },
+    "rubricReviewV2": {
+      "fit": 3,
+      "score": 60,
+      "quote": "whether the boy could really have used such a cheap knife without leaving a clea",
+      "natural": 4,
+      "level": 3,
+      "eligible": false,
+      "length": 144,
+      "why": "同款刀被改成“廉价刀不留痕”的新疑点，偏离“唯一性”规则；应改为质疑刀是否独特。",
+      "logic": 2,
+      "status": "revise"
     }
   },
   {
@@ -914,6 +926,18 @@
       "length": 257,
       "why": "伪钥匙用途略含糊，可补一句为何能判断真假。",
       "logic": 4,
+      "status": "revise"
+    },
+    "rubricReviewV2": {
+      "fit": 3,
+      "score": 60,
+      "quote": "鍵の数を見た瞬間、迷いが消えたよ",
+      "natural": 4,
+      "level": 3,
+      "eligible": false,
+      "length": 257,
+      "why": "仅凭两把钥匙就断定伪装，推理跳步；需补上为何假钥匙能证明身份。",
+      "logic": 2,
       "status": "revise"
     }
   },
@@ -959,6 +983,18 @@
       "why": "“must have been”推论略强，可改为“could have been”以更贴合证据被削弱而非推翻的设定。",
       "logic": 4,
       "status": "revise"
+    },
+    "rubricReviewV2": {
+      "fit": 4,
+      "score": 70,
+      "quote": "He had assumed there was only one such knife, but now he was not sure.",
+      "natural": 4,
+      "level": 3,
+      "eligible": false,
+      "length": 168,
+      "why": "同款刀出现后仍写“不确定”，未点明“唯一性”被推翻；应直接写他意识到刀不再能锁定男孩。",
+      "logic": 3,
+      "status": "revise"
     }
   },
   {
@@ -980,6 +1016,18 @@
       "length": 457,
       "why": "“手つきがそっくり”作为身份判断依据偏弱，且A先称孩子丢了钥匙、后又断言“本不该有钥匙”，前后需补一句说明（如“真孩子说钥匙丢了”），否则关键推论依据不足。",
       "logic": 3,
+      "status": "revise"
+    },
+    "rubricReviewV2": {
+      "fit": 3,
+      "score": 60,
+      "quote": "その子、鍵を差し込む手つきが、隣の人とそっくりだった",
+      "natural": 4,
+      "level": 3,
+      "eligible": false,
+      "length": 457,
+      "why": "手癖相似不足以确认伪装，且后文又靠落钥匙试探，证据链松散；应删去或明确其仅为疑点。",
+      "logic": 2,
       "status": "revise"
     }
   },
@@ -1003,6 +1051,18 @@
       "why": "转折略快，可补一句他为何先怀疑证人。",
       "logic": 4,
       "status": "revise"
+    },
+    "rubricReviewV2": {
+      "fit": 5,
+      "score": 90,
+      "quote": "But if anyone could buy one, then the knife alone doesn’t prove he is guilty.",
+      "natural": 4,
+      "level": 4,
+      "eligible": true,
+      "length": 144,
+      "why": "亮点：准确区分“同款可买”只削弱唯一性、不证明无罪；规则直接驱动他重读证词再表决。",
+      "logic": 5,
+      "status": "candidate"
     }
   },
   {
@@ -1024,6 +1084,18 @@
       "length": 261,
       "why": "B的怀疑依据稍薄，可加一处具体可疑动作。",
       "logic": 4,
+      "status": "revise"
+    },
+    "rubricReviewV2": {
+      "fit": 4,
+      "score": 75,
+      "quote": "一人で持って行けって言われたけど、おかしいよ",
+      "natural": 4,
+      "level": 4,
+      "eligible": false,
+      "length": 261,
+      "why": "B凭直觉拒绝，A追问后B才补出观察，行动依据偏猜；可让B先陈述可疑行为再拒绝。",
+      "logic": 3,
       "status": "revise"
     }
   }
