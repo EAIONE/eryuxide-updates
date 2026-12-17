@@ -949,6 +949,18 @@
       "natural": 4,
       "score": 70,
       "manualReview": false
+    },
+    "rubricReviewV4": {
+      "fit": 3,
+      "score": 60,
+      "quote": "その子の手に鍵が二つあった。一つは、本物じゃなかった。",
+      "natural": 4,
+      "level": 3,
+      "eligible": false,
+      "length": 257,
+      "why": "“本物じゃなかった”是叙述者直接断言，未交代如何辨认；且“顔を変えて”与规则中“見た目では分からない”相抵，需改为可观察的疑点。",
+      "logic": 2,
+      "status": "revise"
     }
   },
   {
@@ -1015,6 +1027,18 @@
       "natural": 4,
       "score": 80,
       "manualReview": true
+    },
+    "rubricReviewV4": {
+      "fit": 3,
+      "score": 60,
+      "quote": "Then he saw the knife on the table again.",
+      "natural": 4,
+      "level": 3,
+      "eligible": false,
+      "length": 168,
+      "why": "同一把刀重看被写成新发现，未出现第二把刀，反例不成立；应改为另一陪审员拿出同款刀。",
+      "logic": 2,
+      "status": "revise"
     }
   },
   {
@@ -1093,6 +1117,18 @@
       "natural": 4,
       "score": 95,
       "manualReview": false
+    },
+    "rubricReviewV4": {
+      "fit": 5,
+      "score": 90,
+      "quote": "another juror put a second knife on the table",
+      "natural": 4,
+      "level": 4,
+      "eligible": true,
+      "length": 144,
+      "why": "两把刀区分清楚，且明确同款只削弱独特性而非证明无罪，结论有边界；可补一句为何他原先认定独特。",
+      "logic": 5,
+      "status": "candidate"
     }
   },
   {
@@ -1137,6 +1173,18 @@
       "natural": 5,
       "score": 100,
       "manualReview": true
+    },
+    "rubricReviewV4": {
+      "fit": 5,
+      "score": 90,
+      "quote": "一人では行かない。みんなで一緒に階段の前まで行こう。",
+      "natural": 4,
+      "level": 4,
+      "eligible": true,
+      "length": 261,
+      "why": "以合理疑点拒绝单独交钥匙，改为集体行动，边界清楚；但“鍵は君が持って”未说明为何换人，可补一句理由。",
+      "logic": 5,
+      "status": "candidate"
     }
   }
 ]
