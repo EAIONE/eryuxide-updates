@@ -828,5 +828,49 @@
     "sourceHash": "5f4d1785a7b4dbed687f61bf7b32dd9e58a0dd39a1f2a89a79c1e868094ba87d",
     "status": "candidate",
     "usage": "unknown"
+  },
+  {
+    "work": "十二怒汉",
+    "band": "B1",
+    "mode": "reading",
+    "text": "Davis had assumed the meeting would take ten minutes. The room was hot, the windows were shut, and most of the men had already made up their minds. One of them had even bought a cheap knife from a shop near his home, just to prove that the boy's knife was common. He put it on the table and smiled, as though the case were closed.\n\nThen Davis took the same knife out of his pocket and stood it beside the other. They were almost the same, but not quite. He pressed the blade down, and it made a small mark on the table.\n\nThe man who had bought the knife went quiet. He had wanted to go home, and he had thought the evidence was simple. Now he could not explain the small difference. He sat down again and asked to hear the witness's story once more. Nobody left. The afternoon grew longer, and the plan to finish early was put away.",
+    "sourceHash": "49a1cc654265848ea82ad3d50de6732b06740166099d969a25be7c937b8e6829",
+    "origin": "reuse4-a",
+    "status": "candidate",
+    "usage": "test-only",
+    "issue": "两把刀的来源与证明目的混乱。"
+  },
+  {
+    "work": "十二怒汉",
+    "band": "B1",
+    "mode": "reading",
+    "text": "Davis had assumed the afternoon would end quickly. The room was hot, the windows were stuck, and most of the men had already made up their minds. When the first vote came, only he raised his hand against a guilty verdict. The others looked at him as if he had wasted their time.\n\nHe asked to see the knife again. It looked ordinary, but its handle was unusual. Then he asked the old man across the table to stand up and walk like the witness had described. The man moved slowly and stopped often. Although he had seemed sure before, he now hesitated. One juror took out a small fan and passed it around, and the room grew quieter.\n\nDavis did not tell them what to decide. He simply asked them to try the evidence once more. By evening, the vote had changed. The men stayed longer than they had planned, but no one left early.",
+    "sourceHash": "b245e78fc47511003a4c75cbb5caef81cfeea446cc15f4720efcec505d72696f",
+    "origin": "reuse4-b",
+    "status": "candidate",
+    "usage": "test-only",
+    "issue": "表决分歧更清晰，但刀柄与证人步行之间缺少推理。try the evidence 搭配生硬。"
+  },
+  {
+    "work": "Secret Neighbor: Hello Neighbor Multiplayer",
+    "band": "N3",
+    "mode": "listening",
+    "text": "A: 隣の家の窓、さっきから人の影が動いてるね。あの子たち、また中に入ったのかな。\nB: こっちも見てた。でも、ただの影なら、まだ隣人とも言えないよ。\nA: じゃあ、どうする。通報する前に、もう少し様子を見る？\nB: 鍵を持ってる子が一人いるはずだった。あの鍵、うちの合図で逃げるためだったはずなのに、今は誰が持ってるか分からない。\nA: 見張りに立ってる子が、こっちを見てる。助けるつもりか、止めるつもりか、顔だけじゃ分からないね。\nB: だから、窓を叩いて合図しよう。あの子の反応で、どっちの味方か分かる。\nA: 叩いたら、家の中の人が気づくよ。でも、そのほうが安全かもしれない。\nB: うん。助けるふりをしてるだけかもしれないと、今になって気づいた。だから、少しだけ待って、その子がどう動くか見てみよう。",
+    "sourceHash": "e2ab893b70c272ccb301f49472da0aaf027a64594cb01a54f5c70032aee55ddf",
+    "origin": "reuse4-a",
+    "status": "candidate",
+    "usage": "test-only",
+    "issue": "敲窗与等待两个决定衔接弱，钥匙用途不清。"
+  },
+  {
+    "work": "Secret Neighbor: Hello Neighbor Multiplayer",
+    "band": "N3",
+    "mode": "listening",
+    "text": "A: 隣の家の門の前で、子供たちが何か話してるね。鍵を渡してるように見えたよ。\nB: え、この時間に？ 誰かに見られたら、まずいんじゃない？\nA: うん。でも、あの子たち、声をひそめて「交代」って言ってた。遊びのはずだったのに。\nB: それって、一人が中に入って、ほかの子が外で待つってことじゃない？\nA: そうかも。それで、窓の鍵を指さしてた。でも、あの家の窓は開かないはずだったよ。\nB: じゃあ、鍵は何のため？ まさか、家の人が帰ってくる前に、別の子が合図するため？\nA: その通りだと思う。私、見て見ぬふりをしようかと思ったけど、手だけを振って合図する子がいた。\nB: 見つかったら、あの子も一緒に怒られるよ。知らせたほうがいい？\nA: でも、知らせたら、あの子たちの遊びが台無しになる。それに、本気で悪いことをしようとしているわけではないと思う。\nB: そうだね。私も、ドアの前で待つだけにする。何かあったら、すぐに声をかけるから。\nA: うん。それなら、どちらも傷つかずに済むはずだ。",
+    "sourceHash": "748b1ab1b115f0665ba8c62f2bde403fefd8334618d3ce0e2bd299a3fb76f173",
+    "origin": "reuse4-b",
+    "status": "candidate",
+    "usage": "test-only",
+    "issue": "追问增加，但钥匙为何用于发信号缺少解释。未体现伪装者对信任的影响。"
   }
 ]
