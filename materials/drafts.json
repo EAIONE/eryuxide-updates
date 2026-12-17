@@ -872,5 +872,71 @@
     "status": "candidate",
     "usage": "test-only",
     "issue": "追问增加，但钥匙为何用于发信号缺少解释。未体现伪装者对信任的影响。"
+  },
+  {
+    "work": "十二怒汉",
+    "band": "B1",
+    "mode": "reading",
+    "sourceHash": "1b6fdbb7f7a888589f1d8fc8cea55a4ba23b46f66c14063a3d4d33b5195127c5",
+    "text": "The room was hot and the afternoon was long. One juror glanced at his watch and had already assumed they would all vote guilty before dinner. Then another man stood up and took a small knife from his pocket. It was the same kind described in the witness’s story. He placed it on the table and asked whether the boy could really have used such a cheap knife without leaving a clear mark on his hand. An older man with a quiet voice looked at it closely. He had thought the witness was certain, but now he began to doubt the details. Although several men still wanted to finish quickly, they agreed to check the floor plan again. The knife stayed on the table while they talked, and the first juror’s plan to go home early changed. The vote was not settled that afternoon.",
+    "origin": "quality6-new",
+    "status": "candidate",
+    "usage": "test-only",
+    "review": {
+      "fit": 3,
+      "score": 60,
+      "quote": "He placed it on the table and asked whether the boy could really have used such ",
+      "natural": 3,
+      "level": 3,
+      "eligible": false,
+      "length": 144,
+      "why": "刀与手痕的质疑缺依据，且未点明全体一致规则。",
+      "logic": 3,
+      "status": "revise"
+    }
+  },
+  {
+    "work": "Secret Neighbor: Hello Neighbor Multiplayer",
+    "band": "N3",
+    "mode": "listening",
+    "sourceHash": "1ca26a23e9e84a5748293e2288b668b797bcbae5b05375f1d579fae50b88b3c8",
+    "text": "A: 昨日、壁の向こうで鍵の音がしてさ。子どもが入ったはずだったんだ。\nB: また？　うちの子も、あの家の前で立ち止まってたよ。\nA: だから、声をかけるか迷って。見かけたら知らせるべきかな。\nB: でも、あれは遊びのつもりかもしれない。誤解すると悪いよ。\nA: そう思って、門のそばで待ったんだ。すると、中の子が合図を送ってきた。\nB: 合図？　仲間を呼ぶやつ？\nA: うん。でも、その子の手に鍵が二つあった。一つは、本物じゃなかった。\nB: 偽物を使うわけだ。それなら、ただの探検とは言えないね。\nA: だから、すぐに知らせた。相手は顔を変えて、家の中へ戻った。\nB: なるほど。見ただけでは決められないってことか。\nA: ええ。鍵の数を見た瞬間、迷いが消えたよ。",
+    "origin": "quality6-new",
+    "status": "candidate",
+    "usage": "test-only",
+    "review": {
+      "fit": 4,
+      "score": 80,
+      "quote": "その子の手に鍵が二つあった。一つは、本物じゃなかった。",
+      "natural": 4,
+      "level": 4,
+      "eligible": false,
+      "length": 257,
+      "why": "伪钥匙用途略含糊，可补一句为何能判断真假。",
+      "logic": 4,
+      "status": "revise"
+    }
+  },
+  {
+    "work": "Secret Neighbor: Hello Neighbor Multiplayer",
+    "band": "N3",
+    "mode": "listening",
+    "sourceHash": "f2758934cd35c9f764907b66b1995d01858ca445216ae5a1aeda8a365e844ef3",
+    "text": "A: 地下室の鍵、もう見つけたんだって？　じゃあ、早くみんなの所に戻ろうよ。\nB: ちょっと待って。さっき、赤い帽子の子に「鍵を渡して」って言われたんだ。\nA: あの子なら、僕たちと一緒に来たじゃない。\nB: うん。でも、隣のおじさんが子どもに化けて、僕たちの中に混じってるんだよ。\nA: それで、あの子を疑ってるの？\nB: あの子が怪しいって決めたわけじゃないよ。ただ、二人きりで裏口まで来てほしいって言うからさ。\nA: そっか。もし相手がおじさんだったら、助けを呼んでも誰にも聞こえないね。\nB: だから、鍵は僕が持ったまま、みんなで地下室の前に集まろうって言ったんだ。\nA: で、あの子は？\nB: 振り向いたら、もういなかったよ。",
+    "origin": "quality6-edit",
+    "status": "candidate",
+    "usage": "test-only",
+    "review": {
+      "fit": 4,
+      "score": 75,
+      "quote": "隣のおじさんが子どもに化けて、僕たちの中に混じってるんだよ",
+      "natural": 4,
+      "level": 3,
+      "eligible": false,
+      "length": 251,
+      "why": "B对红帽子的怀疑依据是“单独去后门”的请求，但未说明为何这比“一起走”更可疑；可补一句“他特意避开其他人”来强化因果。",
+      "logic": 4,
+      "status": "revise"
+    }
   }
 ]
