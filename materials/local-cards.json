@@ -1,0 +1,1024 @@
+[
+  {
+    "work": "草叶集",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "自然意象与内心激情交织",
+      "relations": "惠特曼与自我",
+      "objects": "草叶",
+      "places": "纽约",
+      "society": "对生命本质的狂热探索",
+      "dilemmas": "在宏大宇宙与微小草叶间，如何安放灵魂的重量",
+      "tone": "狂野、抒情且充满生命力"
+    }
+  },
+  {
+    "work": "荒原",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "文字被筛选后的寂静",
+      "relations": "荒原与编辑",
+      "objects": "被删改的稿件",
+      "places": "无名的旷野",
+      "society": "保留真实还是迎合标准",
+      "dilemmas": "面对删减，是妥协还是坚守本真",
+      "tone": "冷峻而克制"
+    }
+  },
+  {
+    "work": "四个四重奏",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "旋律承载情感",
+      "relations": "四重奏与读者",
+      "objects": "乐谱与文本",
+      "places": "音乐与文学的交汇",
+      "society": "在艺术形式与人性共鸣间取舍",
+      "dilemmas": "探讨音乐如何重塑文学体验",
+      "tone": "深邃而内省"
+    }
+  },
+  {
+    "work": "鬼灭之刃 柱训练篇",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "严苛体能与剑技考核",
+      "relations": "柱与学徒",
+      "objects": "斩首刀",
+      "places": "训练场",
+      "society": "师徒传承的沉重",
+      "dilemmas": "因恐惧失误而犹豫挥刀",
+      "tone": "冷峻严厉"
+    }
+  },
+  {
+    "work": "间谍过家家 第三季",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "表面温馨实则致命",
+      "relations": "间谍与杀手",
+      "objects": "粉色泰迪熊",
+      "places": "过家家总部",
+      "society": "伪装成家庭主妇",
+      "dilemmas": "为保护家人需假装无辜",
+      "tone": "荒诞中透着冷峻"
+    }
+  },
+  {
+    "work": "咒术回战（动画）",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "以想象力具象化杀意",
+      "relations": "金发少年与黑猫",
+      "objects": "绘有图案的卡片",
+      "places": "现代都市的暗面",
+      "society": "守护同伴免受怪诞袭击",
+      "dilemmas": "面对强敌时，是坚守战术还是孤注一搏？",
+      "tone": "热血中透着对宿命的抗争"
+    }
+  },
+  {
+    "work": "关于我转生变成史莱姆这档事 第三季",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "史莱姆具社会性且能转生",
+      "relations": "史莱姆与人类",
+      "objects": "史莱姆蛋",
+      "places": "异世界城镇",
+      "society": "族群存续与个体情感的拉扯",
+      "dilemmas": "面对陌生访客，是警惕驱赶还是好奇接纳",
+      "tone": "轻快中带着荒诞"
+    }
+  },
+  {
+    "work": "紫罗兰永恒花园（动画）",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "警察与间谍身份交织",
+      "relations": "紫罗兰永恒花园",
+      "objects": "紫罗兰徽章",
+      "places": "日本",
+      "society": "卧底者渴望被认可",
+      "dilemmas": "发现同事竟是敌对组织成员，该举报还是沉默？",
+      "tone": "冷峻克制"
+    }
+  },
+  {
+    "work": "工作细胞：细胞大作战",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "免疫反应触发警报",
+      "relations": "免疫细胞与白细胞",
+      "objects": "荧光标记的病原体",
+      "places": "人体内部",
+      "society": "清除威胁以保护机体",
+      "dilemmas": "面对微小入侵者该优先追踪还是全面清扫",
+      "tone": "紧张而充满使命感"
+    }
+  },
+  {
+    "work": "Re：从零开始的异世界生活 第二季 后半",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "魔法与等级决定生存",
+      "relations": "艾莉娅与勇者",
+      "objects": "魔物",
+      "places": "异世界",
+      "society": "同伴羁绊与生存压力",
+      "dilemmas": "面对强敌是退缩还是以弱胜强",
+      "tone": "热血中夹杂对命运的抗争"
+    }
+  },
+  {
+    "work": "小林家的龙女仆 第二季",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "魔法与日常交织",
+      "relations": "小林与龙女仆",
+      "objects": "龙女仆",
+      "places": "公寓",
+      "society": "主仆间的无奈与包容",
+      "dilemmas": "面对家务与魔法的冲突，是选择完美解决还是维持现状",
+      "tone": "荒诞又温馨"
+    }
+  },
+  {
+    "work": "青春猪头少年不会梦到兔女郎学姐",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "时间静止的超能力",
+      "relations": "猪头少年",
+      "objects": "兔女郎学姐",
+      "places": "高中校园",
+      "society": "逃避社交的孤独",
+      "dilemmas": "想借静止时间整理仪容却怕被发现",
+      "tone": "荒诞又温柔的自嘲"
+    }
+  },
+  {
+    "work": "辉夜大小姐想让我告白～天才们的恋爱头脑战～",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "魔法与恋爱并存",
+      "relations": "大小姐与管家",
+      "objects": "怀表",
+      "places": "贵族学校",
+      "society": "维持身份与情感拉扯",
+      "dilemmas": "想帮忙却怕越界",
+      "tone": "傲娇中藏着温柔"
+    }
+  },
+  {
+    "work": "JOJO的奇妙冒险 石之海",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "细胞分裂",
+      "relations": "石之海",
+      "objects": "帽子",
+      "places": "监狱",
+      "society": "家族羁绊",
+      "dilemmas": "被囚者该为自由牺牲还是苟活",
+      "tone": "冷峻宿命"
+    }
+  },
+  {
+    "work": "刀剑神域进击篇：无星之夜",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "死亡即现实断线",
+      "relations": "神域玩家",
+      "objects": "无星之夜",
+      "places": "虚拟游戏世界",
+      "society": "玩家为生存组队",
+      "dilemmas": "面对断网危机，是独自逃生还是留守救援",
+      "tone": "紧张又无奈的生存焦虑"
+    }
+  },
+  {
+    "work": "埃罗芒阿老师",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "魔法需遵守伦理与责任",
+      "relations": "埃罗芒阿与学徒",
+      "objects": "魔杖与咒语",
+      "places": "魔法学院",
+      "society": "师徒传承与自我成长",
+      "dilemmas": "面对复杂咒语，是追求完美还是接受瑕疵",
+      "tone": "温柔坚定"
+    }
+  },
+  {
+    "work": "欢迎来到实力至上主义的教室",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "实力决定地位",
+      "relations": "学生与教师",
+      "objects": "黑板",
+      "places": "教室",
+      "society": "强者支配弱者",
+      "dilemmas": "被轻视者是否该挑战权威",
+      "tone": "冷峻且充满压迫感"
+    }
+  },
+  {
+    "work": "神曲",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "罪罚对应",
+      "relations": "但丁与但丁",
+      "objects": "钥匙",
+      "places": "地狱九层",
+      "society": "赎罪与救赎",
+      "dilemmas": "在罪与罚间徘徊",
+      "tone": "肃穆"
+    }
+  },
+  {
+    "work": "浮士德",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "以灵魂换取现世权力与青春",
+      "relations": "浮士德与魔鬼",
+      "objects": "契约文书",
+      "places": "地狱边缘",
+      "society": "出卖灵魂换取世俗成功",
+      "dilemmas": "面对诱惑时，是坚守本心还是追求极致成功",
+      "tone": "冷峻讽刺"
+    }
+  },
+  {
+    "work": "伊利亚特",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "时间非线性，记忆可被重构",
+      "relations": "伊利亚特",
+      "objects": "破碎的怀表",
+      "places": "荒原与废墟",
+      "society": "对过往的执念与遗忘的拉扯",
+      "dilemmas": "在重述旧梦时，该保留原貌还是赋予新意？",
+      "tone": "冷峻疏离"
+    }
+  },
+  {
+    "work": "奥德赛（文学）",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "英雄归乡却认不出亲人",
+      "relations": "奥德赛",
+      "objects": "船桨与星空",
+      "places": "古希腊史诗",
+      "society": "身份认同的撕裂",
+      "dilemmas": "面对熟悉却陌生的故土，是拥抱还是逃离？",
+      "tone": "苍凉而宏大的宿命感"
+    }
+  },
+  {
+    "work": "失乐园（弥尔顿）",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "罪人受罚与圣徒受赞",
+      "relations": "失乐园",
+      "objects": "羽毛笔",
+      "places": "地狱与天堂",
+      "society": "赎罪与永生",
+      "dilemmas": "读者在神圣与罪恶间权衡",
+      "tone": "庄严而悲怆"
+    }
+  },
+  {
+    "work": "贝奥武夫",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "巨兽横行，凡人需以血肉之躯对抗",
+      "relations": "贝奥武夫与怪物",
+      "objects": "巨斧与盾牌",
+      "places": "中世纪荒野",
+      "society": "为荣耀与责任而战",
+      "dilemmas": "面对无法战胜的敌人，是退缩保全性命，还是赴死以证勇气",
+      "tone": "粗犷豪迈"
+    }
+  },
+  {
+    "work": "吉檀迦利",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "灵魂与肉体的对话",
+      "relations": "吉檀迦利",
+      "objects": "诗卷",
+      "places": "印度",
+      "society": "对自由与束缚的辩证",
+      "dilemmas": "在渴望超越自我与安于当下之间徘徊",
+      "tone": "深邃而充满哲思"
+    }
+  },
+  {
+    "work": "园丁集",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "修剪即重塑",
+      "relations": "园丁与读者",
+      "objects": "被删改的段落",
+      "places": "文字花园",
+      "society": "保留原貌还是追求完美",
+      "dilemmas": "读者面对删改稿的犹豫",
+      "tone": "克制而审慎"
+    }
+  },
+  {
+    "work": "群山回唱",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "声音能重塑记忆与地形",
+      "relations": "群山回唱",
+      "objects": "旧收音机",
+      "places": "荒原与废墟",
+      "society": "寻找失落的亲人",
+      "dilemmas": "在噪音中辨认亲人的低语",
+      "tone": "苍凉而神秘"
+    }
+  },
+  {
+    "work": "简爱",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "阶级与身份决定命运",
+      "relations": "简·爱与简·爱",
+      "objects": "一封未寄出的信",
+      "places": "英国",
+      "society": "渴望被认可却恐惧被看穿",
+      "dilemmas": "面对真爱是否该隐瞒出身以保全尊严",
+      "tone": "克制而内省"
+    }
+  },
+  {
+    "work": "大卫·科波菲尔",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "维多利亚时代社会阶层与道德审判",
+      "relations": "大卫·科波菲尔",
+      "objects": "一袋金币",
+      "places": "19世纪伦敦",
+      "society": "财富诱惑与道德底线的拉扯",
+      "dilemmas": "面对意外之财，是私吞以解燃眉之急，还是归还以守清白？",
+      "tone": "冷峻而充满道德张力"
+    }
+  },
+  {
+    "work": "小妇人",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "阶级偏见与女性尊严",
+      "relations": "艾丝芭与马修",
+      "objects": "旧衣与针线",
+      "places": "新英格兰乡村",
+      "society": "渴望认可却怕被轻视",
+      "dilemmas": "邻居嘲笑旧衣，是否该隐瞒以迎合？",
+      "tone": "坚韧中透着隐忍"
+    }
+  },
+  {
+    "work": "鲁滨逊漂流记",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "文明秩序崩塌后的生存法则",
+      "relations": "鲁滨逊与“星期五”",
+      "objects": "漂流瓶与日记",
+      "places": "荒岛",
+      "society": "孤独中的自我对话与身份重构",
+      "dilemmas": "在野性生存与回归文明间挣扎",
+      "tone": "苍凉而坚韧的独白"
+    }
+  },
+  {
+    "work": "小王子",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "星球居民守护内心玫瑰",
+      "relations": "小王子与孤独老人",
+      "objects": "画着箱子的纸",
+      "places": "撒哈拉沙漠",
+      "society": "照料玫瑰即承担责任",
+      "dilemmas": "路人担忧箱中羊吃花，求画家补画围栏",
+      "tone": "童真里带点反问"
+    }
+  },
+  {
+    "work": "了不起的盖茨比",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "爵士乐与香槟象征奢靡",
+      "relations": "盖茨比与鲍勃",
+      "objects": "金色出租车",
+      "places": "1920年代纽约",
+      "society": "追求财富却迷失自我",
+      "dilemmas": "在虚荣与良知间挣扎",
+      "tone": "浮华"
+    }
+  },
+  {
+    "work": "爱丽丝梦游仙境",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "时间倒流与尺寸扭曲",
+      "relations": "爱丽丝与白兔",
+      "objects": "怀表",
+      "places": "地下奇境",
+      "society": "追寻者渴望答案",
+      "dilemmas": "路人问：若时间静止，你该赶路还是发呆？",
+      "tone": "荒诞"
+    }
+  },
+  {
+    "work": "小公主",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "父亲为保护她而囚禁她",
+      "relations": "小公主与父亲",
+      "objects": "窗上的花",
+      "places": "城堡",
+      "society": "父亲的爱与囚禁",
+      "dilemmas": "父亲是否该继续囚禁她",
+      "tone": "温柔而压抑"
+    }
+  },
+  {
+    "work": "秘密花园",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "花园象征内心秘密",
+      "relations": "秘密花园",
+      "objects": "钥匙",
+      "places": "隐秘角落",
+      "society": "守护秘密与暴露真相的矛盾",
+      "dilemmas": "读者在展墙前驻足，思考钥匙该交给谁",
+      "tone": "静谧而深邃"
+    }
+  },
+  {
+    "work": "彼得·潘",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "时间静止",
+      "relations": "彼得·潘与温迪",
+      "objects": "怀表",
+      "places": "永无岛",
+      "society": "逃避成长的责任",
+      "dilemmas": "在永恒快乐与遗忘自我间挣扎",
+      "tone": "轻盈且带点狡黠"
+    }
+  },
+  {
+    "work": "汤姆·索亚历险记",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "夏日的冒险与恶作剧",
+      "relations": "汤姆与弗雷德",
+      "objects": "藏宝图",
+      "places": "奥克维尔",
+      "society": "结盟与背叛的张力",
+      "dilemmas": "发现宝藏却面临是否分享的抉择",
+      "tone": "顽皮又带点叛逆的冒险"
+    }
+  },
+  {
+    "work": "绿野仙踪",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "魔法失效",
+      "relations": "仙蒂与王子",
+      "objects": "水晶鞋",
+      "places": "午夜钟声",
+      "society": "逃离与归属",
+      "dilemmas": "鞋合脚却撕裂生活",
+      "tone": "童话"
+    }
+  },
+  {
+    "work": "先知",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "预言者被误解与放逐",
+      "relations": "先知与诗人",
+      "objects": "镜子",
+      "places": "荒原",
+      "society": "被爱者渴望真实而非奉承",
+      "dilemmas": "信徒求神谕却拒听真话",
+      "tone": "冷峻而悲悯"
+    }
+  },
+  {
+    "work": "沙与沫",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "碎片化真理",
+      "relations": "沙与沫的哲思",
+      "objects": "沙粒与泡沫",
+      "places": "无定所",
+      "society": "存在与虚无的辩证",
+      "dilemmas": "在短暂与永恒间抉择",
+      "tone": "冷峻而深邃"
+    }
+  },
+  {
+    "work": "致青年诗人的信",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "诗歌是生命与激情的载体",
+      "relations": "青年诗人",
+      "objects": "信纸",
+      "places": "无具体地点",
+      "society": "对平庸的抗拒与对卓越的渴望",
+      "dilemmas": "在追求完美表达与保持情感真实间挣扎",
+      "tone": "激昂且充满理想主义"
+    }
+  },
+  {
+    "work": "这个杀手不太冷",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "杀手与女孩的共生",
+      "relations": "玛蒂尔与莱昂",
+      "objects": "一盆植物",
+      "places": "纽约公寓",
+      "society": "寻求庇护与守护",
+      "dilemmas": "邻居想赶走她，她坚持留下",
+      "tone": "冷峻中透着温柔"
+    }
+  },
+  {
+    "work": "泰坦尼克号",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "头等舱优先逃生",
+      "relations": "泰坦尼克号沉没",
+      "objects": "救生艇",
+      "places": "冰山与深海",
+      "society": "阶级差异下的生死抉择",
+      "dilemmas": "乘客在恐慌中争夺有限空间",
+      "tone": "悲壮与宿命"
+    }
+  },
+  {
+    "work": "盗梦空间",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "时间流速随层级递减",
+      "relations": "主角与梦境的嵌套",
+      "objects": "陀螺与折纸",
+      "places": "多重梦境空间",
+      "society": "主角渴望回归现实",
+      "dilemmas": "在无限循环中，你选择继续探索还是唤醒自己",
+      "tone": "冷峻、悬疑"
+    }
+  },
+  {
+    "work": "星际穿越",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "时间随引力流速变慢",
+      "relations": "星际穿越者与地球人",
+      "objects": "飞船与时间机器",
+      "places": "黑洞附近时空扭曲区",
+      "society": "为救亲人冒险穿越",
+      "dilemmas": "在地球等待的亲人已老，自己却年轻",
+      "tone": "震撼与宿命感"
+    }
+  },
+  {
+    "work": "楚门的世界",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "人死即成鬼",
+      "relations": "楚门",
+      "objects": "楚门",
+      "places": "楚门世界",
+      "society": "生死界限模糊",
+      "dilemmas": "鬼魂是否该被超度",
+      "tone": "冷峻"
+    }
+  },
+  {
+    "work": "当幸福来敲门",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "梦想需以汗水换取",
+      "relations": "父亲与儿子",
+      "objects": "破旧西装",
+      "places": "纽约街头",
+      "society": "渴望被认可与自我救赎",
+      "dilemmas": "在尊严与生存间抉择",
+      "tone": "坚韧而温情"
+    }
+  },
+  {
+    "work": "阿凡达",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "身心合一",
+      "relations": "人类与土著",
+      "objects": "连接神经",
+      "places": "蓝色星球",
+      "society": "掠夺资源",
+      "dilemmas": "为生存妥协还是守护家园",
+      "tone": "敬畏"
+    }
+  },
+  {
+    "work": "寄生虫",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "人偶共生",
+      "relations": "男主与寄生者",
+      "objects": "人偶",
+      "places": "首尔",
+      "society": "男主渴望掌控",
+      "dilemmas": "面对人偶的依赖，是继续喂养还是切断联系？",
+      "tone": "冷峻疏离"
+    }
+  },
+  {
+    "work": "忠犬八公的故事",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "狗对主人有绝对忠诚",
+      "relations": "八公与主人",
+      "objects": "旧皮夹克",
+      "places": "纽约中央公园",
+      "society": "八公不离不弃等待主人归来",
+      "dilemmas": "主人是否该为了效率放弃等待流浪狗",
+      "tone": "温情且执着"
+    }
+  },
+  {
+    "work": "头号玩家（电影）",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "现实破败，虚拟精彩",
+      "relations": "帕克与玩家",
+      "objects": "复活节彩蛋",
+      "places": "虚拟世界",
+      "society": "追求游戏成就",
+      "dilemmas": "在虚拟与现实间选择",
+      "tone": "热血且怀旧"
+    }
+  },
+  {
+    "work": "美丽人生",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "战争与和平的残酷对比",
+      "relations": "母亲与儿子",
+      "objects": "旧报纸与报纸上的战争新闻",
+      "places": "二战后的英国",
+      "society": "母亲为保护儿子而隐瞒真相",
+      "dilemmas": "邻居因报纸内容产生误解，儿子面临是否揭穿的抉择",
+      "tone": "温情中带着无奈"
+    }
+  },
+  {
+    "work": "里尔克诗选",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "诗句是灵魂的镜子",
+      "relations": "里尔克与读者",
+      "objects": "被划去的诗句",
+      "places": "寂静与深渊",
+      "society": "在保留与删减间寻找最纯粹的自我",
+      "dilemmas": "编辑犹豫是否该删去某句过于私密的独白",
+      "tone": "冷峻而自省"
+    }
+  },
+  {
+    "work": "聂鲁达诗选",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "诗歌承载历史与身份",
+      "relations": "聂鲁达与拉美",
+      "objects": "诗歌",
+      "places": "拉丁美洲",
+      "society": "文化认同与政治批判",
+      "dilemmas": "读者在韵律中权衡诗意与政治立场",
+      "tone": "激昂而深沉"
+    }
+  },
+  {
+    "work": "二十首情诗和一首绝望的歌",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "诗歌是爱的契约",
+      "relations": "诗人泰博与恋人",
+      "objects": "手稿",
+      "places": "墨西哥城",
+      "society": "渴望被爱又怕被看透",
+      "dilemmas": "在爱中保持距离还是沉溺？",
+      "tone": "炽热而绝望"
+    }
+  },
+  {
+    "work": "Apex Legends",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "大逃杀赛制",
+      "relations": "Apex英雄与观众",
+      "objects": "信号枪",
+      "places": "阿尔戈斯竞技场",
+      "society": "为生存抢夺物资",
+      "dilemmas": "在绝境中救队友还是独吞胜利？",
+      "tone": "紧张刺激"
+    }
+  },
+  {
+    "work": "PUBG: BATTLEGROUNDS",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "跳伞落地搜刮物资",
+      "relations": "孤僻海岛",
+      "objects": "空投箱",
+      "places": "辐射圈收缩",
+      "society": "为生存抢夺装备",
+      "dilemmas": "队友在毒圈边缘犹豫是救倒地者还是撤离",
+      "tone": "冷峻写实"
+    }
+  },
+  {
+    "work": "Counter-Strike 2",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "经济局与长枪局交替",
+      "relations": "CS2玩家与对手",
+      "objects": "AK-47",
+      "places": "全球地图",
+      "society": "为经济收益放弃防守",
+      "dilemmas": "队友抱怨你贪枪却赢了",
+      "tone": "冷峻竞技"
+    }
+  },
+  {
+    "work": "Grand Theft Auto V 增强版",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "犯罪与执法的灰色地带",
+      "relations": "GTA5",
+      "objects": "警星与通缉系统",
+      "places": "洛城与周边",
+      "society": "黑帮火拼与赏金猎人",
+      "dilemmas": "警方无人机锁定目标，玩家该弃车还是硬刚？",
+      "tone": "戏谑且充满黑色幽默"
+    }
+  },
+  {
+    "work": "Warframe 星际战甲",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "基因改造与意识上传",
+      "relations": "星际战甲与宿敌",
+      "objects": "战甲与武器",
+      "places": "虚空与轨道",
+      "society": "复仇与生存",
+      "dilemmas": "在任务中犹豫是否牺牲队友换取胜利",
+      "tone": "冷峻而充满战术感"
+    }
+  },
+  {
+    "work": "Big Walk",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "每一步都需独自丈量",
+      "relations": "孤独行者与无名的城市",
+      "objects": "磨损的鞋底与地图",
+      "places": "空旷的街道与高楼",
+      "society": "在效率与体验间徘徊",
+      "dilemmas": "面对岔路，是赶路还是驻足看云？",
+      "tone": "平静而疏离"
+    }
+  },
+  {
+    "work": "Mount & Blade II: Bannerlord",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "剑盾格斗与贸易",
+      "relations": "帝国与蛮族",
+      "objects": "生锈铁剑",
+      "places": "中世纪风格城镇",
+      "society": "为生存掠夺资源",
+      "dilemmas": "在饥饿的士兵与忠诚的骑士间抉择",
+      "tone": "冷峻务实"
+    }
+  },
+  {
+    "work": "World of Warships",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "钢铁巨兽遵循弹道与装甲物理",
+      "relations": "战舰与指挥官",
+      "objects": "主炮与鱼雷",
+      "places": "蔚蓝海域",
+      "society": "玩家权衡火力与生存",
+      "dilemmas": "面对敌方诱饵，是追击得分还是保全阵型",
+      "tone": "冷静且充满策略性"
+    }
+  },
+  {
+    "work": "Dota 2",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "阵营对立与英雄克制",
+      "relations": "英雄与阵营",
+      "objects": "远古物品",
+      "places": "幽暗森林",
+      "society": "阵营协作与资源争夺",
+      "dilemmas": "队友抢怪还是独吞",
+      "tone": "热血竞技"
+    }
+  },
+  {
+    "work": "黎明杀机",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "逃生门需集体开启",
+      "relations": "幸存者与屠夫",
+      "objects": "扳手",
+      "places": "废弃工厂",
+      "society": "协作求生与孤立无援的恐惧",
+      "dilemmas": "队友修机时突然断电，是继续修还是先躲藏",
+      "tone": "紧张压抑"
+    }
+  },
+  {
+    "work": "消逝的光芒2: 重装上阵版",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "病毒变异与资源匮乏",
+      "relations": "幸存者与变异者",
+      "objects": "医疗包",
+      "places": "辐射废土",
+      "society": "生存与道德的抉择",
+      "dilemmas": "在抢夺最后抗生素时，是优先救治同伴还是确保自己存活",
+      "tone": "冷峻而紧迫"
+    }
+  },
+  {
+    "work": "方舟: 生存飞升",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "意识上传永生",
+      "relations": "赛博族与AI",
+      "objects": "神经接口",
+      "places": "数字方舟",
+      "society": "逃避肉体衰亡",
+      "dilemmas": "在数据洪流中抉择保留人性还是追求效率",
+      "tone": "冷峻疏离"
+    }
+  },
+  {
+    "work": "Monster Hunter Wilds",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "生态平衡与怪物习性",
+      "relations": "怪物猎人：荒野",
+      "objects": "怪物生态图",
+      "places": "广袤荒野",
+      "society": "生存与狩猎的张力",
+      "dilemmas": "在追踪大型怪物时，是优先保护受伤队友还是抢占最佳射击位？",
+      "tone": "硬核且充满探索欲"
+    }
+  },
+  {
+    "work": "NBA 2K27",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "数据驱动的真实物理",
+      "relations": "虚拟球场",
+      "objects": "虚拟球衣",
+      "places": "全球赛场",
+      "society": "追求极致拟真",
+      "dilemmas": "面对操作失误，是重开还是硬扛",
+      "tone": "极客与竞技"
+    }
+  },
+  {
+    "work": "Resident Evil Requiem",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "记忆碎片具象化",
+      "relations": "伊迪丝与父亲",
+      "objects": "泛黄的日记本",
+      "places": "废弃的疗养院",
+      "society": "为拼凑真相而回溯",
+      "dilemmas": "在道德抉择中犹豫，是救一人还是保全局",
+      "tone": "压抑且充满悬疑"
+    }
+  },
+  {
+    "work": "刺客信条：英灵殿",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "信仰与血仇交织",
+      "relations": "维京与奥托",
+      "objects": "维京的斧头",
+      "places": "北欧荒野",
+      "society": "复仇与生存的拉扯",
+      "dilemmas": "在敌营中面对昔日战友，是拔刀还是隐忍",
+      "tone": "冷峻肃杀"
+    }
+  },
+  {
+    "work": "Palworld / 幻兽帕鲁",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "帕鲁可被捕捉、繁殖与驱使",
+      "relations": "帕鲁与训练师",
+      "objects": "帕鲁蛋",
+      "places": "开放世界",
+      "society": "为生存资源驱使伙伴劳作",
+      "dilemmas": "在恶劣环境为保护帕鲁而犹豫是否消耗珍贵道具",
+      "tone": "冷静务实"
+    }
+  },
+  {
+    "work": "使命召唤：战争地带",
+    "status": "unverified",
+    "origin": "local",
+    "card": {
+      "rules": "缩圈机制迫使玩家移动",
+      "relations": "战场与废墟",
+      "objects": "信号枪",
+      "places": "战区地图",
+      "society": "争夺空投物资",
+      "dilemmas": "队友犹豫是否救倒地同伴",
+      "tone": "冷峻紧张"
+    }
+  }
+]

@@ -43,5 +43,446 @@
     "kind": "edited",
     "cue": "从牌面分数和倍率的先后顺序引出争论，迁移词只自然出现一次。",
     "text": "A: Why did you move that Joker to the far right? It's the only decent one we've got.\nB: Precisely. I'd rather it doubled something worth doubling.\nA: It doubles the multiplier wherever it sits.\nB: Suppose we start at ten. Double it, then add four. What do we get?\nA: Twenty-four. Oh. Add four first and it's twenty-eight.\nB: And you were ready to discard a perfectly good hand.\nA: In my defence, rearranging the furniture rarely pays the rent.\nB: Tonight it might just get us past the blind."
+  },
+  {
+    "work": "Hela：鼠鼠奇旅",
+    "sourceHash": "37a522498f6626c4ecb17e2d7ee33783f50f85f5de4a6b49d5cc067ca144ba0d",
+    "band": "N5",
+    "mode": "listening",
+    "text": "A: このボタン、テーブルにする？\nB: ううん、くるまにする。",
+    "kind": "generated",
+    "cue": "参考2轮对话，从具体疑问切入，下一轮直接回应。样文约22字，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "未来简史",
+    "sourceHash": "751bcc30dfb5cabfdcdacac6278f7e859a6e071a9e8a69c77d4dbb2ae01d7f39",
+    "band": "N2",
+    "mode": "listening",
+    "text": "A: 最近、本を読む時間が減りましたね。スマホの勧めが便利すぎて。\nB: わかります。私も、何を読むか迷う前にアプリが「これがいい」と出してくるので、つい従ってしまいます。\nA: しかも、その勧めがかなり当たるんですよ。先週も、興味のないはずの分野の本でしたが、読み始めたら止まりませんでした。\nB: 便利ですよね。でも、その便利さに慣れると、自分で選ぶ力が弱くなる気もします。\nA: そうなんです。実は、先月から意識して、勧められた本を一度断るようにしています。自分で本屋を歩いて、表紙を見て選ぶんです。\nB: それで、何か変わりましたか。\nA: 最初は面倒でした。でも、選んだ理由が自分で説明できるので、読後の満足感が違います。勧めに任せた本は、読み終えても「なぜこれを選んだか」がわからなかったんです。\nB: なるほど。効率を取るか、自分の判断を取るか、ということですね。\nA: はい。だから今は、時間に余裕があるときだけ自分で選び、忙しいときはアプリに任せる、と決めました。全部を手放す必要はないと思います。\nB: いい折衷案ですね。私も、週末だけは自分で選んでみようかな。",
+    "kind": "generated",
+    "cue": "参考10轮对话，从一个观察切入，让对方追问原因。样文约405字，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "水族馆之谜",
+    "sourceHash": "5d4c362067386bc8920e9e15aff479c3d0582209dd75a7187cb84522509dbd69",
+    "band": "B1",
+    "mode": "listening",
+    "text": "A: Hey, can you open the staff door for me? I forgot my work badge in the office.\nB: Oh no. You know I'm not supposed to let anyone through after closing without a badge.\nA: I know, but I only need to grab my bag from the back room. It'll take one minute.\nB: The rule is strict because visitors could get into the tanks area. But you're not a visitor...\nA: Exactly. And you know me. We've worked together for two years.\nB: That's the problem. If I open the door and someone sees us, we both get in trouble.\nA: So what do I do? I can't leave without my bag.\nB: Wait here. I'll walk with you to the office and we can check with the supervisor together.\nA: That works. Thanks for not just saying no.\nB: Don't thank me yet. If she says no, you're walking home without your bag.\nA: Fair enough. Let's go before she leaves.",
+    "kind": "generated",
+    "cue": "参考11轮对话，从具体疑问切入，下一轮直接回应。样文约153词，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "金碗",
+    "sourceHash": "6d8149bf2cb0bdee2e2fceba85c5b4d40f6fead6f148d68fab3dee5ed3220460",
+    "band": "A1",
+    "mode": "listening",
+    "text": "A: The gold bowl is on the table. Is it for the party?\nB: Yes, it is a gift. Please do not move it.",
+    "kind": "generated",
+    "cue": "参考2轮对话，从具体疑问切入，下一轮直接回应。样文约22词，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "记住",
+    "sourceHash": "d6ecaae1f50de4659b6c6184fe94b6430aa6818dfdfa7ab9522803e11297777b",
+    "band": "N5",
+    "mode": "listening",
+    "text": "A: この写真、だれですか。\nB: おじいさんの友だちです。なくさないでください。",
+    "kind": "generated",
+    "cue": "参考2轮对话，从一个观察切入，让对方追问原因。样文约30字，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "Poly Bridge 3",
+    "sourceHash": "37a97789175f431cefd0a2d553c44b758aa30c599b1a62c748637ffc2bee4768",
+    "band": "A1",
+    "mode": "reading",
+    "text": "The bridge shakes. I add a steel cable.",
+    "kind": "generated",
+    "cue": "参考1段叙述，保留相似的信息密度。样文约8词，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "Tiny Glade",
+    "sourceHash": "4be2813645ccea5611fcf9097724a1382a84a61d2c27f3fe7036f91edf8f2af2",
+    "band": "N4",
+    "mode": "listening",
+    "text": "A: あの、庭の壁を少し動かしてみましたか。\nB: はい、動かしました。でも、なぜか屋根の形も変わりました。\nA: それは、この場所の決まりです。道や壁を変えると、家の細かいところも変わるんです。\nB: そうなんですか。知りませんでした。\nA: でも、壁を動かすと、あのアーチの見え方も変わりましたね。\nB: ええ、こちらから見ると丸く見えますが、反対側からは細く見えます。\nA: 面白いですね。では、道を少し曲げてみましょうか。\nB: いいですね。曲げたら、また何か変わるかもしれません。\nA: そうですね。まずは、ゆっくりやってみましょう。",
+    "kind": "generated",
+    "cue": "参考9轮对话，从一个观察切入，让对方追问原因。样文约210字，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "龙与魔女/BURN THE WITCH",
+    "sourceHash": "bf102783543f164a9e78b29b60d0c29f633faaa5ccac9ad45e90e728e80599b4",
+    "band": "N4",
+    "mode": "listening",
+    "text": "A: ねえ、今朝の帰り、掃除のおばさんに会ったよね。あの時、箒を隠してくれたでしょ。\nB: うん、見られたら困るから、すぐに机の後ろに置いたよ。でも、なんであんなに焦ってたの？\nA: あの人は表の世界の人だから、箒が浮いてるのを見たらびっくりするよ。だから、あの時はなんとかごまかしたんだ。\nB: そうか。じゃあ、次からは人通りの少ない道を通ったほうがいいね。見つかる前に、こっそり飛べばいいから。\nA: そうだね。でも、おばさんが親切だったから、後でお礼に何か持っていこうかな。\nB: いい考えだね。お礼を渡すついでに、箒の話はしないように気をつけてね。",
+    "kind": "generated",
+    "cue": "参考6轮对话，从一个观察切入，让对方追问原因。样文约230字，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "存在的瞬间",
+    "sourceHash": "ba293bf945b2226c7bcbb8999e495372c1de2a6c2177ea9a852a36653254c490",
+    "band": "N3",
+    "mode": "listening",
+    "text": "A: この写真、去年の夏のものなのに、部屋の音が全然思い出せないんだ。窓の外の音ばかり覚えている。\nB: 写真は静かすぎるからね。でも、どうして音のほうを気にするの？\nA: あの日、読書会の後でみんなと話したはずなのに、何を言ったかも分からなくて。写真だけ見ていると、その場にいなかったみたいで。\nB: じゃあ、次は写真を撮る前に、声を少し録っておく？\nA: そうすれば、想像ではなく、本当にそこにいた証拠になるね。\nB: うん。写真の横に短い音が残っているだけで、思い出しやすくなるかもしれない。\nA: 次はそうしてみる。",
+    "kind": "generated",
+    "cue": "参考7轮对话，从一个观察切入，让对方追问原因。样文约215字，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "弱势角色友崎君",
+    "sourceHash": "ab67c14eba0f1d2d0054bbf2446b705b151665aecff3d65cfd38cad3db74ecd2",
+    "band": "N3",
+    "mode": "listening",
+    "text": "A: 放課後、教室で一人でいる子に声をかけようと思ってたんだけど、隣のグループが変な顔をしてたからやめちゃった。\nB: うーん、それ、昨日話してた「教室クエスト」のやつだね。いきなり挨拶するより、まずノートを貸すとか、小さいミッションにしたほうがいいんじゃない。\nA: でも、ノートを貸すだけでも仲間外れにされるかもって思ったら、足が動かなくて。\nB: 分かる。でも、黙って見てるほうが後でずっと気になるよ。今日は帰り道で「明日ノート貸すね」って一言だけ言ってみたら？\nA: 一言だけなら……言えるかも。じゃあ、ゲーム機をしまうついでに、その子の席の前を通ってみる。\nB: いいね。返事がなくても、次につながるから。予定より小さく始めるのがコツだよ。\nA: うん、やってみる。言えなかったら、また相談するね。",
+    "kind": "generated",
+    "cue": "参考7轮对话，从一个观察切入，让对方追问原因。样文约296字，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "异形工厂（Shapez）",
+    "sourceHash": "423956517a5e8df0321779b3def2ec3a8f918a554bf45e5154439b706b509433",
+    "band": "A2",
+    "mode": "listening",
+    "text": "A: My line is stuck. The belt loops back to the cutter and nothing comes out.\nB: You cut the shape in half, so the two halves need different exits. They can't share one belt.\nA: Oh. So the left half goes to the dye machine and the right half goes to the stacker?\nB: Yes. Give each half its own path. Then the line can run.\nA: But rebuilding the whole line takes time. Can I just add one short belt?\nB: Try one short belt first. If it still jams, then rebuild.\nA: Okay. I'll add one belt and watch the cutter.\nB: Good. Keep it simple, and don't let the belts cross.",
+    "kind": "generated",
+    "cue": "参考8轮对话，从一个观察切入，让对方追问原因。样文约107词，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "水族馆之谜",
+    "sourceHash": "617278182c462580e1ca98f557d21a1b9825218a3fded1ecb60a3deddd283049",
+    "band": "B1",
+    "mode": "listening",
+    "text": "A: I thought the aquarium closed at six, but the staff door was still open when I walked past at half past.\nB: It does close at six. The back corridor stays open for staff until seven, though, so the cleaning team can finish up.\nA: That explains it. A colleague of mine had left his staff pass in his locker, and the guard wouldn't let him through the main entrance after closing.\nB: So how did he get in?\nA: I was about to lend him my pass, but then I remembered the rule — one pass, one person. If I'd handed it over, we'd both have been in trouble.\nB: Right. So what did you do instead?\nA: I walked him round to the side door and asked the supervisor to check his name on the list. She let him in, and he got his pass back.\nB: Good. It's awkward saying no to a friend, but the rules are there for a reason.",
+    "kind": "generated",
+    "cue": "参考8轮对话，从一个观察切入，让对方追问原因。样文约157词，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "马戏团",
+    "sourceHash": "1115a4492a90842d9d3ae63c3d0df60bce793f2c880898ef40a873c472f69deb",
+    "band": "B1",
+    "mode": "reading",
+    "text": "Every afternoon the tramp helped the circus crew set up the tent, and everyone assumed he would keep to the back. One evening the crowd mistook his juggling with a worn top hat for the real show. When he saw the animal trainer waiting with a whip and a worried face, he realized the applause could cost the man his job. So he kept juggling, but each time he caught the hat, he pointed toward the trainer and bowed low. The crowd turned to cheer the trainer instead. Although the tramp had never planned to perform, he walked out smiling, tipped his hat, and let the other man take the bow.",
+    "kind": "generated",
+    "cue": "参考1段叙述，保留相似的信息密度。样文约111词，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "绿色地狱",
+    "sourceHash": "0c8c3a8e9dfaff4d43179c69788c1665dffdb3df823a7b94087de8907dd64913",
+    "band": "B1",
+    "mode": "reading",
+    "text": "They had assumed the rain would stop by morning, so they had left the bandages outside the tent. When the storm came back, the cloth was soaked and useless. The woman’s leg had been cut on a branch, and the man’s own hand was bleeding too.\n\nAlthough both wounds looked small, they had learned that dirt and damp could make them worse. The man went through the wet camp and found one dry roll inside a sealed bag. He had planned to use it on himself, but he saw that the woman could not walk without help. He cleaned her cut and wrapped it first, then tied a strip of clean shirt around his own hand. The next day, her leg was steady enough to move, and they reached the river together.",
+    "kind": "generated",
+    "cue": "参考2段叙述，保留相似的信息密度。样文约132词，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "手绢上的花田",
+    "sourceHash": "77ed7d65b2dfb0f9548c83defdf86f7777815e921e4dd69aa2446e3616049aa8",
+    "band": "N5",
+    "mode": "listening",
+    "text": "A: この手ぬぐいの花、きれいですね。\nB: ええ。でも、取ってはいけません。",
+    "kind": "generated",
+    "cue": "参考2轮对话，从一个观察切入，让对方追问原因。样文约27字，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "异形工厂2",
+    "sourceHash": "0c366cc20173b794d4e821e6011ddeb0c2488bb79c42325c538c09c78ec36180",
+    "band": "N5",
+    "mode": "listening",
+    "text": "A: きょう、あかいかたちがおおいですね。\nB: いろのきかいをまちがえました。ぜんぶ、あかです。",
+    "kind": "generated",
+    "cue": "参考2轮对话，从一个观察切入，让对方追问原因。样文约37字，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "流星之绊",
+    "sourceHash": "785f154c7b1a8e330e7f82ab5d6fa76dca43f5122e69b1106af7e9c5dd008a36",
+    "band": "N3",
+    "mode": "listening",
+    "text": "A: 兄さん、さっきの客、どこかで見た気がするんだ。新聞の写真に似てた。\nB: 新聞？あの夜の記事か。でも、似てるだけじゃないか。\nA: 店の前を何度も見てたんだ。呼び止めようとしたら、もういなかった。\nB: 警察に言うか。でも、違ってたら店の評判に関わる。\nA: そう思って、まだ言えてない。このままだと、何も知らなかったふりをしてるみたいで落ち着かない。\nB: 明日の朝、写真を確認しよう。それから決めても遅くない。\nA: うん。今夜は店じまいの前に、もう一度入り口を見てみる。\nB: 俺も一緒に見る。あの夜のことは、忘れられないから。",
+    "kind": "generated",
+    "cue": "参考8轮对话，从一个观察切入，让对方追问原因。样文约213字，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "天堂电影院",
+    "sourceHash": "77f9047a16350d1e6d98785df2ae165b1800eb0f56b9e89bef3fc42f594bdf82",
+    "band": "N3",
+    "mode": "reading",
+    "text": "神父が目を離した隙に、映写技師は手早くハサミを動かし、キスシーンを切り落とした。その夜、少年が切り落とされたフィルムを懐に隠して帰るのを、隣の家の男が目撃した。男は迷った。告げれば少年は映画館から追い出され、黙っていれば規則を破ることになる。\n翌朝、男は映画館へ行き、映写技師に小さな声で尋ねた。「あの子は、どうなるんでしょうか。」技師は黙って、切り落としたフィルムの入った缶を棚にしまった。「あれは、見せてはいけないものだ。でも、捨てるものでもない。」男はうなずき、少年には何も言わなかった。少年はそれからも映画館に通い、技師の隣で映写機の光を見つめ続けた。",
+    "kind": "generated",
+    "cue": "参考2段叙述，保留相似的信息密度。样文约251字，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "房产达人",
+    "sourceHash": "b5ce878727d913803968740c84efcda734db7fa32ffe23179cfcf96d6e967729",
+    "band": "N3",
+    "mode": "reading",
+    "text": "隣の部屋の改装が終わったと聞いて、廊下に出てみた。塗料のにおいがまだ少し残る中、壁の落書きがきれいに消えていた。ただ、消えたのは落書きだけではなかった。壁に貼ってあった管理組合のお知らせまで、白く塗りつぶされていた。お知らせには、来週の排水管の工事の日取りが書いてあった。私は慌てて大家さんに電話した。大家さんは苦笑いしながら、「あの改装屋さん、親切でやってくれたんだろうけど」と言った。結局、工事の日程は大家さんが直接聞き直すことになり、私は貼り直しを手伝うことになった。白い壁はきれいになったけれど、私たちは一日分の予定を狂わされた。親切な行動が、思いがけない手間を生むこともあるのだと知った。",
+    "kind": "generated",
+    "cue": "参考1段叙述，保留相似的信息密度。样文约276字，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "百武装战记",
+    "sourceHash": "66ebb12c8a9ea4a4a66b717a7dfc1ab0d8bfcd3e981179b0995f7fcf426db790",
+    "band": "N3",
+    "mode": "listening",
+    "text": "A: 見て、あの二人、また訓練場の順番でもめてる。止めに入る？\nB: うーん、片方だけ味方したと思われたら嫌だな。でも放っておくと、武器を構え始めるかも。\nA: そこなんだよ。あの武具、使う人の意思に反応しないと起動しないんだろ？　怒ったまま振り回したら、逆に動かなくなって危ない。\nB: そうか、強く握るほどいいわけじゃないんだ。じゃあ、俺が審判の札を借りてこよう。順番を決めるのは学園の規則だから。\nA: いいね。点数で揉めるなら、公式の記録を見せれば済む。俺は二人を引き離してくる。\nB: 頼んだ。……あ、来た。二人とも、ちょっと待って。記録係に確認してからにしよう。\nA: はあ、収まった。結局、武器より先に頭を冷やすのが一番効いたな。\nB: だね。次の訓練、俺たちも順番を守らないと。",
+    "kind": "generated",
+    "cue": "参考8轮对话，从具体疑问切入，下一轮直接回应。样文约282字，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "等伯",
+    "sourceHash": "95a0e44fa572723b3c3088cb5a4898513e378f55f6a514dbe0745e533822f83d",
+    "band": "A2",
+    "mode": "listening",
+    "text": "A: Look at the lower part of the painting. It is empty.\nB: Yes, the painter left the space for mist. It makes the mountain seem far away.\nA: But our guest thinks it is unfinished. He wants us to fill it with trees.\nB: Tell him the mist is part of the picture. If we paint trees there, the mountain will look near.\nA: He may not listen. He pays for the picture.\nB: Then ask him to step back. From far away, he will see why it is empty.\nA: I will try. If he still disagrees, I will ask the painter to explain it himself.",
+    "kind": "generated",
+    "cue": "参考7轮对话，从一个观察切入，让对方追问原因。样文约101词，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "小森林 夏秋篇",
+    "sourceHash": "26e97302c6feb7c38663eea2c08ceae0ece7f1777f3c4f0c695866e8f84adb78",
+    "band": "A2",
+    "mode": "listening",
+    "text": "A: That basket of tomatoes is too big for me. I can't eat them all before they go bad.\nB: Just give some to the old man down the lane. He always shares his rice with us.\nA: He'll think I'm returning his kindness, and he'll feel bad.\nB: Then leave them by his gate and walk away fast.\nA: I did that, but he was already in the yard, picking beans.\nB: So what did he say?\nA: Nothing. He just smiled and added a jar of pickles to my basket.\nB: Now you have pickles to share. That's how it works here.\nA: Yes, but now my basket is heavy again.",
+    "kind": "generated",
+    "cue": "参考9轮对话，从一个观察切入，让对方追问原因。样文约104词，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "异形工厂（Shapez）",
+    "sourceHash": "d993ab0f7dc49a75524fe1dd225c9c25806c82e64cb10e62493886cc587c5835",
+    "band": "A2",
+    "mode": "listening",
+    "text": "A: The line stopped again. My shapes can't get to the machine.\nB: Look here. Two belts cross, but they're on the same level, so everything piles up.\nA: I thought they would pass over each other.\nB: They can't. One has to go around, or you need a layer to lift it.\nA: Unrolling the whole line will take forever.\nB: Then cut it at this corner and send the shapes the long way. It's ugly, but it keeps moving.",
+    "kind": "generated",
+    "cue": "参考6轮对话，从一个观察切入，让对方追问原因。样文约75词，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "东京八平米",
+    "sourceHash": "d188a33b1bbf5416407037dbd075e56152058346b4b151e7b7e0904fe50c9fd7",
+    "band": "B1",
+    "mode": "reading",
+    "text": "I had lived in my eight-square-meter room for only two weeks when the hallway began to feel smaller. My neighbor often walked past my door on her way to the stairs, and her bag kept brushing the boxes I had left outside. I had assumed the boxes were harmless because they stood against the wall. Then one morning she stopped and said, “Sorry, but I can’t get through easily.” I wanted to keep the peace, so I said nothing at first. Although the space was tiny, I did not want to make her feel unwelcome. That evening I moved the boxes inside and put them under the low table. When she passed the next day, she smiled and said, “Much better.” I had thought the problem was only about storage, but it was also about sharing a narrow path. My changed plan was simple: keep the hallway clear, even if my room felt tighter.",
+    "kind": "generated",
+    "cue": "参考1段叙述，保留相似的信息密度。样文约154词，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "翼星求生 ICARUS",
+    "sourceHash": "5b7a1315c54ccd5714f6ba3db46e2b0a99c6ca15a7cc39579ca29ec77c4a1eeb",
+    "band": "B1",
+    "mode": "listening",
+    "text": "A: I fixed my neighbor's oxygen valve this morning. He'd been breathing from a spare tank all night, so I tightened the seal and checked the gauge.\nB: That's kind of you. Did he make his task deadline?\nA: No. He missed it by twenty minutes. Although the valve was fine, the job beacon had already shut down. The surface weather was getting worse, so the station pulled him up before he could finish.\nB: So your help cost him the reward.\nA: I hadn't thought about the timing. I assumed a small repair wouldn't matter. When I found out, I went straight to him and told him the truth.\nB: How did he take it?\nA: He laughed and said he'd rather breathe than win. Then we agreed on a rule: next time, I check the beacon timer first.\nB: Fair. A good neighbor knows when to wait.",
+    "kind": "generated",
+    "cue": "参考8轮对话，从一个观察切入，让对方追问原因。样文约141词，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "坐上冰火箭去太阳",
+    "sourceHash": "121491cc141ff419ac154aab51ab1360446296ba413a08874a83771cb0e334a1",
+    "band": "B2",
+    "mode": "listening",
+    "text": "A: The illustrator sent back the cover sketch for the reading group’s next book. It’s an ice rocket lifting off, and the sun ahead is bright and close. Honestly, I’d assumed she’d draw it melting.\nB: That’s the obvious choice, isn’t it? But a rocket made of ice would melt long before it got anywhere near the sun. So why does the image still work?\nA: Because the book’s title isn’t a promise, it’s a question. The cover should make you wonder how far it can possibly go, not tell you how it ends.\nB: I see the logic, but I’d hesitate. The title already raises the question. If the picture answers it with a bright, intact rocket, the reader never has to imagine the danger. The melting version, on the other hand, makes the contradiction visible and lets people argue about it.\nA: True. Yet a cover that shows the rocket dissolving might feel too final, as if we’re spoiling the whole point before anyone opens the book.\nB: Then suppose she drew both: the rocket lifting off, with the ice already beginning to soften at its base. That keeps the sense of departure while hinting at what’s coming.\nA: That’s a compromise I can defend. It doesn’t decide the story for the reader. I’ll ask her to try it, and we’ll show the group both versions and let them choose.\nB: Good. And if they pick the melting one, at least we’ll have a lively meeting.",
+    "kind": "generated",
+    "cue": "参考8轮对话，从一个观察切入，让对方追问原因。样文约240词，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "孤独鸽",
+    "sourceHash": "1603f852fd492ba46dae524c78083de9075cf59d490ebd645d9132dde0cd7f68",
+    "band": "B2",
+    "mode": "listening",
+    "text": "A: I saw Shorty sitting behind the wagon with his hat over his face while the herd kept drifting toward the creek. If I report him, he loses his wages and maybe his place on the drive, but if I keep quiet, every man will think the rules mean nothing.\nB: You sound more worried about his pride than the cattle. A man’s word is his saddle out here; if he says he’ll take a watch, the rest of us sleep on that promise. Still, I wouldn’t march him to the boss before I’d heard him out.\nA: What would you say, then? That he was tired? Everybody’s tired. The boss would call that an excuse, and he’d be right.\nB: I’d tell Shorty privately that I saw him and that he owes the next watch to the man who covered for him. If he takes it, the promise stands and the herd stays safe. If he laughs it off, I go to the boss and say so plainly. That way I’m not protecting the laziness, only giving the man a chance to keep his word.\nA: And if he turns on you for meddling?\nB: Then I’ve lost a friend who wasn’t worth the coffee I’d poured him anyway. But I’d rather lose him over a fair warning than over a silent lie.",
+    "kind": "generated",
+    "cue": "参考6轮对话，从一个观察切入，让对方追问原因。样文约218词，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "恶魔",
+    "sourceHash": "0af9dadd8dceb1736f6802ded5183618acec8bb4bb1684f3310e1179654563d4",
+    "band": "B2",
+    "mode": "listening",
+    "text": "A: I saw him on the stairs last night, carrying a small bottle. He tried to hide it behind his coat.\nB: So you think it's medicine?\nA: I think it's medicine, and that's what worries me. She's been quiet for weeks. If I ask her, she'll say I'm imagining things.\nB: But if you say nothing and something happens, you'll blame yourself.\nA: Exactly. That's why I'm considering a compromise: I won't ask her directly. I'll mention to the concierge that the bathroom pipe in their flat is dripping.\nB: You'd use the leak as an excuse to get into the flat?\nA: It's the only way I could see the bathroom without accusing anyone. If the bottle is on the shelf, I'll know it's not a secret. If it's hidden, I can say I noticed it by accident.\nB: The concierge will talk. Everyone on this street talks.\nA: Yes, but the neighbours will pretend they heard nothing. That's how this building works. The question is whether pretending is safer than speaking plainly.\nB: And if she's the one hiding it from him?\nA: Then my visit changes nothing, and I've only made myself look foolish. Still, I'd rather look foolish than do nothing.\nB: Then knock at a reasonable hour. And take your keys, so you can leave quickly.",
+    "kind": "generated",
+    "cue": "参考12轮对话，从一个观察切入，让对方追问原因。样文约210词，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "使命召唤",
+    "sourceHash": "11b75fecaddb5e539dcbe1e549104f4c598308c6e7e483b1872b74df12405983",
+    "band": "C1",
+    "mode": "listening",
+    "text": "A: You're not seriously suggesting we keep them. Two tags, two names, and a widow somewhere waiting for a knock she's been dreading for months.\n\nB: I'm suggesting we're not the ones who should be knocking. We're a mile inside hostile ground with a compromised route and a patrol sweep in ninety minutes. Handing those over means telling someone where we were, when, and how we got out. That's not sentiment. That's operational exposure.\n\nA: So we let the families keep waiting because a route might be exposed? Command can authorize a discreet channel. We've done it before.\n\nB: We've done it when the channel was clean. Right now it isn't. And before you say it, no, I'm not comfortable either. But there's a difference between discomfort and dereliction. My job is to bring the team back and the information with them.\n\nA: Your job is also not to decide which dead men get acknowledged. That's above your pay grade and mine.\n\nB: Agreed. Which is why I'm not deciding it. I'm logging the tags, sealing them, and passing them up the chain with a request for delayed notification. No names on the net, no coordinates in the message. If the intelligence officer clears it, the families hear from a chaplain, not from us.\n\nA: And if it's denied?\n\nB: Then it's denied in writing, and that's on someone with the authority to carry it. Not on two exhausted people improvising at a checkpoint. Look, I know what you're really asking. You want to be the one who did the decent thing. I understand that. I've stood where you're standing.\n\nA: It's not about being decent. It's about not letting a man's last identity sit in a pouch until the paperwork catches up.\n\nB: Then let's make the paperwork move. I'll flag it priority, cite the circumstances, and ask for confirmation of delivery. That's a legitimate ask. What I won't do is carry names across a live route because it feels cleaner.\n\nA: Fine. Priority flag, delayed notification, confirmation of delivery. But I want my name on the request too.\n\nB: That I can do. Two signatures, one sealed pouch, and a hard deadline before we move. If the answer isn't back by then, we take the tags with us and hand them over at the rear. Nobody's forgotten. Just not today, and not from us.",
+    "kind": "generated",
+    "cue": "参考12轮对话，从一个观察切入，让对方追问原因。样文约384词，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "即使以最微弱的光",
+    "sourceHash": "6ce42f7e64aa637796c52f76ea6ea6f1199a5e25b578343eece013d3b8f929e0",
+    "band": "A1",
+    "mode": "reading",
+    "text": "A woman reads a book to a small group. She asks, \"Is this page hard?\" A girl says, \"No, I read it.\"",
+    "kind": "generated",
+    "cue": "参考1段叙述，保留相似的信息密度。样文约22词，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "记住",
+    "sourceHash": "b2b96d6fbd96a0190b9e5713909e730c31c26733e802fc04dfa4ee72928b4b35",
+    "band": "N5",
+    "mode": "listening",
+    "text": "A: おじいさん、またしゃしんをさがしていますか。\nB: うん。かおがおもいだせないんだ。",
+    "kind": "generated",
+    "cue": "参考2轮对话，从一个观察切入，让对方追问原因。样文约34字，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "被强制抛弃的人",
+    "sourceHash": "a36110e329e03c15965b73e1dec5a5f19d005486809ce1bec66ba29990549645",
+    "band": "N4",
+    "mode": "listening",
+    "text": "A: あの人の話、いい内容だったよね。でも顔は出せないって。\nB: うん。声だけなら、と言ってた。名前も出さないでほしいって。\nA: 展示で、どう見せる？\nB: 顔の写真はやめて、手もとだけ撮ろうか。話した内容は、そのまま書く。\nA: 手もとだけなら、本人もいいかな。\nB: うん。声は録音を使って、写真は手だけにする。\nA: じゃあ、その形で頼んでみる。断られたら、文字だけにする。\nB: そうしよう。伝えたいことが残ればいいから。",
+    "kind": "generated",
+    "cue": "参考8轮对话，从一个观察切入，让对方追问原因。样文约163字，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "Tiny Glade",
+    "sourceHash": "e24c5f338da6184ada7a14cb1b6fde227ad46d18ac807d2acc26ca654db389cf",
+    "band": "N4",
+    "mode": "listening",
+    "text": "A: あの道、少し左にずらしてみたらどうかな。塀のほうも変わるかもしれないよ。\nB: ずらすと、何が変わるの？見た目だけかな。\nA: さっき試したら、塀の窓が小さくなった。道の向きで変わるみたい。\nB: へえ、おもしろいね。じゃあ、反対側からも見てみようよ。\nA: うん。同じ門なのに、こっちからだと広く見える。\nB: ほんとだ。道を曲げるだけで、家の顔も変わるんだね。",
+    "kind": "generated",
+    "cue": "参考6轮对话，从一个观察切入，让对方追问原因。样文约144字，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "异形",
+    "sourceHash": "bbc1ff57aa5797318af66793384f4a53cb4ce67ccbb176d9b3cfaac2b344939d",
+    "band": "N3",
+    "mode": "listening",
+    "text": "A: 隣の部屋から、変な鳴き声がずっと聞こえてるんだ。何か小さな生き物を連れて帰ったみたいで。\nB: この船では、持ち込みはすぐに申告しないといけない決まりだよ。まずは管理室に知らせたほうがいい。\nA: でも、まだ本当に何か分からないし、もし誤報だったら騒ぎになるだけだよね。\nB: そういう考えが一番危ない。先週、別の区画でも同じように様子を見ていたら、結局みんな閉じ込められた。\nA: そんなことになっていたんだ。じゃあ、すぐに連絡するよ。少しでも早いほうがいい。\nB: そうして。申告したら、きみの部屋も念のため調べられるかもしれないけど、我慢してね。",
+    "kind": "generated",
+    "cue": "参考6轮对话，从一个观察切入，让对方追问原因。样文约235字，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "鬼武者 Way of the Sword",
+    "sourceHash": "6be1104e1dae33ccd76aa4f47dc19c225973711fbffc49df495653249a1cf985",
+    "band": "N3",
+    "mode": "listening",
+    "text": "A: この街並み、昔の絵にもそっくりだね。ガイドの人も驚いてた。\nB: でも、あの赤い橋だけは違うらしいよ。昔の記録には、もっと狭くて木の橋だったって。\nA: え、じゃあ今見てるのは想像の景色なの？\nB: 半分はね。町の形は古い図面から作ったけど、橋は観光客が渡りやすいように変えたって。\nA: なるほど。じゃあ、どこまでが本当か分からなくなりそうだ。\nB: だから、案内の旗に印があるんだ。赤は想像、青は記録に残ってる場所って。\nA: それなら、見ながら歩いても迷わないね。さっきの旗、青だったっけ。\nB: ううん、赤だった。あの橋は、昔の人が見たら驚くかもしれないね。\nA: でも、想像も含めて町の歴史なんだね。少し納得した気がする。",
+    "kind": "generated",
+    "cue": "参考9轮对话，从一个观察切入，让对方追问原因。样文约255字，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "Craft The World",
+    "sourceHash": "e98072618e8e16fb50517b623bc4180250ac5b00f47f634b13194883f0267419",
+    "band": "N3",
+    "mode": "reading",
+    "text": "夕方、地下の坑道で新しい鉱脈が見つかった。壁の向こうは岩が薄く、奥に青い光が漏れている。掘れば鉄がまとめて取れるが、この場所は夜になると怪物が現れる道でもあった。\n\n「今日は掘らないほうがいい。壁を塞いで、夜を越えよう」\n古株の作業長は、松明を壁に近づけて言った。若い一人は地図を見ながら首を振る。\n「でも、あと少しで鉄が足りる。明日の朝まで待てないよ」\n\n作業長はしばらく黙って、採掘用のつるはしを手から離した。壁の前に木の柵を置き、残りの時間は地下の通路を広くして、逃げ道を作ることにした。夜が来ると、岩の向こうから音が聞こえた。柵は何度か揺れたが、壊れなかった。\n\n朝、壁の向こうから青い光が消えていた。掘った通路の奥には、鉄ではなく水が滲んでいた。若い一人は肩を落としたが、作業長は柵を外しながら笑った。\n「鉄は逃げない。でも、夜は待ってくれないんだ」",
+    "kind": "generated",
+    "cue": "参考7段叙述，保留相似的信息密度。样文约335字，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "猫和老鼠 旧版",
+    "sourceHash": "1c7d21ccede7a49deff0c0e6c66e450145af53e1711436ddfe5d57c3cf4c7eb3",
+    "band": "N2",
+    "mode": "listening",
+    "text": "A: 隣の家の猫がまたうちの庭に来て、こっちのネズミと追いかけっこを始めたんですよ。もう三回も。\nB: あの二匹なら、怪我してもすぐ元に戻るから心配いらないんじゃないですか。\nA: 怪我より困るのは、追いかけっこの途中でうちのチーズまで持ち出されることです。しかも猫は捕まえられないくせに、ネズミのほうが堂々と食べてるんです。\nB: それは腹が立ちますね。でも、割って入ると余計こじれますよ。あの二匹、外から来たものには案外そろって立ち向かいますから。\nA: それを分かっていても、台所の戸を開けっぱなしにされるのは我慢できません。今朝も棚の下に挟まって、踏み台を直す羽目になりました。\nB: じゃあ、チーズの置き場所を変えてみては。あのネズミは匂いをたどるので、高い棚に移せば手が出しにくいはずです。\nA: 試したんです。そしたら捕まえる道具を仕掛け始めて、猫のほうが引っかかって大騒ぎになりました。\nB: やっぱり、あの二匹の喧嘩に口を出すのは避けたほうがよさそうですね。こちらは見守るだけにして、大事なものは戸の奥にしまっておきましょう。\nA: そうですね。見て見ぬふりは悔しいですが、巻き込まれるよりはましです。",
+    "kind": "generated",
+    "cue": "参考9轮对话，从一个观察切入，让对方追问原因。样文约442字，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "异形工厂（Shapez）",
+    "sourceHash": "eb9ec85bef97a4d90259178ff6575adedb4a21e8a82afadb3260f2cfb47c009f",
+    "band": "A2",
+    "mode": "listening",
+    "text": "A: Look at my line. The belts go round and round. Nothing comes out.\nB: I see. You put the machine after the turn. The shapes cannot reach it.\nA: Should I pull the belts up and build again?\nB: Not all of them. Cut one small part. Then the line is straight.\nA: Good. I cut the belt here. Now the shapes go to the machine.\nB: Yes! And the line looks clean too.\nA: Next time I will plan first. Then I will lay the belts.",
+    "kind": "generated",
+    "cue": "参考7轮对话，从一个观察切入，让对方追问原因。样文约81词，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "小说的兴起",
+    "sourceHash": "c6718d3dff35627fde53db078d2885d3ea0e2fdd8d91891528706bef544337b2",
+    "band": "B1",
+    "mode": "reading",
+    "text": "My cousin lent me a letter-book that a young woman in London had written to her friend. He said it was a true story. I read it in the coffee house, and the man beside me asked about it. When I said it was a novel, he laughed. \"Novels are lies,\" he said. \"A letter is different. Someone wrote it with her own hand.\"\n\nI did not want to correct him, so I said, \"The writer makes it look like a letter. That is how it feels real.\" He thought for a moment, then asked me to read a page aloud. I did. He listened closely and said the woman sounded like his sister. After that he borrowed the book for a week. When he returned it, he told me he had started writing to his own sister again. \"If a made-up letter can do that,\" he said, \"I may as well write a real one.\"",
+    "kind": "generated",
+    "cue": "参考2段叙述，保留相似的信息密度。样文约156词，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "刺青杀人事件",
+    "sourceHash": "e3566c3a8201700500126e4877cdc1fa02e6409355270d078dcfee7c60a2d96b",
+    "band": "B1",
+    "mode": "listening",
+    "text": "A: You look worried. Did something happen at the shop?\nB: Yes. A customer came in today and showed me a photo of a man's back. There was a tattoo on it, and I was sure I had seen the same pattern before.\nA: So you thought the man in the photo was someone you knew?\nB: At first, yes. But when I looked again, I couldn't tell if I had really seen him or only the photo. The pattern was very unusual, and it stayed in my mind.\nA: What did you do then?\nB: I didn't tell the customer anything. If I had said the wrong name, I could have caused trouble for an innocent person. So I asked him to wait and went to check my old notes.\nA: And what did you find?\nB: I found that I had drawn the pattern from a book, not from a real person. So I told the customer the truth. He was disappointed, but he thanked me for being careful.",
+    "kind": "generated",
+    "cue": "参考8轮对话，从具体疑问切入，下一轮直接回应。样文约163词，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "绿色地狱",
+    "sourceHash": "fdf304eb19e8c5baf1b796b5eafc1c8981d7c070da81dfef8923af4724df74ea",
+    "band": "B1",
+    "mode": "reading",
+    "text": "The rain had not stopped since we left the camp, and by noon my hand was bleeding again. My companion had a deeper cut on his leg, and we had only one roll of cloth left. At first I planned to use half on each of us, so nobody would feel treated unfairly. That plan failed quickly. The cloth was too thin when torn in two, and his leg began to look red and swollen. I understood then that sharing equally was not the same as helping. So I washed my own cut with boiled water and wrapped his leg with the whole roll. He watched me in silence, then handed me his last dry biscuit. We still did not fully trust each other, but that night we both slept a little better.",
+    "kind": "generated",
+    "cue": "参考1段叙述，保留相似的信息密度。样文约133词，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "司辰之书",
+    "sourceHash": "7b0bb834a234bbed11524f86632963897707368f2dcd88d287417d6eb7f32d23",
+    "band": "B1",
+    "mode": "reading",
+    "text": "A visitor came to the library asking for a book about quiet gardens. She could only remember the cover: dark green, with a small gold tree. I asked what language it was in, but she shook her head. “I don’t know. I just saw it once.”\n\nThat was the difficulty. Our shelves are arranged by language first, and only then by subject, so the same book can live in two very different places depending on how it is catalogued. I first searched the English shelves, but nothing matched her description. Then I tried the shelves for books in other languages, where the covers are less familiar to me.\n\nAfter an hour, I found it. The book had been moved because a new catalogue note said it belonged with the garden books, not the travel books. The visitor laughed. “So the shelves know more about it than I do.” I wrote the shelf mark on a slip for her, so she could find it again without remembering the cover.",
+    "kind": "generated",
+    "cue": "参考3段叙述，保留相似的信息密度。样文约168词，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "文学讲稿",
+    "sourceHash": "07d519e0568e36e1f376caa52a332c8b1dc0a5ae83471ef568976bb18beda616",
+    "band": "C1",
+    "mode": "listening",
+    "text": "A: You look as though you've been arguing with a book for the better part of an hour.\nB: I have, more or less. I came in to hear the lecture on the novel, and the man opened by reading two paragraphs aloud and pausing on a single comma.\nA: That's his method, isn't it—drag the reader back to the page itself rather than the plot summary they arrived with.\nB: Which is precisely where I object. I've taught that novel for years, and I read it as a study in moral evasion. He spent twenty minutes on the rhythm of a sentence about a staircase.\nA: And you found the staircase trivial?\nB: I found it beside the point. If a character lies to his family, I want the lie examined, not the way the light falls on the banister.\nA: Suppose, though, that the banister is doing the lying. Suppose the sentence keeps turning away from the honest word, the way the man does.\nB: That sounds clever, but it risks turning criticism into a kind of puzzle-solving. The reader ends up admiring the author's handiwork instead of weighing the man's conduct.\nA: You're assuming the two can't occupy the same evening. His claim, as I understood it, is that the style is the conduct—that you can't separate the evasion in the prose from the evasion in the man.\nB: Then he should say so plainly instead of leaving us to infer it from commas.\nA: He might reply that plainness is exactly what the novel keeps refusing to offer.\nB: And my students would reply that they need a verdict, or at least a direction.\nA: Would they? Mine complained last term that I gave them verdicts before they'd finished reading. They wanted to be allowed to be uncertain for a while.\nB: That's fair, I suppose. Though uncertainty is a luxury of the seminar room, not of the examination.\nA: Perhaps that's the real disagreement—not the comma, but who the reading is for.\nB: Then let me put it this way. If I go back and reread that staircase passage and find it has been doing the work of the lie all along, I'll concede the method.\nA: And if you don't?\nB: Then I'll keep my verdict and say so, politely, at the end. He seems the kind of man who'd rather be contradicted precisely than agreed with vaguely.\nA: That he would. He told us once that a vague compliment was the only insult he couldn't forgive.\nB: Then I'd better go and reread before the next lecture, hadn't I.\nA: Take the annotated copy—the one with the marginal notes. You'll want to see where you stopped trusting him.",
+    "kind": "generated",
+    "cue": "参考21轮对话，从一个观察切入，让对方追问原因。样文约438词，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "Tiny Glade",
+    "sourceHash": "32864185a0578783f39c20ed982ee42b325b2d17d6c4eb2c723127a147f758bb",
+    "band": "N4",
+    "mode": "listening",
+    "text": "A: あの白い壁を見て。さっきまで窓があったのに、今はないよ。\nB: ああ、さっきそこに道を通したからだよ。道の形が変わると、壁の窓も一緒に変わるんだ。\nA: へえ、そうなんだ。じゃあ、あの曲がった道をまっすぐにしたら、窓が戻るかな。\nB: たぶんね。試してみよう。壁も少し明るくなるかもしれないよ。\nA: あ、本当だ。窓が戻った。道を変えるだけで、家の顔が変わるんだね。\nB: そう。石を一つ動かすだけで、全体の気分が変わる。それがこの場所の面白いところなんだ。",
+    "kind": "generated",
+    "cue": "参考6轮对话，从一个观察切入，让对方追问原因。样文约185字，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "水族馆之谜",
+    "sourceHash": "bf205f0c021bd74379fa3ecb8d8a6d6acaf8ca19a37386cb0ad7dd042dc3a7ef",
+    "band": "B1",
+    "mode": "listening",
+    "text": "A: Did you hear about the missing key at the aquarium last night?\nB: No, what happened? I thought everything was locked up before closing.\nA: A staff member had left their badge in the break room, so they couldn't get through the back corridor.\nB: That's a problem. The doors there only open with a valid badge after closing.\nA: Exactly. They called a colleague who was still inside, and the colleague opened the door for them.\nB: But that breaks the rule, doesn't it? Staff aren't supposed to let anyone through without checking the badge.\nA: Right. The colleague knew it was wrong, but they had worked together for years and didn't want to leave them stuck outside.\nB: So what did they do in the end?\nA: They opened the door, then reported it to the manager the next morning. The manager wasn't angry, but reminded everyone that friendship can't override the access rules.\nB: That's fair. It's a small thing, but it could have caused a bigger problem.",
+    "kind": "generated",
+    "cue": "参考10轮对话，从具体疑问切入，下一轮直接回应。样文约162词，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "翼星求生 ICARUS",
+    "sourceHash": "cc92b6e42f175b27f1eecce8ddfedbf4e92e278b85fdc548ff0c438f44932611",
+    "band": "B1",
+    "mode": "listening",
+    "text": "A: You were supposed to be back at the drop pod before the storm, weren't you? What happened?\nB: I was, and I had even packed up early. But when I passed the neighbor's shelter, I heard his oxygen valve hissing. He had already gone out to set his task beacon, so I fixed it for him.\nA: That was kind of you. So why are you still down here?\nB: Because the storm hit while I was finishing the repair. The pod's launch window had closed, and I had missed my return trip.\nA: Ouch. So the mission timer ran out before you could get back to orbit?\nB: Exactly. My task failed, and I lost the reward. I had assumed a quick fix would cost me only a few minutes.\nA: Did you tell him?\nB: Not yet. I plan to, though, because he should know his valve was the reason I stayed. Next time I'll finish my own job first.",
+    "kind": "generated",
+    "cue": "参考8轮对话，从具体疑问切入，下一轮直接回应。样文约155词，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "Viewfinder",
+    "sourceHash": "c6373c8ec05823665c4723b9868f6b71f23255402afbd862ce8992d67fb56926",
+    "band": "C1",
+    "mode": "listening",
+    "text": "A: You've been standing at that railing for ten minutes. Is the gap really that wide?\nB: It's not the width. I've got a perfectly good photograph of the bridge from the other side. I just can't decide whether I'm entitled to use it.\nA: Entitled? You took the picture. The whole point of the camera is that you can put the world back together however you like.\nB: That's the flattering version. The less flattering one is that every photograph I drop into this corridor doesn't just add something—it overwrites. Put the bridge down here, and whatever was standing in that spot goes.\nA: So?\nB: So the last time I was generous with my viewfinder, I built myself a very elegant staircase and flattened the only route a fellow traveller had to the exit. He was quite polite about it. He's still walking in circles, I imagine.\nA: You're assuming he's still there. You can't know that.\nB: I can know it, actually. I photographed him before I moved on—habit, mostly, something to remember the place by. And when I hold that photo up to the corridor now, the corridor obliges. He's still mid-stride, still exactly where I left him. Which means my convenience is, quite literally, his detention.\nA: That's a grim way to look at a camera.\nB: It's an accurate one. The viewfinder doesn't care about my intentions. It only records what I chose to look at, and then it insists on it.\nA: Then take a different picture. Frame the gap without the bridge, without him—something neutral.\nB: I tried. The camera keeps drifting back to him. I think it's telling me something about my priorities.\nA: Or it's telling you that you've been staring too long. Look, if you rebuild the bridge, you get out. If you leave it, you're stuck here with your conscience. Those are the options.\nB: There's a third. I put the bridge down, walk across, and then photograph the bridge from the far side and remove it behind me. He gets his route back; I get my exit.\nA: That's just guilt with extra steps.\nB: It's restitution with extra steps. Besides, I'd rather owe the corridor a favour than owe him an apology I can't deliver.\nA: Fine. But if the camera drifts toward him again while you're crossing—\nB: Then I'll know exactly what kind of person I've become. Hand me the photo.",
+    "kind": "generated",
+    "cue": "参考18轮对话，从具体疑问切入，下一轮直接回应。样文约392词，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "Hela：鼠鼠奇旅",
+    "sourceHash": "82ec369c40be782147bdb2efac59ab04a1a7896e58c5bfd58990a408c9b03072",
+    "band": "N5",
+    "mode": "listening",
+    "text": "A: ねえ、あのねずみ、かばんをせおってるよ。\nB: ほんとうだ。おおきな いりぐちの まえで とまってるね。",
+    "kind": "generated",
+    "cue": "参考2轮对话，从一个观察切入，让对方追问原因。样文约40字，实际篇幅以当前要求为准。"
+  },
+  {
+    "work": "RIDE 6",
+    "sourceHash": "27c3b21fe9c424d575cd647d69fcb125cb66617f38491c3f66642293b9bee6c0",
+    "band": "N5",
+    "mode": "reading",
+    "text": "カーブをゆっくりまわった。ゴールでとけいを見ると、きろくがはやくなっていた。",
+    "kind": "generated",
+    "cue": "参考1段叙述，保留相似的信息密度。样文约35字，实际篇幅以当前要求为准。"
   }
 ]

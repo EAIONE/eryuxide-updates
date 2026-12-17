@@ -1,0 +1,832 @@
+[
+  {
+    "origin": "story3-limits-first",
+    "work": "情境练习",
+    "text": "Mark and Lena lived next to each other for years, but they rarely talked about the small corner between their gardens. Last spring, Mark decided to put a wooden bench there so he could rest outside after work. Lena, however, had a different plan: she wanted to plant flowers in that same corner.\n\nOne Saturday morning, they met outside and realized their goals did not match. The corner was too small for both a bench and a flower bed. Instead of arguing, they talked about what each of them really needed. Mark admitted that he simply wanted a quiet place to sit, and Lena said she only wanted some color near her window.\n\nSo they agreed to work together. Mark carried the bench to the corner and placed it beside the wall, while Lena planted bright flowers around it. By the afternoon, the corner had become a small garden with a bench in the middle. Both of them were happy, and they finally had a reason to talk every week.",
+    "band": "",
+    "mode": "",
+    "sourceHash": "603c90c7a1b8695765e47840efe911840237bf93c5bb8dd01a7f06e483612ab2",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "story3-limits-first",
+    "work": "情境练习",
+    "text": "Mark and Lena lived next to each other for years, but they rarely talked about the small corner between their gardens. Last spring, Mark decided to put a wooden bench there so he could rest outside after work. Lena, however, had a different plan: she wanted to plant flowers in that same corner.\n\nOne Saturday morning, they met outside and realized their goals did not match. The corner was too small for both a bench and a flower bed. Instead of arguing, they talked about what each of them really needed. Mark admitted that he simply wanted a quiet place to sit, and Lena said she only wanted some color near her window.\n\nThey both wanted to keep the path clear. Instead of digging a flower bed, Lena hung pots on the wall. Mark placed the bench beneath them, leaving the path open.",
+    "band": "",
+    "mode": "",
+    "sourceHash": "333cd47308c963699f003f3614cfecb1381b00bec93885939b475a726d63b49a",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "story3-limits-first",
+    "work": "情境练习",
+    "text": "日曜日の朝、町の写真教室に通う十二人が駅前に集まった。山の上の公園で、朝の光を利用して写真を撮るためだ。駅から公園までは急な坂道が続くため、先生は小さなバスを一台だけ予約していた。ところが、駅に着いたバスに乗れる客は、運転手を除いて最大十人だった。ほかに使える車はなく、運転手は先生と人数を確認した。先生は少し考えてから、参加者に出発の準備をするように言った。十二人全員が同時にそのバスに乗り、公園へ向かった。公園では、木の影が長く伸びているうちに写真を撮ることができた。",
+    "band": "",
+    "mode": "",
+    "sourceHash": "2c869e640767daf164f63495984880d9a14cd1582187ce35f71c8a4ae6f1876f",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "story3-limits-first",
+    "work": "情境练习",
+    "text": "日曜日の朝、町の写真教室に通う十二人が駅前に集まった。山の上の公園で、朝の光を利用して写真を撮るためだ。駅から公園までは急な坂道が続くため、先生は小さなバスを一台だけ予約していた。ところが、駅に着いたバスに乗れる客は、運転手を除いて最大十人だった。ほかに使える車はなく、運転手は先生と人数を確認した。先生は少し考えてから、参加者に出発の準備をするように言った。まず六人がバスで公園へ行った。運転手は駅に戻り、残りの六人を公園まで送った。公園では、木の影が長く伸びているうちに写真を撮ることができた。",
+    "band": "",
+    "mode": "",
+    "sourceHash": "ee8bee4787456b68bbf82bcbfc5a2c421649ebfd6629516c5eca7c5bd73e9ec7",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "story3-match",
+    "work": "图书馆归还一本夹有旧照片的书",
+    "text": "Mia went to the town library on Saturday to return a book she had borrowed two weeks earlier. While she was checking the pages, a small old photo fell out and landed on the floor. It showed a young couple standing in front of an old house, and someone had written a date on the back. Mia assumed the photo belonged to the last person who borrowed the book, so she carried it to the front desk. The librarian looked at it carefully and said the book had been donated by an elderly woman last month. Mia hesitated for a moment, then asked whether the library could contact the donor. The librarian promised to call her that afternoon, and Mia borrowed another book before she left.",
+    "band": "B1",
+    "mode": "",
+    "sourceHash": "3f69f4acf9cac2ea247c0983a7b003694215cdf64363144daf543ffe92e7050e",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "story3-match",
+    "work": "社区活动因下雨临时换场地",
+    "text": "町内会の佐藤さんは、日曜日の花見の会の準備をしながら、朝から降り続く雨のことを心配していた。公園が使えなくなったので、急いで別の場所を探すことにした。\n\n佐藤さんは公民館に電話をかけて、状況を確かめた。しかし、その日は別の団体が先に部屋を予約していて、昼の時間は空いていなかった。佐藤さんは参加を楽しみにしている人たちの顔を思い浮かべ、何とかならないかと館長に事情を聞いてもらうことにした。\n\n館長は予定表を見ながら、「夕方なら空きますよ」と教えてくれた。佐藤さんはすぐに参加者に連絡して、時間を変えて公民館で集まることにした。雨のせいで場所は変わったが、会は無事に開かれそうだ。",
+    "band": "N3",
+    "mode": "",
+    "sourceHash": "bca03ec518f5e8d9ec68b0c15566a311a643aa7b4192f204835ca094bcee3100",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "story3-results",
+    "work": "图书馆归还一本夹有旧照片的书",
+    "text": "Mia went to the town library to return a book she had borrowed two weeks earlier. While she was checking the pages, a small old photo fell out onto the desk. It showed a young couple standing in front of the same library, and someone had written a date on the back. Mia assumed that the previous borrower had left it there by mistake. She walked to the front desk and asked the librarian whether anyone had reported a lost photo. The librarian looked at the book and said that nobody had borrowed it for many years. Because the book had stayed on the shelf so long, the photo could not belong to a recent reader. The librarian then recognized the picture and explained that it came from a box of donations given by an old reader who had passed away. Mia was glad she had not kept it, and she handed the photo to the librarian for safekeeping.",
+    "band": "B1",
+    "mode": "",
+    "sourceHash": "fd78e6d1741218ac028a55b549cf2b6039d49951d5c627fda647db5546037323",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "story3-results",
+    "work": "车站临时改站台，向工作人员确认",
+    "text": "Tom: Excuse me, is this the right platform for the 9:15 train?\nAnna: No, there is a change today. The train leaves from platform four.\nTom: Oh, why did it change?\nAnna: Because there is a problem on this platform, so please go to platform four.\nTom: Thank you. Is it far from here?\nAnna: Not far. Go straight and turn left, and you will see it.",
+    "band": "A2",
+    "mode": "",
+    "sourceHash": "7c7d1b1b132d2cacfe62efdf6ac6f401861b49a2f6e4ee8e6b776cfc82a374ba",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "story3-results",
+    "work": "社区活动因下雨临时换场地",
+    "text": "町内会の佐藤さんは、土曜日の料理教室を公園で開く予定だった。ところが朝から雨が強くなり、外で料理をするのは難しくなった。\n佐藤さんは急いで公民館に電話して、和室を借りられないか確かめた。しかし、その日は別の集まりが入っていて、部屋は空いていなかった。\n参加者の一人が「台所のある集会所なら使えるはずです」と教えてくれた。佐藤さんはすぐに連絡を取り、場所を集会所に変えることにした。\n当日は予定どおり料理教室が開かれ、みんなで温かい料理を囲んだ。",
+    "band": "N3",
+    "mode": "",
+    "sourceHash": "3ed6217ffd02db3ddc25c0b2210ae1f9d0cdbce9bb3d927d0127ccb0908df130",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "story3-results",
+    "work": "在面包店确认预订取货时间",
+    "text": "田中：すみません、パンの予約を確認したいんですが。\n店員：はい、お名前は何ですか。\n田中：田中です。明日の午後、取りに行く予定です。\n店員：田中様ですね。明日の三時になりますが。\n田中：午前はだめですか。仕事の前に取りたいので。\n店員：では、十一時はいかがですか。\n田中：いいですね。十一時にお願いします。",
+    "band": "N4",
+    "mode": "",
+    "sourceHash": "4a6a06c284ee87bf06b3e16bb947026698fd19be388a8c90acbffdde8689833b",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "story3-results",
+    "work": "角色位置冲突",
+    "text": "At exactly noon on Tuesday, Tom was alone inside the London office. At that very same instant, Tom was standing on a beach in Sydney. He watched a boat approach.",
+    "band": "B1",
+    "mode": "",
+    "sourceHash": "99d5aacc5e6062639bef221ca95c33f52087276ea581c358a383ab93a4847ce1",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "story3-results",
+    "work": "钥匙转交",
+    "text": "朝、鍵を持っていたのは田中さんだった。昼に田中さんは駅で佐藤さんにその鍵を渡した。夕方、佐藤さんはその鍵で事務所のドアを開けた。",
+    "band": "N3",
+    "mode": "",
+    "sourceHash": "5345b44363abd56b5e2571abadd110fbe4112b0377d88d1db7855774270557e0",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "story3-round2",
+    "work": "车站临时改站台，向工作人员确认",
+    "text": "Tom: Excuse me, is this the right platform for the train to York?\nAnna: No, it changed this morning. You need platform four now.\nTom: Platform four? The board still shows platform three.\nAnna: Yes, but the board is old. Please go to platform four, and hurry.",
+    "band": "A2",
+    "mode": "",
+    "sourceHash": "6e1bbd8966631f29a1e66444a74ed361f9d601b00556761aee8067db90da421f",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "story3-round2",
+    "work": "在面包店确认预订取货时间",
+    "text": "田中：すみません、パンの予約をした田中ですが、取る時間を変えてもいいですか。\n店員：はい、いつごろ来られますか。\n田中：午前は仕事なので、夕方にしたいんですが。\n店員：夕方でしたら、六時までに来てください。\n田中：わかりました。じゃ、六時前に来ます。",
+    "band": "N4",
+    "mode": "",
+    "sourceHash": "3cdfff67e8b65cf61cebc9b3154edbadd0e7c373def0038b39c43a84ab96f9f3",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "work",
+    "work": "哈利·波特",
+    "text": "Ben: My letter fell in the rain. The ink is all blue now.\nMia: It's OK. Put it by the fire. It will dry.\nBen: My name is gone. How will they know it's mine?\nMia: Write your name again with a pen. Then add your address.\nBen: Good idea. I can write my name.",
+    "band": "A2",
+    "mode": "listening",
+    "sourceHash": "2b06080bf81c4baa6fd4b9d618cc6e65858b1c8ada168378cecdc8e2e2f68826",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "work",
+    "work": "沙丘",
+    "text": "砂嵐の朝、テオは水袋を数え直した。市場の男は「少し待てば値が上がる」と笑ったが、彼はその日のうちに売った。砂の下の家では、水を残すより、家族の口を満たすほうが先だった。",
+    "band": "N3",
+    "mode": "reading",
+    "sourceHash": "fd6ea28676abad9eb644ae2c68ffadd04730f822abd38483e08b7b5bbe037c01",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "work",
+    "work": "塞尔达传说旷野之息",
+    "text": "Mira stopped at the edge of the rocks. The rain had made the path to the village unsafe, and she had only one lantern. Crossing the dark ridge would save an hour, but the stones there were loose. She looked at the light in the valley below, then at the lantern in her hand. “If I fall,” she said to herself, “no one will know where I went.” She turned back toward the longer road.",
+    "band": "B1",
+    "mode": "reading",
+    "sourceHash": "3b6c6b3c4c5fea2a724132de8985004a1075fcedf94e8e914d50c532e16145c0",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "work",
+    "work": "我的世界",
+    "text": "健太: 明日、鉱石を掘りに行こう。\nミナ: いいね。でも、地下は暗いよ。\n健太: 松明をたくさん作っておくよ。\nミナ: それから、石のつるはしも必要だね。\n健太: うん。鉄のつるはしはまだないから。\nミナ: じゃあ、まず石を集めよう。",
+    "band": "N4",
+    "mode": "listening",
+    "sourceHash": "5c9b00fff89ea595ccd84b1499fb0d97325661d07f92fa6308184def09669ddb",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "work",
+    "work": "赛博朋克2077",
+    "text": "ミナ: この自販機、壊れてるの？\nケン: ううん、修理の人が来るまで、中身は出せないんだ。\nミナ: じゃあ、お金は？\nケン: 返ってこないよ。でも、待ってれば記録が残るから。\nミナ: そうなんだ。じゃあ、待つしかないね。\nケン: うん。ここは、そういう場所だから。",
+    "band": "N3",
+    "mode": "listening",
+    "sourceHash": "bb333b4d165681a852ea20b782591c853abe026901d2c7ab45b23adddafff43c",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "work",
+    "work": "饥饿游戏",
+    "text": "Mira: The reaping is tomorrow. I don't want to go.\nTomas: Nobody does. But you can't hide. They'll check every name.\nMira: My little brother is twelve now. His name is in that glass ball for the first time.\nTomas: One slip. That's all. With so many names, the chance is small.\nMira: Small for you. You've never had to add your name for food.\nTomas: You did that? To feed your family?\nMira: Every year. That's how it works. More food, more slips.\nTomas: Then stop. Don't add it again. Not this year.\nMira: And let them go hungry? You don't understand.",
+    "band": "B1",
+    "mode": "listening",
+    "sourceHash": "0e451f9b28a36575288215e6aed1ec1c2308e66f1415831bd49727b62fd6a63b",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "work",
+    "work": "三体",
+    "text": "食堂的窗口只剩最后一个阿姨，她把多出来的菜全倒进我的托盘，说反正明天要换菜单。我端着满到溢出的盘子往角落走，隔着玻璃看见外面天边那颗星又亮了一点。邻桌的两个学生在低声争论什么，一个说那是太阳，另一个说不是。我没听清后面的话，只把筷子伸进菜里，想起上个月广播里说，观测站要搬到更远的地方去。",
+    "band": "N1",
+    "mode": "reading",
+    "sourceHash": "414706460ad691a455a1f4bf01d19a59296ee993166727ec669048d90bd9bec0",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "work",
+    "work": "阿凡达",
+    "text": "少年: ねえ、あの木の根、また光ってるよ。触ってみてもいい？\n村の大人: だめだ。あれは森がつながってる印だ。手を置くと、向こうの音が聞こえる。\n少年: 音？ 何の音？\n村の大人: 昨日、遠くで倒れた木の音だ。だから、ここに石を置いて、みんなに知らせる。",
+    "band": "N3",
+    "mode": "listening",
+    "sourceHash": "2e06419ea969e2603b23217d2527dfbb25f1f282213564bebabd56746bae2fb6",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "work",
+    "work": "泰坦尼克号",
+    "text": "“Your mother’s wedding ring,” the steward said, holding out the small velvet pouch. “She asked me to pass it on. No names, no questions.” I stared at it, my mouth going dry. “But surely she needs it where she’s going?” He shook his head slowly. “She’s staying below. She wants you to have it.”",
+    "band": "C1",
+    "mode": "reading",
+    "sourceHash": "fa149c062beb50530d23a7f10a54f45484886b98c5dd91b2d471c73d0767780e",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "work",
+    "work": "疯狂动物城",
+    "text": "佐藤: すみません、この紙をなくしました。\n田中: えっ、それがないと、入ることができませんよ。\n佐藤: どうすればいいですか。\n田中: あの窓口で、もう一度もらってください。\n佐藤: ありがとうございます。すぐ行きます。",
+    "band": "N4",
+    "mode": "listening",
+    "sourceHash": "2fb7eb92719cd9d9b70a908cf501f0784e49a0b7375afa6e4722d751102b4b4a",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "work",
+    "work": "冰雪奇缘",
+    "text": "Anna wanted to open the door, but the handle was icy. She put on her thick gloves and tried again. The door stayed shut. “Elsa, can you help?” she called. Her sister came and touched the lock. Ice fell away, and the door opened. Anna smiled. “Thank you! I thought I needed a key.” Elsa shook her head. “No. Some locks just need the right person.” They went inside to warm up.",
+    "band": "A2",
+    "mode": "reading",
+    "sourceHash": "9acd0de09de296670e81dce75a3899bb03cb8542f25023643a0293aeb12480a7",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "work",
+    "work": "赛博朋克2077",
+    "text": "Mira: My dad's implant is failing, and the clinic says the new one costs more than we make in a year.\nTomas: So you're asking me to lift one from a body shop.\nMira: Not lift. Buy a used one, off the record.\nTomas: Off the record means no warranty, no scan, no comeback if it kills him.\nMira: I know what it means.\nTomas: Then you know I'd have to sign my name to it, and my name is all I have.",
+    "band": "B1",
+    "mode": "listening",
+    "sourceHash": "0922032f4d9234bcc1f0cb06c59a85c3219e1308a677ab525d6dc24e224f929a",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "work",
+    "work": "星露谷物语",
+    "text": "町の人はみんな、雨が降る前に川の橋を直した。橋が壊れると、町の人が買い物に行けなくなるからだ。でも、一人の老人は橋を直さなかった。彼は、川の水が引くのを待っていた。水が引くと、川の中に古い石の道が見えた。それは、昔、町と町をつないでいた道だった。老人は、その道を歩いて、向こう側の村へ行った。村には、彼が長い間会いたかった友達がいた。",
+    "band": "N4",
+    "mode": "reading",
+    "sourceHash": "cd8982d4cc84a10e11bd2fb1ea7c482d8a5bcf80e82bf40a9a679d0d617a7df9",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "second",
+    "work": "哈利·波特",
+    "text": "Sam: Excuse me, is this the way to the train?\nMia: Yes, but it is not an ordinary train. You must run at the wall between platforms nine and ten.\nSam: The wall? I will hit it!\nMia: No, you will pass through it. It is platform nine and three quarters. Push your trolley fast and do not stop.\nSam: My bag fell off last time.\nMia: Then hold it tight. Are you ready? One, two, three, go!\nSam: We came through! There is the red train. Thank you, Mia!",
+    "band": "A2",
+    "mode": "listening",
+    "sourceHash": "376b7b84ed5fb2134da78bb676acb402c299301bd4bd1090974b76d53250f39f",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "second",
+    "work": "沙丘",
+    "text": "砂の上で、彼は蒸留服の首の留め具を確かめた。少し隙間がある。密封が甘いと体の水が逃げて、長い道のりは危ないと分かっている。それでも彼は、村へ戻るより、明日の朝、水売りの店へ行く方を選んだ。",
+    "band": "N3",
+    "mode": "reading",
+    "sourceHash": "73562b97400505e86de640379af3892207a7532e2e6ec78a79b560ba0023c138",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "second",
+    "work": "塞尔达传说旷野之息",
+    "text": "The rain had not stopped since morning. Link found a cliff on the east side and began to climb, but the wet rock slipped under his hands. He held on longer than he should have, and his strength ran out. He fell and landed in the grass, breathing hard.\n\nHe stood up, looked at the sky, then walked back the way he came. At the foot of the cliff, a narrow path went up beside a stream. It was longer, but the stones there were dry.\n\nHe chose the path.",
+    "band": "B1",
+    "mode": "reading",
+    "sourceHash": "4b0092f95c13b5225cb053f44306f57ef3a7aab8442b2e2f8c3559bffcf07cea",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "second",
+    "work": "我的世界",
+    "text": "太郎: 鉄の鉱石があるけど、木のつるはしじゃ取れないよ。\n花子: じゃあ、まず丸い石を集めて、作業台で石のつるはしを作ろう。\n太郎: 木の棒がまだある？\n花子: うん、三本ある。作ってから、一緒に掘りに行こう。",
+    "band": "N4",
+    "mode": "listening",
+    "sourceHash": "6b55d42fb326119e89526675ae17aee3239791441ca15e487bf34ccf0df05875",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "second",
+    "work": "赛博朋克2077",
+    "text": "マリ: デラマン、この先を左に曲がって。工事で道がふさがってるの。\nAI: 了解しました。変更の理由を教えてください。\nマリ: 通学路だから、子供が遅れるの。お願い。\nAI: 理由を確認しました。ルートを変更します。",
+    "band": "N3",
+    "mode": "listening",
+    "sourceHash": "33debec5de94a0145a1be9f89f7c848aad53574259dd3c3c1bd61d7e3d2c2b7e",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "second",
+    "work": "饥饿游戏",
+    "text": "Mira: Did you take your name in extra times for the grain?\nTomas: Four. My little brother was sick all winter.\nMira: Four. That is four more chances on reaping day.\nTomas: I know. But we ate. What about you?\nMira: One. My father said never again.\nTomas: So you are afraid.\nMira: No. I am careful.\nTomas: Careful does not fill a plate.\nMira: Neither does a dead child.",
+    "band": "B1",
+    "mode": "listening",
+    "sourceHash": "bd1ef120cd79cf23ed20315a3a1bc98dcbf33edbc4f6b8fbdbd0600516b8452f",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "second",
+    "work": "三体",
+    "text": "乾燥した風が村を覆い、空の星が不規則に明滅していた。老婆は井戸端で立ち止まり、乾いた唇を舐めた。「まだ脱水するには早い」と若者が言う。「この星の動きはもう読めない。今すぐ皮を剥げ」と老婆は低い声で答えた。彼女は乾燥棚の縄を握り、自分の判断だけで身を縮めた。風が止んだ瞬間、村の灯りが一つ消えた。",
+    "band": "N1",
+    "mode": "reading",
+    "sourceHash": "2d4ad9b79ba369ff50a178522826e9ea32abc50e75f314482ad7714a17cd8c51",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "second",
+    "work": "阿凡达",
+    "text": "リン: 外の空気、吸ってみる？\nカイ: だめだよ。ここは地球の空気と違うから、マスクがないと息ができないんだ。\nリン: そんなに危ないの？\nカイ: うん。ちょっと外に出るだけでも、マスクを付けないと体に悪いんだ。\nリン: じゃあ、窓を開けるのもやめたほうがいい？\nカイ: そうだね。安全のため、まずマスクをしてからにしよう。",
+    "band": "N3",
+    "mode": "listening",
+    "sourceHash": "eb4593c05607b8071b7b055c1325c90d352b5e506745aebe082c05051de70c50",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "second",
+    "work": "泰坦尼克号",
+    "text": "At Southampton, Mrs. Ellis clutched her third-class ticket, studying the deck plan posted by the gangway. The purser’s clerk pointed past the first-class entrance to the lower decks, where her berth lay. “Follow the white line,” he said, “not the one with the brass rails.” She nodded, shifted her heavy case, and chose the narrow passage below, counting the hatchways until she found her own.",
+    "band": "C1",
+    "mode": "reading",
+    "sourceHash": "c7e5d3087ca31bf79728e377ab41bab6a4cb13ce90d695f9530b84e97c4c4d7e",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "second",
+    "work": "疯狂动物城",
+    "text": "トム: すみません、ここのネズミの道はとても小さいですね。\nリン: そうですね。この荷物は通れません。\nトム: どうやって届けますか。\nリン: 小さい箱に入れて、ネズミのスタッフに渡しましょう。\nトム: なるほど。では、お願いします。\nリン: はい、すぐに届きますよ。",
+    "band": "N4",
+    "mode": "listening",
+    "sourceHash": "72870e6fd662662159adaf0646d340c160147947a505df1f1493fac0bcc69fa7",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "second",
+    "work": "冰雪奇缘",
+    "text": "Anna and Elsa walk through the snow. Anna stops. “My boots are wet. I can’t walk.”\n\nElsa smiles and touches the snow. She makes a smooth path of ice. It is flat and bright.\n\n“Try it,” Elsa says. “It is safe.”\n\nAnna steps on the ice. Her feet do not sink. She walks and laughs. “It’s like magic!”\n\nThey reach the village together. Anna’s boots stay dry. Elsa looks happy.",
+    "band": "A2",
+    "mode": "reading",
+    "sourceHash": "f1d3be92cc8c49589dd492c4522bc767f6ac4979b7252ff6dfe478ba429f6efd",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "second",
+    "work": "赛博朋克2077",
+    "text": "Rosa: My arm's acting up again. It's the work, not the arm. I can't lift a crate with it.\nMika: Let me look at the neural link. It's a cheap one. It's getting old.\nRosa: Can you fix it?\nMika: I can. But the repair is expensive. A new one costs more, but it's better for heavy work.\nRosa: I need to work tomorrow. I don't have much money.\nMika: Then we fix the old one today. Save for a new one later.",
+    "band": "B1",
+    "mode": "listening",
+    "sourceHash": "d14cccc13c078934dd1589317aeab109605f9adb0c11940b996a36a319da56b9",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "second",
+    "work": "星露谷物语",
+    "text": "春の朝、アキは野菜かごを抱えて町の集会所へ向かった。あと一つ、さくらんぼの収穫が足りない。でも、それを売れば、この月の生活費になる。彼女は立ち止まり、手のひらに乗った赤い実を見つめた。昼、集会所の棚に実を置くと、光がかすかに揺れた。かごは空でも、心は少し軽かった。",
+    "band": "N4",
+    "mode": "reading",
+    "sourceHash": "747bc6e40f6f2f3524ab127d170ed6f9da0d411016947cc1c4d4d7ac47a8ca60",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "third",
+    "work": "哈利·波特",
+    "text": "Anna: Excuse me, I can't find Platform Nine and Three-Quarters. Where is it?\nTom: Don't worry. Go to the wall between Platform Nine and Ten.\nAnna: The wall? Do I just walk through it?\nTom: Yes, run into it with your trolley. It's safe. I did it last year.\nAnna: Really? My trolley is heavy. Are you sure?\nTom: I'm sure. I'll run first. Follow me!\nAnna: Okay. Here I go!\nTom: See? Welcome to the train!",
+    "band": "A2",
+    "mode": "listening",
+    "sourceHash": "0a12244ce1210ef7ddbeb03d1b7ef2473a55371ffffa6eb57abe4e6190815fe3",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "third",
+    "work": "沙丘",
+    "text": "「リヤ、まだ着かないの？」「もう少し」と彼は言い、肩の継ぎ目を押さえた。昨日、密封が緩んだまま歩いたせいで、今は喉が乾く。夜が近づき、風が強くなる前に、彼は砂丘の陰で立ち止まり、蒸留服のベルトを締め直した。",
+    "band": "N3",
+    "mode": "reading",
+    "sourceHash": "c2aaef7cb81005d92aeea14a7355b458a3b8613285372850db1a11af26750f99",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "third",
+    "work": "塞尔达传说旷野之息",
+    "text": "The rain came down hard. Link tried to climb the wet cliff, but his hands slipped. Small rocks fell. His arms grew tired, and the green circle on his arm was almost empty. He had to let go and fell into the mud. \"Not this way,\" he said. He looked around and saw a path that went around the rock. It was longer, but it was safe. \"Better slow than stuck,\" he thought.",
+    "band": "B1",
+    "mode": "reading",
+    "sourceHash": "54809d79b6ccc7616ed03e5466cb3650e7bb4b6613aab55bf0cfad3bd06e39ec",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "third",
+    "work": "我的世界",
+    "text": "太郎: この木のつるはし、石がおれないんだ。\n花子: 鉄の鉱石は、木のつるはしではだめだよ。\n太郎: どうすればいいの？\n花子: 作業台で、木の棒と丸石から石のつるはしを作って。\n太郎: わかった。作ってくるね。\n花子: 石のつるはしなら、鉄の鉱石をこわせるよ。",
+    "band": "N4",
+    "mode": "listening",
+    "sourceHash": "fb5a41b380a788de5e6f434492fb36719a523098c7e5859b5c434a7bb845234f",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "third",
+    "work": "赛博朋克2077",
+    "text": "ミナ: ドラマン、病院までお願い。でも、途中で薬局に寄って。  \nドラマン: ご希望のルートでは、薬局に寄れません。変更の理由を教えてください。  \nミナ: 母の薬が切れそうなの。今夜、飲まないと危ないんだ。  \nドラマン: 理由を確認しました。薬局経由に変更します。でも、到着は八分遅れます。  \nミナ: それでいい。ありがとう。",
+    "band": "N3",
+    "mode": "listening",
+    "sourceHash": "6346eded2b9d4b202057baca9fb4e1d78998281d117ab3fd27bcc550a37aa42c",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "third",
+    "work": "饥饿游戏",
+    "text": "Mira: Did you take the extra grain at the reaping?\nTomas: I did. My little sister was hungry.\nMira: That adds your name more times in the bowl.\nTomas: I know. But I couldn't watch her cry.\nMira: And if they draw your slip today?\nTomas: Then I go, and she eats tonight.\nMira: You're a fool, Tomas.\nTomas: Maybe. Still, I'd sign again.\nMira: Let's hope the Capitol draws someone else's name.",
+    "band": "B1",
+    "mode": "listening",
+    "sourceHash": "b8de700501930cf931832eb4116ad1ea696be02a2bed2117dc74147135a80aae",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "third",
+    "work": "三体",
+    "text": "「三体」の乱紀元が近づき、村人たちは脱水の時期を決めかねていた。老いた王は井戸の水が濁り始めたのを見て、まだ大丈夫だと粘った。だが少年が空の色を見上げ、「昨日と違う。早く脱水しないと、腐ったまま干からびる」と言った。王は黙り、皆に指示を出した。",
+    "band": "N1",
+    "mode": "reading",
+    "sourceHash": "8867b56d100c3d895e365bdc92dee1646af1bf4bc15b9753169ad7fd2746ebad",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "third",
+    "work": "阿凡达",
+    "text": "マリ: ねえ、このマスク、ちゃんとフィットしてる？外すと危ないよね。\nケン: うん、パンドラの空気は吸えないから、外すなよ。\nマリ: 分かってる。でも、息苦しいよ。\nケン: 少し我慢して。換気口を開けると楽になる。\nマリ: ほんと？ じゃあ、やってみる。\nケン: ほら、ちゃんと空気が入ってくるだろ。",
+    "band": "N3",
+    "mode": "listening",
+    "sourceHash": "1be4655aad4ca512c61be36e4fb8569feb6e49c3f15af005138095be10b450a9",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "third",
+    "work": "泰坦尼克号",
+    "text": "Mr. Bell clutched his **Titanic** ticket as the crowd surged toward the gangway. The steward glanced at it and pointed left. \"Third class, below decks.\" Bell had paid for second, but the number printed was smudged. He hesitated—arguing meant losing his place. He stepped down the narrow stairs, and the iron door clicked shut behind him. Above, the band played for passengers he would never see.",
+    "band": "C1",
+    "mode": "reading",
+    "sourceHash": "47380b6550c6a9df4813e66998f64f35014fe01ee257d00b62e12dcaadbf3a0b",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "third",
+    "work": "疯狂动物城",
+    "text": "ゾウ: ねえ、この荷物、どうやって届けるの？\nリス: 小さい動物の区画は通路が狭いんだ。だから、小さいカートに分けて、倉庫から運ぶんだよ。\nゾウ: ああ、そうか。大きなトラックは入れないもんね。",
+    "band": "N4",
+    "mode": "listening",
+    "sourceHash": "ab8452b7bab7bb5fb3664599677ca4dd728fc9f9c3d7ef0dd96f40b922c624e4",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "third",
+    "work": "冰雪奇缘",
+    "text": "Anna wants to visit the village, but the road is icy. Elsa sees her sister look out the window and smiles. She goes outside and touches the ground. Ice and snow cover the path. Then Elsa raises her hands and makes a smooth, flat path. “Try it now,” she says. Anna steps on the path and smiles. “It is not cold!” she says. She walks to the village easily. Elsa watches her and feels glad.",
+    "band": "A2",
+    "mode": "reading",
+    "sourceHash": "695a52cdfd8b0075396337ba1349ded86a9ab1bd135d71145ff6bf4b904d2928",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "third",
+    "work": "赛博朋克2077",
+    "text": "Mira: Your arm implant's reading is off again. I can fix it, but the upgrade isn't cheap.\nTheo: I can't skip work. My shift at the docks needs both hands.\nMira: Then pay now, or the implant may fail on the job.\nTheo: What if I take the cheaper repair and wait?\nMira: It'll hold a week, maybe less. Your call.\nTheo: Do the cheap one. I'll come back when I can afford the upgrade.",
+    "band": "B1",
+    "mode": "listening",
+    "sourceHash": "0841ddde84c52909ebb319816b6292d37a1fdc2e36695a5d2905a2738f852d87",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "third",
+    "work": "星露谷物语",
+    "text": "春の朝、ルイスは農場へ行きました。「コミュニティセンターの集めもの、あと一つだけ足りないんだ。カブを売ってくれないか？」農夫は箱の中のカブを見て、少し考えました。「売るのはやめます。これ、センターに持っていきます。」ルイスは笑って、ありがとうと言いました。",
+    "band": "N4",
+    "mode": "reading",
+    "sourceHash": "5d4a6a5fb463dd36277d155855baa5df7c10ea4852bc3afbdd3f9de02c10878d",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen10",
+    "work": "1 日常·寄错的包裹",
+    "text": "Lin came home late that evening and found a parcel sitting outside his door. It was not his. The name on the label was unclear, and the apartment number had been washed away by the rain. He carried it inside, turned it over twice, and tried to guess who it belonged to.\n\nHe decided to ask the neighbors on his floor. He knocked on three doors, but nobody knew anything about it. One woman said she had seen the delivery man earlier, but she could not remember which door he had stopped at. Lin went back to the stairs and stood there for a moment, holding the parcel.\n\nThen he heard footsteps below. His neighbor Chen was coming up with two heavy bags of grocery from the supermarket. Lin went down to meet her and asked whether the parcel might be hers. Chen looked at the label, laughed, and said it was probably her sister's. Her sister lived on the floor above and often had packages sent to the wrong address.\n\nLin walked up with her and handed the parcel to the sister. On the way back down, Chen said she was glad someone in the building was so careful. They agreed to help each other with deliveries from then on, and Lin finally went into his apartment to start on his own evening errands.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "1f0b9496e6f6225e5382c0729f37748b8d98651f040372688b8c3086acf28e5d",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen10",
+    "work": "10 自然·走到没去过的地方",
+    "text": "At first light, a lone walker set out along a narrow trail behind the village. He had no map and no clear plan. He simply wanted to learn where the path would lead.\n\nThe trail climbed slowly through tall forest. Moss covered the stones under his feet, and the wind moved the upper branches. Birds called from somewhere above, but he could not see them. After an hour, the path dropped toward a stream.\n\nThere the trail split in two. One branch turned back toward the fields; the other followed the water into deeper woods. He stood still and listened. Because the stream ran louder on the left and the birds gathered there, he chose the left branch. The light was already fading, so he walked faster than before.\n\nAt dusk the trees opened. He came out onto a wide clearing and saw the horizon turn from gold to grey. He had reached a place he had never visited. He watched the last light for a while, then turned and followed his own footprints home.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "b99d83c302320c9dcf49e14ef2932e6a7c3f2f1947f9262049c349215ff96b0d",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen10",
+    "work": "2 旅行·列车晚点",
+    "text": "I was standing on the platform with my luggage beside me, waiting for the train that would take me to a meeting in another city. The board said the train was on time, so I had already begun to relax. Then a voice came over the speaker and told us the train would be forty minutes late.\n\nForty minutes was enough to break my plan. I had a transfer at the next station, and that connection would leave long before I arrived. I looked at the ticket in my hand and felt my stomach tighten. Standing there would not fix anything, so I picked up my bags and walked back towards the main hall.\n\nThe ticket office was crowded with other passengers who had heard the same news. When my turn came, I explained the problem to the clerk and asked whether she could change my route. She checked the screen for a moment and offered me a later train that went straight to my destination. It would arrive two hours later than planned, but I would not need to transfer at all.\n\nI took the new ticket and thanked her. Back on the platform, I sat down on a bench and watched the crowd move past. The delay had cost me my original plan, but I still had a way to get there.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "8d2cc5573c33208107fb4aea2440d4495bed7f70200f339b6776a3b4688871c1",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen10",
+    "work": "3 故事·旧书店的信",
+    "text": "Rain fell hard on the narrow street, and the old bookshop glowed like a small lantern in the dark. A young woman pushed the door open and stepped inside, shaking water from her coat. She had no plan that evening except to pass an hour among the shelves.\n\nNear the back, she knelt to reach the lowest shelf. Her fingers found a thin book, and something slipped from between its pages. It was a letter, still sealed, with a name and a street number written on the front. She read the first lines by the dim light. The writer had made a promise to come back, and the letter had never been sent.\n\nShe stood still for a moment. The address was only a few doors away. She could have left the letter on the counter and gone home, but the words kept returning to her. She decided to take a chance and deliver it herself.\n\nAt the old house, a man in his seventies opened the door. He looked at the envelope, and his face changed. He read it slowly in the doorway, in complete silence, while the rain softened. Then he looked up and said the words he had waited years to hear. She did not ask what they meant. She simply nodded and walked back into the night.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "8b4f7ea7e410cffd5b9842eb3585cf0bca99e47505777c5fcf361ce09b1879c0",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen10",
+    "work": "4 买东西·退换",
+    "text": "The shop was quiet when Mia walked up to the counter, a folded shirt in her hand. She had bought it two days before, and now she wanted to return it. \"Excuse me,\" she said, a little unsure. \"I'd like to ask about a refund, or maybe a change of size.\"\n\nThe assistant, a young man named Tom, looked up and smiled. \"Of course. What seems to be the problem?\" Mia opened the shirt and pointed to the cuff. \"There's a small tear here. I only noticed it when I got home.\" Tom looked closely and nodded. \"I see it. That shouldn't have left the shop like that.\"\n\n\"Do you have the receipt?\" he asked. Mia's face fell. \"I think I left it at home,\" she said, her voice dropping. Tom shook his head politely. \"I'm sorry, but without a receipt I can't process a refund.\" Mia stood there for a moment, uncertain what to do.\n\nThen she remembered. \"Wait,\" she said, reaching for her phone. \"The shop emailed me one.\" She found the message and held out the screen. Tom checked the date and the price, then smiled again. \"That's fine. We have the same brand in your size. Would you like to change it, or take the money back?\" Mia thought for a second. \"I'll take the same shirt, if the quality is good.\" Tom brought a new one from the back, and she checked the cuff carefully before she left.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "d2742725a0ec6a7d79b4589e8d4972af1231d033d7648a7abec1aced83383ec3",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen10",
+    "work": "5 点单·太辣",
+    "text": "Tom pushed open the door of the noodle shop and took the only free seat at the counter. It was a small place, warm and noisy, and he came here almost every Friday after work. Tonight he wanted nothing more than a simple bowl of noodles before heading home.\n\"What can I get you?\" the waiter asked, wiping the counter with a cloth. Tom pointed at the picture on the wall. \"That one, please. The house special.\" The waiter nodded and shouted the order to the kitchen.\nTen minutes later the bowl arrived, steaming and bright red. Tom took one bite and his eyes went wide. The sauce was far hotter than he had expected, and within seconds his face was wet with sweat. He reached for the water glass and drank half of it at once. \"Sorry,\" he said, waving at the waiter. \"This is too spicy for me. Could I change it for something milder?\"\nThe waiter laughed kindly and took the bowl away. \"No problem at all. Let me recommend the beef soup noodles. The broth is light, and the portion is generous.\" Tom agreed, and soon a second bowl was in front of him. He took a slow sip of the soup, then smiled. It tasted just right. When he finished, he asked for the bill, left a little extra on the counter, and stepped out into the cool evening air.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "a395908d5aaec2e5c65659296d25b59a5a92276ecdaf51d519196058f1874139",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen10",
+    "work": "6 学校·补笔记",
+    "text": "Mia found Leo at a table near the window in the library study area. She had missed Thursday's lecture because of a fever, and the exam was coming. \"Could I borrow your notes for a couple of hours?\" she asked quietly.\nLeo looked at the open notebook in front of him. \"I can lend them, but I should warn you,\" he said. \"I only wrote things down until the break. After that the teacher moved fast, and my pages are mostly empty.\" Mia's face fell a little, since she had hoped the notes would solve everything.\n\"Then let's fill in the missing part together,\" she said after a moment. \"You remember more than you think, and I can ask the classmate who sits in front of me about the deadline for the assignment.\" Leo nodded slowly and pushed the notebook toward the middle of the table.\nFor the next hour they worked through the lecture, one topic at a time. Leo explained what he recalled, Mia wrote it down, and they checked each point against the slides on her laptop. By the end the pages were full, and Mia copied the whole set into her own book. Leo took his notes back with a small smile. \"Same time next week?\" he asked.\n",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "09f16e5e805d9661c7940dba29bc233c432f20a84f1daa753d6e3577d82d824a",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen10",
+    "work": "7 工作·进度延后",
+    "text": "Lin was filling her water bottle at the sink when Mark walked into the break room. He was the lead on the client project, and she had been hoping to catch him all morning. \"Do you have two minutes?\" she asked. \"It's about the report for the client.\"\n\nMark leaned against the counter and nodded. \"Go ahead. I have a meeting in ten minutes, so keep it short.\" Lin explained that the client had asked for extra data on Tuesday. Because the numbers came from another department, her team had lost two full days waiting for them. \"The deadline is still Friday,\" she said, \"but I can't finish the whole report by then.\"\n\nMark frowned and checked his schedule on his phone. \"That's tight. Can you submit part of it first?\" Lin said she could send the first three sections by Thursday morning. She would then finish the rest on Friday, though it might mean some overtime. \"Fine,\" Mark said. \"I'll set up a short call with the client this afternoon and explain the new plan. Send me what you have by Thursday, and we'll go from there.\"\n\nLin thanked him and went back to her desk. The delay was still a problem, but at least now everyone knew about it and had a plan.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "f0fc5bbef6ef54ae7a999da65d317079a5fbe077c1492af795a38ef34522a405",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen10",
+    "work": "8 看病·说症状",
+    "text": "Tom sat in the hospital waiting area, holding a small paper cup of water. He took a sip and looked at the clock again. His appointment was at ten, but his hands would not stop shaking.\n\nWhen the nurse called his name, he stood up too quickly. \"I'm here about a fever,\" he said. \"It started three days ago, and I can't sleep at night.\" The doctor nodded and asked him to sit down. \"Tell me one thing at a time,\" she said gently. \"When did the pain in your throat begin?\"\n\nTom took a breath and tried again. He explained that the fever came first, then the sore throat, and that the pain got worse at night. The doctor wrote everything down and checked his temperature. \"It looks like a common infection,\" she said. \"You need rest and some medicine.\" She wrote a prescription and handed it to him. \"Take this twice a day, and come back on Friday morning.\"\n\nTom looked at the prescription and finally smiled. \"Thank you,\" he said. \"I was worried it was something serious.\" He walked to the pharmacy, feeling much calmer than when he had arrived.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "036678bb377893d9d0e532ee9ce16bb3635c845ab403e5117c612385c3986ae8",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen10",
+    "work": "9 日常对话·迟到道歉",
+    "text": "Lin sat on the bench in the garden of her building, watching the gate. She had asked her colleague Mark to meet her here after work. All day she had been thinking about the morning meeting, when she had arrived twenty minutes late. Mark had said nothing at the time, but she was sure he was upset.\n\nThe evening was cool, and the sky above the trees had turned a soft grey. She checked her phone twice, then put it away. Maybe he had decided not to come. She practiced the words in her head once more, but they still felt awkward.\n\nThen Mark came through the gate, carrying a paper cup of coffee. \"Sorry I'm late,\" he said with a smile. \"The bus was slow.\" He sat down beside her and took a sip. Lin took a breath. \"I want to apologize for this morning,\" she said. \"I kept you waiting, and I didn't even explain.\"\n\nMark shook his head. \"It's fine, really. I was worried, that's all.\" He looked at the window of his flat, where a light had just come on. \"Next time, just remind me if you're running late. A short message is enough.\" Lin nodded, and they walked back to the building together.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "4b1fd47bd84e6a4e0ae47f208a066e69a0903778d6369d830a77a304b7e5c109",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen11",
+    "work": "1 日常·寄错的包裹",
+    "text": "Maya found the parcel leaning against her door on a wet Tuesday evening, its label smeared into an unreadable blur. She had expected nothing, and the sight of a stranger's name half washed away made her hesitate on the landing. Holding it up to the corridor light, she noticed the corner of a medicine box poking through torn wrapping. Someone in this building was probably waiting for it, and waiting badly.\n\nHer first attempt was the flat opposite, where she knocked twice and heard only a television murmuring behind the door. The second door opened a crack, and a neighbor she barely knew explained, with obvious reluctance, that the name meant nothing to him. He shut it again before she could ask anything more. Standing there with the parcel against her chest, Maya weighed the sensible option of leaving it downstairs and the less sensible one of simply walking the whole corridor.\n\nShe chose the corridor. Despite the damp chill and her own tiredness, she climbed to the top floor and worked her way down, knocking, apologising, showing the blurred label. Most doors stayed closed. One woman took a long look at the medicine box and shook her head, though her expression suggested she recognised the name and could not place it.\n\nOn the ground floor, an elderly man opened his door before she had finished knocking. His insistence that he had ordered nothing faded the moment he saw the box. He took it with both hands, said his wife had been waiting since morning, and thanked her twice. Maya handed him the laundry basket she had borrowed from his kitchen shelf weeks ago, and went back upstairs.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "bdce91a70d821ddfb5dfc65d84c2cb90c570f52756c8b0b40a31754342196380",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen11",
+    "work": "10 自然·走到没去过的地方",
+    "text": "The old man left the village before the sun had cleared the ridge, carrying nothing but a walking stick and a small notebook. He had walked this road for years, yet on this particular morning a narrow trail branched off to the left, and he had never followed it. He stood at the fork for a moment, then turned onto the unfamiliar path.\n\nThe trail climbed steadily through a forest of tall pines, where the light came down in thin strips and the air smelled of wet moss. He stopped twice to write something in his notebook, then walked on without hurrying. After a while the path narrowed, and fallen branches lay across it, thick with moss that had grown over them for several seasons. He crouched down and studied the ground, looking for marks left by anyone who had passed before him. Finding none, he did not turn back; instead he stepped around the obstruction and followed a broader slope to his right.\n\nThat slope brought him out above the trees, and the horizon opened in front of him, pale and wide under the morning wind. A few birds crossed the sky, moving in the same direction, and he watched them until they were small. He wrote one more line, closed the notebook, and stood there quietly for a long time.\n\nWhen he finally turned back, the sun was fully up and the stream below the ridge had begun to catch the light. He walked down the same way he had come, slower now, and reached the village before the morning was over.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "382279ae0acfb1b42b1060011d09044944a9e78f338b39a45705369541afcfc8",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen11",
+    "work": "2 旅行·列车晚点",
+    "text": "I was standing on the platform with my luggage beside me, checking the ticket in my hand for the third time. The train to the coast was supposed to leave at nine, and I had a meeting there at two. A voice over the speaker announced a delay of forty minutes, which at first seemed manageable. Then it added that the delay would affect the connection I had reserved in the next city.\n\nI walked to the ticket office near the far end of the platform, pulling my suitcase behind me. The clerk behind the glass listened to my problem and typed something into her screen. She told me the later connection was already full, so the only option was a different route through the inland line. It would take an extra hour, she warned, but it would still get me there before the meeting.\n\nI asked whether my reserved seat could be transferred to the new train, and she nodded while printing a fresh ticket. The old one was cancelled on the spot, and she handed me the replacement with a short apology for the trouble. I checked the new departure time twice before folding it into my pocket. My luggage stayed with me the whole time, which was the one thing I did not have to worry about.\n\nBack on the platform, I found a quieter corner and sat down to wait. The announcement board flickered through several updates, none of which concerned my new train. I sent a brief message to my colleague explaining that I would arrive a little later than planned. When the train finally arrived, I stepped aboard with the strange feeling that the delay had, in the end, cost me less than I had feared.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "1d6ead0c5002efa725581f8bb9c97067e6b080dbe0d5b49ace137651d27c1a13",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen11",
+    "work": "3 故事·旧书店的信",
+    "text": "Rain had been falling since dusk, and Ellen, who kept the old bookshop on the corner, was sorting a box of things nobody had claimed. The shop was empty, so the silence made every movement sound louder than it was. She worked without hurry, though her reluctance to finish was plain in the way she kept pausing over each object.\n\nNear the bottom of the box lay a letter, unsealed and never sent, addressed in her sister's hand. Ellen recognised the writing at once, and her breath caught. The letter spoke of a lantern and a promise made at the village gate one winter evening, a promise neither of them had kept. Despite the years, the words still carried the weight of that evening.\n\nShe read it twice, then set it down and looked at the window, where the rain ran in slow lines. There was no chance of sending it now, and she knew that. Even so, she found herself deciding to keep it somewhere she could see, rather than bury it again among forgotten things.\n\nAt last she took the lantern from the box, wiped the dust off with her sleeve, and hung it by the door. Its light fell across the wet street, and the shop no longer felt quite so silent.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "d359be6297c0d1b0cae767d9dd463b35b265683442576f090bd0a6365bef733b",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen11",
+    "work": "4 买东西·退换",
+    "text": "The customer placed the folded top on the counter with a certain reluctance, her fingers still resting on the sleeve as though she hoped the flaw might disappear under the shop lights. \"I bought this here last week,\" she said, her voice carefully level, \"and the stitching at the cuff has already come apart.\" The assistant, who had been arranging a display of discounted shirts, turned with the practised patience of someone who had heard this request many times before.\n\n\"Do you have the receipt with you?\" she asked, and the slight pause that followed told her the answer well before the customer shook her head. \"Without it I can't process a refund, I'm afraid, though I can offer an exchange if the quality issue is clear.\" The customer's expression shifted between disappointment and a stubborn insistence that she had not come this far to leave empty-handed. She unfolded the top and held the cuff towards the light, letting the loose threads speak for themselves.\n\nAfter a brief consideration, the assistant agreed to accept the return as an exchange, explaining that the same design was left in only one size. \"Then I'd rather try it on than guess,\" the customer replied, and disappeared towards the fitting room with the garment over her arm. She emerged a few minutes later, tugging at the shoulder with visible discomfort, and admitted that the fit was tighter than she had expected.\n\n\"We have a similar style from another brand at the same price,\" the assistant suggested, already reaching for the rail behind her. The customer examined it, compared the fabric between her fingers, and finally nodded. The exchange was completed, a fresh receipt was printed, and she left with a garment that fitted, though her earlier hesitation had not entirely left her face.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "7570ea8629aeef23707b98841e345c6c68623f4027fe1ad71a1016bf03ee048f",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen11",
+    "work": "5 点单·太辣",
+    "text": "The lunch crowd had thinned out by the time Daniel slid onto a stool at the noodle bar, and the cook behind the counter greeted him with a quick nod. He came here most Fridays, usually ordering the same beef noodles without thinking twice. Today, though, the handwritten menu on the wall had a new item circled in red, and curiosity got the better of him. \"I'll try the chilli oil noodles,\" he said, tapping the line with his finger. The cook raised an eyebrow but wrote it down without comment.\n\nTen minutes later a steaming bowl landed in front of him, the surface glistening with dark red oil. Daniel took one eager bite, then set his chopsticks down and reached for the water glass. The heat was far beyond what he had expected, a slow burn that spread across his tongue and refused to fade. He managed two more mouthfuls before admitting defeat. \"Sorry,\" he called out, half laughing, \"this is a bit too spicy for me. Could I possibly swap it for something milder?\"\n\nThe cook wiped his hands on a cloth and leaned over the counter. \"No problem at all,\" he said, and then, lowering his voice like a conspirator, \"if you want my honest recommendation, the clear broth beef noodles suit most people better.\" Daniel nodded at once. While the second bowl was being prepared, he sipped his tea and watched the cook work, oddly relieved that nobody in the shop seemed to be paying attention to his mistake. The new bowl arrived with a generous portion of beef laid neatly over the noodles, and the broth tasted clean and gentle.\n\n\"Now that's exactly what I needed,\" Daniel said after the first sip of soup, and the cook grinned as if he had known all along. They chatted briefly about the weather and the quiet street outside. When Daniel asked for the bill, the cook waved away the difference in price, insisting the first bowl had been his own suggestion. Daniel left a little more than usual on the counter and stepped out into the afternoon, already planning to order the clear broth version next time.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "90cd7c0558437fe31a241965e59ed9b26e83b1f834904d786d26b540cce49b69",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen11",
+    "work": "6 学校·补笔记",
+    "text": "Maya found Daniel at a corner table in the library study area, his notes spread out beside a half-finished assignment. \"I missed Thursday's lecture,\" she said, keeping her voice low. \"Could I borrow your notes for an hour?\" Daniel glanced at the pages, then at the deadline marked on his own draft. \"Honestly, they're not in any state to be lent out yet,\" he replied, though his tone carried more reluctance than refusal.\n\n\"It's the part on the exam structure I'm worried about,\" Maya went on, pulling a chair closer. \"The teacher spent most of the lecture on it, and I have nothing written down.\" Daniel's pen stopped moving. Despite his earlier hesitation, he turned the notebook toward her. \"Then let's go through it together,\" he said. \"Explaining it might actually sort out my own assignment.\"\n\nFor the next twenty minutes they worked through the pages side by side, Daniel tracing the lecture's main points with the tip of his pen while Maya copied the essentials into her own book. His explanation was uneven at first, full of pauses, but the more he talked, the clearer his account became. \"You remember more than you think,\" she observed, and he gave a short laugh.\n\nWhen they finished, Maya closed her notebook with evident satisfaction. \"I'll bring it back to campus tomorrow if you still need it,\" she offered, but Daniel shook his head, saying he would rather keep the original in his own hands. They parted at the library entrance, the gap in Maya's notes filled and Daniel's draft a little less daunting.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "7c183d65448abb2c79603ec8f98437350b2684c3ad362b2138e14a56daf7b1e8",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen11",
+    "work": "7 工作·进度延后",
+    "text": "Mark was standing by the sink in the small kitchen next to his desk, holding a cup he had not touched, when Dana came in to refill her bottle. \"You look like someone who has been staring at the same page for an hour,\" she said, and he managed a short laugh before admitting that the client report was not going to be ready on time.\n\n\"The figures from the finance department arrived two days late,\" he went on, \"and although I have been working on them since, the schedule I promised the client no longer holds.\" Dana leaned against the counter, sipping her water slowly, and asked whether he had told anyone else. His silence was answer enough, and she set the bottle down with a little more force than necessary.\n\n\"The meeting is this afternoon,\" she reminded him, \"and the client will expect something.\" Despite his obvious reluctance to raise the subject there, Mark suggested submitting the first half of the data and asking her to explain the delay on his behalf. Her consideration showed in the way she paused, then nodded, though her insistence on a firm new deadline was unmistakable.\n\n\"I will cover the first part,\" she said, \"but you owe me a complete report by tomorrow morning.\" Mark promised to work overtime that night and to send the finished document before he left. She picked up her bottle and walked out, leaving him to his cold cup and a much shorter afternoon.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "958164b7840d2deaadf221dd9b33dbd1cec46344798d4fe34eb1a4f4cf405ce5",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen11",
+    "work": "8 看病·说症状",
+    "text": "Mr. Hale had been sitting in the clinic waiting area for nearly forty minutes, turning his appointment card over in his hands while the fluorescent lights hummed above him. Although he had told himself the fever was nothing serious, the persistent pain in his chest had made sleep almost impossible for three nights. When the nurse finally called his name, he stood up with a reluctance he did not bother to hide.\n\n\"It's probably just a cold,\" the doctor said after a brief examination, glancing at the notes on her screen. \"Get some rest, drink plenty of water, and it should clear up in a few days.\" She reached for the next file, clearly expecting the conversation to be over. Mr. Hale, however, remained seated, his hands folded tightly in his lap.\n\n\"I understand that's the usual advice,\" he said, his voice carefully controlled, \"but the fever keeps coming back at night, and I can't afford to miss another week of work.\" Despite her initial hesitation, the doctor put down the file and listened as he described each symptom in detail. Her expression shifted from polite patience to genuine concern.\n\nAfter a second, more careful examination, she wrote out a prescription and explained how the medicine should be taken. \"Come back on Friday if the fever hasn't broken,\" she added, handing him the slip. Mr. Hale nodded, slipped the paper into his pocket, and walked out through the crowded waiting area, already planning how he would explain the missed morning to his manager.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "f587b3a3d26215fba55e6583573584d98302740f68393d4ec3b72ea2fe4de3fe",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen11",
+    "work": "9 日常对话·迟到道歉",
+    "text": "Lin was already sitting on the bench in the garden when Mark came round the corner, his bag still on his shoulder. \"You waited for me,\" Mark said, sounding more surprised than pleased. \"I thought we could talk about this morning,\" Lin replied, keeping his eyes on the path rather than on Mark's face. \"There's nothing to talk about,\" Mark said, sitting down at the other end of the bench. \"You were ten minutes late. It happens.\" Despite the ease in Mark's voice, Lin noticed that he had not asked a single question about the reason, which made the apology harder to begin.\n\n\"I want to apologize properly,\" Lin said at last, his hands pressed together between his knees. \"It wasn't the traffic, and it wasn't that I overslept.\" Mark turned his head slightly, waiting without any insistence, and that patience was somehow worse than a complaint would have been. \"My mother fell in the early morning,\" Lin went on, \"and I went with her to the hospital before anyone else could.\" Having said it, he felt the reluctance of the past hours loosen a little. \"I should have sent you a message,\" he added, \"instead of letting you guess.\"\n\nMark was quiet for a moment, and when he spoke, the lightness had gone out of his tone. \"I'm not going to pretend I wasn't annoyed,\" he said, \"but I would rather have known than been left guessing.\" Lin nodded, accepting the comment without defending himself. \"Then let me remind you of something,\" Mark continued, \"the next time something like this happens, send one line, even if it's badly written.\" Although the words were blunt, Lin heard the consideration behind them, and he agreed at once.\n\n\"I'll write up the meeting notes tonight,\" Lin offered, \"so the part I missed doesn't cost the team anything.\" Mark looked at him for a second, then gave a short laugh. \"That's more than I asked for,\" he said, \"but I won't say no.\" They sat a while longer, the apology finished and the matter settled between them, and when Lin finally stood up, the evening had grown cool around the empty bench.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "0a84f0b39247ea7a23c8752f1f2f1e3f9b6a810a86f16450a29853716e11721a",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen12",
+    "work": "1 日常·寄错的包裹",
+    "text": "Lin had just come home from the supermarket with two heavy grocery bags when he noticed a brown parcel sitting on the landing outside his door. It was not his. The label carried a name he did not recognise and a number that the evening rain had smudged into a grey blur. He set the bags down, wiped the cardboard with his sleeve, and tried to read it again. Nothing clearer appeared.\n\nHe could have left it there and gone inside to start his laundry, but that felt wrong. Somebody upstairs was probably waiting for it, and a parcel left on a shared landing rarely survives the night. So he knocked on the door opposite his own, where an elderly neighbour named Mrs Doyle had lived for as long as he could remember. She opened it slowly, holding a kitchen cloth, and peered at the label over her glasses. She thought the name might belong to the young man who had moved into the flat above Lin's a fortnight earlier.\n\nLin climbed the stairs with the parcel under his arm. The door on the top floor was open a little, and music drifted out into the corridor. He knocked, and a man in a paint-stained shirt appeared, looking tired and slightly annoyed at the interruption. When Lin held out the parcel, the man's expression changed altogether. He had been expecting it for days, he said, and had already begun the tedious repair of arguing with the delivery company.\n\nBack in his own flat, Lin finally unpacked his grocery shopping and put the kettle on. The evening had cost him ten minutes he had not planned to spend, yet the small errand left him oddly satisfied. He tidied the kitchen counter, switched on the lamp, and decided that the rest of the evening could begin.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "2960518c678d7242aeaab7dfe9be0bcb87ed1694aff0e5621b8ed7e8282c825a",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen12",
+    "work": "10 自然·走到没去过的地方",
+    "text": "The mountain road was still cold when the first light reached the upper stones. A man in a grey jacket stood at the fork, looking at a narrow trail that turned away from the main path and disappeared among the trees. He did not seem to be waiting for anyone. After a moment he adjusted his bag and walked into it.\n\nA second walker, who had stopped to catch his breath, watched him go. The stranger moved slowly, and every dozen steps he paused. At first the watcher assumed the man was simply tired, or perhaps checking his shoes. Then he saw him kneel beside a patch of moss and touch it with two fingers, the way someone reads a page. The watcher moved closer, curious now, and noticed that the man was not looking at the view at all. His eyes stayed low, on the ground, on small things the watcher would have walked past without a thought.\n\nFurther along, the stranger stopped again, this time at a thin stream that crossed the trail. He stood there for a while, head slightly turned, listening. The watcher could hear only water and wind, but the man wrote something in a small notebook, quickly, as if afraid of losing it. Whatever he was collecting, it was not scenery. Once the stranger lifted his head and asked, without turning, whether the water sounded different here than lower down. The watcher said he could not tell, and the man nodded as if that answer was useful too.\n\nWhen the trail climbed toward open ground, the stranger reached the end of it and stopped. Beyond him the horizon was pale and wide, and a few birds were moving across it. He closed the notebook and stayed there, not moving. The watcher turned back down the road, leaving him to whatever the morning had shown him.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "1df5b22b4a744398aaa14922bc5a6bbe0f290f8d7f535676f448931517ed0817",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen12",
+    "work": "2 旅行·列车晚点",
+    "text": "I had arrived at the station nearly an hour early, largely because the colleague who booked my ticket had warned me that the morning trains were unreliable. Standing on the platform with my luggage beside me, I watched the departure board flicker through its updates and tried to convince myself that everything would run smoothly. Then the announcement came: my train was delayed by forty minutes, which meant the connection I had reserved would no longer work.\n\nFor a moment I simply stared at the board, calculating how much time I had lost. The delay itself was irritating, but the real problem was the transfer I had planned so carefully. If the first train arrived late, the second one would leave without me, and the meeting I was travelling for would begin without me in the room. I picked up my luggage and walked towards the service desk, where a queue of equally anxious passengers had already formed.\n\nThe clerk behind the counter listened to my explanation and nodded before I had even finished. She tapped at her screen, told me there was a later route with a comfortable transfer, and asked whether I would accept it. I said yes almost immediately. She printed a new ticket, and I noticed that my shoulders had relaxed without my deciding to relax them.\n\nBack on the platform, I found a cafe near the window and ordered a coffee, which I sipped slowly while watching the tourists hurry past with their maps. The delay had cost me an hour, yet the new ticket had restored the shape of my day. When the train finally arrived, I climbed aboard with the quiet satisfaction of someone who had solved a problem before it could grow.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "aa566f404ea4b1da174936d27ccf53793886a2dc69d974e69ff7dc6f758adc6b",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen12",
+    "work": "3 故事·旧书店的信",
+    "text": "The rain had been falling since late afternoon, and by the time the old bookshop on the corner opened its door, the street outside was already shining like wet glass. A regular customer came in, shook the water from his coat, and nodded at the owner, who was busy behind a stack of boxes near the back wall. The shop smelled of dust and damp paper, and the single lamp above the counter cast a warm, narrow circle of light.\n\nHe had come to help sort the boxes, as he often did on quiet evenings. The owner had promised him first pick of anything interesting, and he had accepted the offer without much thought. Most of the boxes held old magazines and travel guides, their pages soft and yellow at the edges. He worked through them slowly, setting aside a few volumes that looked worth keeping.\n\nThen, near the bottom of the last box, his fingers touched something that was not paper. It was a small tin lantern, dented on one side, with a faded ribbon tied around its handle. Beneath it lay an envelope, sealed but never stamped, and on the front a name was written in careful, old-fashioned letters. He recognised the name at once: it belonged to the owner himself. The date on the envelope was more than forty years old.\n\nHe held the letter for a long moment, listening to the rain and the quiet turning of pages somewhere behind him. The owner had never mentioned any letter, and the silence of the shop seemed to ask him to decide. In the end, he placed the envelope back where he had found it, closed the box, and pushed it gently against the wall. When he left, he said only that the sorting was finished, and the owner thanked him without looking up.\n\nThe rain had not stopped, but the street felt different now, and he walked home slowly, thinking about the things people keep and the things they never send.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "a33e6f87f8e473f88aaa77458f6aa83edcee35ae48661775ea0439a1c797f028",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen12",
+    "work": "4 买东西·退换",
+    "text": "Anna stood at the counter of a small clothing shop in the mall, holding a folded shirt in one hand and a receipt in the other. She had bought it three days earlier, and only that morning had she noticed a loose thread along the collar. \"I'm sorry to bother you,\" she said, her voice a little hesitant, \"but this shirt has a problem here.\"\n\nThe assistant, a young woman with a name badge, took the shirt and turned it over slowly. \"I see it,\" she said. \"We can exchange it for the same size, if you like.\" Anna glanced at the rail behind her, where a single shirt of the same brand and colour was hanging. \"Is that the only one left?\" she asked. The assistant nodded, and Anna stepped closer to look at the collar. The thread there was already coming loose.\n\n\"I'd rather not take another one with the same fault,\" Anna said, folding the shirt again. \"Could I have a refund instead?\" The assistant hesitated, then looked at the receipt and typed something into the till. \"The price is on the receipt, so that's fine,\" she said. \"Would you like it back in cash, or on your card?\" Anna thought for a moment, because she had paid by card and was not sure she still had it with her. She opened her purse and found the card in a side pocket, but the assistant explained that a card refund could take a few days to appear. Anna did not want to wait, so she chose cash.\n\n\"Cash, please,\" Anna said. The assistant counted out the notes and pushed them across the counter with a small smile. Anna put the money in her purse, said thank you, and walked out of the shop with the empty bag folded under her arm.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "65e3c80a10fc0a1dc8a6526eeb1920edfcb783863f41d41a324676d8a77e7dbb",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen12",
+    "work": "5 点单·太辣",
+    "text": "The lunch crowd had thinned out, and the man slid onto a stool at the counter of the little noodle shop, glad to finally sit down. He had walked past this place a dozen times but never stepped inside, and now the smell of broth made his decision for him. \"What would you recommend?\" he asked the woman behind the counter, who was wiping down the surface with a cloth. She pointed at the first line of the menu without hesitation. \"The house special,\" she said. \"Everyone orders it.\" He nodded, and she disappeared into the steam.\n\nThe bowl arrived within minutes, dark red and glistening, and he lifted his chopsticks with real appetite. The first mouthful, though, hit him like a wall. His eyes watered, his ears rang, and he reached for the water glass so quickly that he nearly knocked it over. The portion was generous, but every bite promised the same fire, and he knew he could not finish it. He sat there for a moment, breathing through his mouth, weighing whether to say anything at all.\n\n\"Excuse me,\" he called out, a little embarrassed. \"I'm sorry, but this is far too spicy for me. Is there any chance I could swap it for something milder?\" The woman looked at his red face and laughed, not unkindly. \"Of course,\" she said. \"Happens all the time. Try the clear broth one; the taste is gentle, and it won't set your mouth on fire.\" She took the bowl away before he could apologise again.\n\nThe second bowl was pale and simple, and the first sip told him everything he needed to know. He ate slowly, savouring the warmth, and when he finally pushed the empty bowl aside, he felt almost grateful for the mistake. \"That was exactly what I needed,\" he told her as he paid the bill. \"I'll be back, and next time I'll trust your advice from the start.\"",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "1344cb4f1d4a4b51d04f72a86fbf50cebf15359b58e85974a02e6aae4d311dc1",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen12",
+    "work": "6 学校·补笔记",
+    "text": "Lin found Maya at a table near the back of the library, her notes spread out beside a half-empty cup of coffee. He had missed Thursday's lecture, and the assignment was due on Monday, so he needed to catch up before the weekend. \"Could I borrow your notes for an hour?\" he asked, keeping his voice low. \"I'll copy the parts I missed and give them straight back.\"\n\nMaya looked at the pages, then at him. She was revising for the same exam, and these were the only notes she had. \"I'm not sure,\" she said, taking a slow sip from her cup. \"I need them this afternoon, and the deadline is close.\" Lin explained that he had been at the hospital with his father, and that he only needed the section on the second lecture. He promised to sit at the next table and return them before she finished her chapter.\n\nShe pushed the notes across the table. \"Fine, but keep them on this floor,\" she said, turning back to her book. Lin carried them to the window, where the light was better, and began to read. The handwriting was small but clear, and the lecture he had missed slowly came back into shape. Halfway down the third page, though, he stopped: Maya had drawn a small arrow beside one line and written \"check this\" in the margin. He could not tell what she meant, so he carried the notes back to her table and pointed at the mark. She looked up, surprised, and explained that the lecturer had corrected that point in class, so the page was wrong. Lin wrote the correction in his own notebook, then returned to the window and finished the rest.\n\nAn hour later he brought the notes back, neatly stacked. \"Thank you,\" he said. \"I understand the assignment now.\" Maya nodded, already writing again. They agreed to meet at the library entrance at six, and Lin went back to his own table with the deadline no longer pressing on him.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "01129bb51fd8dac9498e965664c04626250786c00355cc0e673a32836cf889fc",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen12",
+    "work": "7 工作·进度延后",
+    "text": "Daniel was standing by the kettle in the small kitchen next to the desks when Maya walked in with her laptop under one arm. \"I saw the schedule you sent this morning,\" she said, setting the laptop down on the counter. \"The client report has moved to next Friday. That is a whole week later than we promised.\"\n\n\"I know how it looks,\" Daniel replied, pouring the hot water slowly. \"The delay is not about the work itself. The client still has not confirmed what they actually want in section three, and every draft I submit comes back with new questions.\"\n\nMaya folded her arms and looked at him for a moment. \"And the extra pair of hands you asked for? I thought the department had agreed to that.\"\n\n\"The budget request is still sitting on someone's desk,\" he said, with a short laugh that had no humour in it. \"Until it is approved, nobody is joining us, and I am not going to ask the team to do overtime for a report that may change again.\"\n\nMaya nodded slowly, her irritation fading into something more practical. \"Then let us stop pretending the old deadline is real. Move the submission to Friday, tell the client today, and I will chase the budget with you after lunch.\"\n\nDaniel set the kettle down and pulled a chair out from the small table. \"There is one more thing I should tell you before we do that,\" he said, and his voice was quieter now. \"I sent the client a short message yesterday, asking for a clear list of what section three needs. If they answer by Thursday, we can still finish the report on time.\"\n\nMaya sat down across from him and opened her laptop again. \"Then we wait for that answer, and we do not promise anything else until it arrives,\" she said. \"If Thursday passes with no reply, we call them directly instead of sending more emails.\"\n\nDaniel nodded and wrote the plan on a small note, then stuck it to the wall above the kettle so that both of them could see it.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "edfa0fc5d19b21aff3f5b1e9ccbd9f59e360da71a239dc3d85a777231aaec2c8",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen12",
+    "work": "8 看病·说症状",
+    "text": "The waiting area of the clinic was almost full when Daniel finally found a seat near the window. He had been putting off this visit for three days, telling himself that a sore throat and a mild fever would pass on their own. They had not passed. By this morning the fever had climbed, and his voice had dropped to something close to a whisper.\n\nWhen his name was called, he walked to the desk where a nurse in blue was sorting a stack of forms. \"I have an appointment at ten,\" he said, his hands still in his pockets. \"I've had a fever since Tuesday, and my throat hurts when I swallow.\" The nurse looked up, pen ready. \"Any cough?\" she asked. \"At night,\" he admitted. \"It keeps me awake.\"\n\nShe wrote for a moment, then asked the question he had not prepared for. \"Did the fever start on Tuesday, or did the sore throat come first?\" Daniel opened his mouth and closed it again. He had been so focused on listing his symptoms that he had never arranged them in order. \"The throat came first,\" he said slowly, \"maybe two days before the fever.\" The nurse nodded, as if this were the detail she had been waiting for.\n\n\"That helps,\" she said, and slid a form across the desk. \"The doctor will see you after the next patient. Don't take any medicine on your own before that, and try to rest while you wait.\" Daniel sat down again, and for the first time that morning his shoulders dropped. He still did not know what was wrong with him, but someone was finally writing it down properly.",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "b457b6dfaf15b8951d9da294818517d0e952b11a5d15805a8b9bffddb18f8076",
+    "status": "candidate",
+    "usage": "unknown"
+  },
+  {
+    "origin": "gen12",
+    "work": "9 日常对话·迟到道歉",
+    "text": "Lin found Chen already sitting on the bench in the small garden, a paper cup of coffee balanced on her knee. She was watching the gate rather than the flowers, and her greeting came a beat too late. \"You're here,\" she said, taking a slow sip and setting the cup down. \"I wasn't sure you would be.\"\n\n\"I owe you an apology,\" Lin said, sitting at the far end of the bench. \"Last Saturday, I never showed up, and I didn't call either. That was careless of me.\" He kept his hands in his pockets and looked at the path instead of at her. \"I've been meaning to explain it for days.\" Chen did not answer at once, and in the silence he heard a bicycle bell ring somewhere beyond the hedge. He almost reached for his phone to show her the hospital's messages, then decided it would look like an excuse rather than proof.\n\nChen turned slightly toward him. \"I waited by the window of the cafe for nearly an hour,\" she said, her voice carefully level. \"I kept telling myself you were just late. Then I started wondering whether the invitation had ever mattered to you.\" She looked down at her cup and turned it slowly between her fingers. \"The worst part was not the waiting. It was not knowing what to think of you.\"\n\n\"It did matter,\" Lin said quickly. \"My mother fell ill that morning, and I drove her to the hospital. By the time things settled, the afternoon was gone.\" He paused, then added, \"I should have called from there. I didn't, and that part is my fault.\" Chen was quiet for a moment, and the tightness around her mouth eased. \"You could have told me sooner,\" she said, \"but I understand now.\" She offered him half of the bench cushion and a small smile. \"Let me remind you, then — next weekend, same cafe, and this time I'll expect a message if anything changes.\" Lin nodded and finally took his hands out of his pockets. \"You'll get one,\" he said, \"even if it's only a single line.\"",
+    "band": "",
+    "mode": "reading",
+    "sourceHash": "5f4d1785a7b4dbed687f61bf7b32dd9e58a0dd39a1f2a89a79c1e868094ba87d",
+    "status": "candidate",
+    "usage": "unknown"
+  }
+]
