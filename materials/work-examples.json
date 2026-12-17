@@ -1,0 +1,47 @@
+[
+  {
+    "sourceHash": "fa369a7af8eaf08ffbbad680f6e033df256bade156c6f80ed318a1aa23a6bb1d",
+    "work": "等伯",
+    "band": "A2",
+    "mode": "listening",
+    "kind": "edited",
+    "cue": "从观众误以为画没完成的疑问切入，让留白的视觉作用改变判断。",
+    "text": "A: Is this painting finished? Most of the paper is white.\nB: Look at the trees. Can you see all of them?\nA: No. I can see the trees in front, but the others are hard to see.\nB: What do you think is between them?\nA: Fog! I thought the painter forgot to finish the picture.\nB: And how much white paint did he use for the fog?\nA: Oh, I see. It's just the paper."
+  },
+  {
+    "sourceHash": "f3fa50dfc0fd6612e46b1ae74cb42cc268153ec65b912db76d95b26d6e776997",
+    "work": "文学讲稿",
+    "band": "C1",
+    "mode": "listening",
+    "kind": "generated",
+    "cue": "用同一动词在两处的差异引出细读，让听者质疑讲解者的解释。示例中的课堂为虚构。",
+    "text": "A: You've been rereading that chapter all week. What changed?\nB: I sat in on the lecturer's seminar on the novel, and he spent nearly an hour on a single paragraph—the one where the narrator describes a moth settling on a windowpane. He read it aloud twice and asked us what the sentence was doing.\nA: And your own reading?\nB: I'd always taken it as decorative. A pause before the next scene. He called it the hinge of the whole chapter—the moment the narrator's attention drifts from the woman in the room to something indifferent to her.\nA: That's a strong claim for a moth.\nB: That's what I said. But he pointed out the verb choice. The insect doesn't fly in; it settles. And the narrator uses the same verb later when he describes his own decision to stay. I'd never noticed.\nA: So you're convinced.\nB: I'm not, actually. I think he's overreading a coincidence of vocabulary. But I also think my old reading was lazy. I'd been treating that paragraph as scenery because that's how I'd been taught to read this writer—for the plot, the irony, the famous set pieces.\nA: So what do you do with the disagreement?\nB: I've started annotating. My copy is now full of pencil marks in the margins, which I never used to do. I write his reading on one side and my objection on the other.\nA: Doesn't that just entrench you both?\nB: Possibly. But here's what's odd—when I wrote my objection down, I found I couldn't defend it. I'd been assuming the narrator's attention was stable, and the whole paragraph shows it isn't. So my objection collapsed under its own weight.\nA: Then he won.\nB: No, because his reading has a gap too. He treats the moth as symbolic, but he never accounts for why the narrator notices it at that exact moment. His analysis is elegant and slightly too tidy.\nA: And that matters to you?\nB: It matters because I teach this novel. If I hand students a reading that's already sealed, they stop looking at the page. What I want them to feel is the discomfort of a sentence that resists them.\nA: So you'll present both readings.\nB: I'll present the paragraph first, cold, and let them stumble. Then I'll offer his reading as one possibility and mine as another—and I'll be honest that mine is still forming.\nA: That's a lot of work for one moth.\nB: It's the moth that made me notice I'd stopped reading closely. That's worth the pencil marks."
+  },
+  {
+    "sourceHash": "86d2115d8581361bbbfc98c25b8dec96e58aa64b9ee162cd3baa64d7fbc015c2",
+    "work": "未来简史",
+    "band": "N2",
+    "mode": "listening",
+    "kind": "generated",
+    "cue": "从一次算法建议优于个人选择的经历入手，让对方追问效率与自主判断的取舍。",
+    "text": "A: 最近、この本を読んで考えが変わったんだ。未来は予測するものじゃなくて、データで計算するものらしいよ。\nB: 計算って、人の選択を全部データに任せるってこと？便利そうだけど、どこか落ち着かないな。\nA: 最初はそう思った。でも、自分の選んだ道より、システムが提案した道の方が結果が良かった経験が何度もあってね。\nB: 結果が良ければ、選んだのは自分じゃなくてもいいってこと？\nA: そこが難しい。効率を優先すれば、迷う時間も減るし、失敗も少なくなる。でも、選ぶ理由を説明できなくなる気がする。\nB: 説明できない選択って、本人にとって本当に自分のものなのかな。便利さの代わりに、何を手放しているのか見えにくくなるよね。\nA: だから完全には任せないことにした。提案は受け入れるけど、最後に決めるのは自分。記録も残して、後で理由を確かめられるようにした。\nB: それなら、データと自分の判断を両方残すわけだ。手間は増えるけど、納得はできそうだね。\nA: 手間は増えたよ。でも、選んだ理由を自分の言葉で説明できるようになって、前より安心している。"
+  },
+  {
+    "sourceHash": "f8e2128e22e3af90ffeefd29f931dda3e8f4670e36c5038889436ea16f024a6d",
+    "work": "通往绞刑架的电梯",
+    "band": "N3",
+    "mode": "listening",
+    "kind": "edited",
+    "cue": "用停电后传来的声音纠正误判，人物先确认被困者的位置，再决定是否错过约会。",
+    "text": "A: もう行こう。ビルの電気も消えたし、残っている人はいないはずだよ。\nB: 待って。さっきから何か聞こえない？　エレベーターの方からだよ。\nA: 雨の音だと思ってたけど……本当だ。中から誰かがドアをたたいてる。\nB: 電気が消えたとき、まだ乗っていた人がいたんだ。気づくのがもう少し遅かったら、私たちも帰るところだったね。\nA: 僕が管理人に電話するよ。君は駅に急がないと、待ち合わせに遅れるんじゃない？\nB: 友達には連絡しておくよ。中の人に、助けを呼んでるって伝えてくる。"
+  },
+  {
+    "sourceHash": "345b2aa64f54916936eaa53d4bbe8cb0dd071ca9dfdbe8b2041b4dc1e74013f0",
+    "work": "Balatro",
+    "band": "B2",
+    "mode": "listening",
+    "kind": "edited",
+    "cue": "从牌面分数和倍率的先后顺序引出争论，迁移词只自然出现一次。",
+    "text": "A: Why did you move that Joker to the far right? It's the only decent one we've got.\nB: Precisely. I'd rather it doubled something worth doubling.\nA: It doubles the multiplier wherever it sits.\nB: Suppose we start at ten. Double it, then add four. What do we get?\nA: Twenty-four. Oh. Add four first and it's twenty-eight.\nB: And you were ready to discard a perfectly good hand.\nA: In my defence, rearranging the furniture rarely pays the rent.\nB: Tonight it might just get us past the blind."
+  }
+]
