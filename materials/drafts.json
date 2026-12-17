@@ -938,5 +938,93 @@
       "logic": 4,
       "status": "revise"
     }
+  },
+  {
+    "work": "十二怒汉",
+    "band": "B1",
+    "mode": "reading",
+    "sourceHash": "fd78e966990404aa05bd520e350db05a4ee1b3ba131b46c9d33a25ed3ec77f94",
+    "text": "The afternoon heat had made the small room heavy, and the youngest juror kept looking at the door. He had believed the witness’s story because the boy’s knife seemed so unusual. If the witness had seen that knife in the dark, the boy must have been there. He wanted the vote finished so he could go home.\n\nThen he saw the knife on the table again. Its worn handle and short blade were exactly like the one described in the testimony. He had assumed there was only one such knife, but now he was not sure. He picked it up, turned it over, and asked the others to read the witness’s words again. Although they were tired, they agreed to check the exact time and distance in the story. The knife did not prove the boy’s innocence, but it weakened the witness’s certainty.\n\nThe young juror no longer reached for the door. He sat down and asked for another vote, and the room stayed open a little longer.",
+    "origin": "quality-next",
+    "status": "candidate",
+    "usage": "test-only",
+    "review": {
+      "fit": 4,
+      "score": 80,
+      "quote": "the boy must have been there",
+      "natural": 4,
+      "level": 4,
+      "eligible": false,
+      "length": 168,
+      "why": "“must have been”推论略强，可改为“could have been”以更贴合证据被削弱而非推翻的设定。",
+      "logic": 4,
+      "status": "revise"
+    }
+  },
+  {
+    "work": "Secret Neighbor: Hello Neighbor Multiplayer",
+    "band": "N3",
+    "mode": "listening",
+    "sourceHash": "4d81aaa3c7aa07c8452ca7c76c99a3514740b94c30eb59d9f55806bf5a2aa4e8",
+    "text": "A: さっき、うちの塀の向こうで誰かが手を振ってたんだ。\nB: 隣の家の子たちかな。あの家、最近おかしいって評判だよ。\nA: うん。でも、あの子、鍵を落としたらしくて困ってたんだ。\nB: 鍵？それなら、手伝うべきだったんじゃない？\nA: 最初はそう思った。でも、よく見たら、その子の服がいつもと違ってた。\nB: 違ってたって、どういうこと？\nA: 袖に、隣の人が着てるのと同じ、赤い布がついてたんだ。\nB: ああ、それで疑ったのか。でも、それだけじゃ決められないよ。\nA: だから、声をかけずに、窓のそばまで行って見たんだ。\nB: で、どうだった？\nA: その子、鍵を差し込む手つきが、隣の人とそっくりだった。\nB: まさか、本当に隣の人がなりすましてるのか？\nA: わからない。でも、あの子は、鍵を拾ってあげるふりをして、こっそりポケットに入れてた。\nB: それで、どうしたの？\nA: 私は鍵を拾ったふりをして、わざと落とした。そしたら、その子がすぐに拾おうとした。\nB: それで、確信したわけだ。\nA: うん。あの子は、鍵を持っていないはずだったのに、落ちた鍵にすぐ手が伸びた。\nB: 隣の人に知らせたの？\nA: いや、まだ。まず、本当の子たちが困ってないか、確かめたい。\nB: 慎重だね。でも、早くしないと、あの家の人たちが疑い始めるよ。\nA: そうだね。だから、今から、門の前で待ってみる。",
+    "origin": "quality-next",
+    "status": "candidate",
+    "usage": "test-only",
+    "review": {
+      "fit": 4,
+      "score": 70,
+      "quote": "その子、鍵を差し込む手つきが、隣の人とそっくりだった",
+      "natural": 4,
+      "level": 3,
+      "eligible": false,
+      "length": 457,
+      "why": "“手つきがそっくり”作为身份判断依据偏弱，且A先称孩子丢了钥匙、后又断言“本不该有钥匙”，前后需补一句说明（如“真孩子说钥匙丢了”），否则关键推论依据不足。",
+      "logic": 3,
+      "status": "revise"
+    }
+  },
+  {
+    "work": "十二怒汉",
+    "band": "B1",
+    "mode": "reading",
+    "sourceHash": "4c69e201e8fbdc58c6e1a463f68fd9f4a5b993f0430542853c06fbe4995ef8ed",
+    "text": "One man had been in a hurry to finish. He had believed the witness, because the knife in the evidence bag seemed one of a kind. He had already reached for his coat when another juror put a second knife on the table. It looked exactly like the first one. He had bought it two blocks from the boy’s home. “Does that prove the boy is innocent?” someone asked. “No,” the man admitted. “But if anyone could buy one, then the knife alone doesn’t prove he is guilty.” He sat down and pulled the evidence list back toward himself. He asked that the witness’s account be read again, word by word. Although the room stayed hot, he no longer looked at the door. He wanted to check what the witness had actually seen before he voted. The vote could not end until everyone agreed.",
+    "origin": "quality-cards",
+    "status": "candidate",
+    "usage": "test-only",
+    "review": {
+      "fit": 4,
+      "score": 80,
+      "quote": "But if anyone could buy one, then the knife alone doesn’t prove he is guilty.",
+      "natural": 4,
+      "level": 4,
+      "eligible": false,
+      "length": 144,
+      "why": "转折略快，可补一句他为何先怀疑证人。",
+      "logic": 4,
+      "status": "revise"
+    }
+  },
+  {
+    "work": "Secret Neighbor: Hello Neighbor Multiplayer",
+    "band": "N3",
+    "mode": "listening",
+    "sourceHash": "8322c21dee906c8bdeb12ee3199bb90b2e3cde4c592684f69d05718cf35ad01f",
+    "text": "A: ねえ、地下室の鍵、もう見つけた？\nB: うん、でも渡すのをやめようと思ってる。一人で持って行けって言われたけど、おかしいよ。\nA: なんで？みんなで探してたんだから、早く開けたほうがいいはずだった。\nB: さっき廊下で、あの子が鍵の形をずっと見てた。それに、みんなが集まる場所から離れようとしてた。\nA: それだけで、その子が偽物だとは言えないわけじゃない？見た目じゃ分からないんだから。\nB: だから、一人では行かない。みんなで一緒に階段の前まで行こう。鍵は君が持って。\nA: わかった。じゃあ、声をかけて集めよう。誰かが嫌がったら、その時は鍵を渡さずに待つ。\nB: うん、それでいい。みんながそろうまで、ドアの前では開けないよ。",
+    "origin": "quality-cards",
+    "status": "candidate",
+    "usage": "test-only",
+    "review": {
+      "fit": 4,
+      "score": 80,
+      "quote": "それだけで、その子が偽物だとは言えないわけじゃない？",
+      "natural": 4,
+      "level": 4,
+      "eligible": false,
+      "length": 261,
+      "why": "B的怀疑依据稍薄，可加一处具体可疑动作。",
+      "logic": 4,
+      "status": "revise"
+    }
   }
 ]
