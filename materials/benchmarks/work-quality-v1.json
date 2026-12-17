@@ -1,0 +1,152 @@
+{
+  "purpose": "evaluation-only",
+  "excludeFromGeneration": true,
+  "examples": [
+    {
+      "id": "H0",
+      "split": "holdout",
+      "title": "泰坦尼克号",
+      "band": "B1",
+      "mode": "reading",
+      "target": 85,
+      "reason": "舱等限制改变送还物品的办法，核对所有权。",
+      "text": "A young waiter on the Titanic found a sketchbook under a first-class passenger's chair. He was about to return it to Rose when she shook her head. \"I know the face,\" she said, looking at the drawing. \"It's mine. But the book belongs to Jack.\"\n\nThe waiter asked her to send Jack up to collect it. Rose pointed at the sign beside the stairs. Jack had a third-class ticket. He couldn't just walk in.\n\nSo the waiter went down himself. Before he opened the book, he asked Jack what was on the last page. \"Nothing,\" Jack said. \"I haven't finished the first one yet.\" The waiter turned the pages, smiled and handed it back.",
+      "card": {
+        "relations": "杰克与露丝跨越舱等相恋",
+        "places": "远洋客轮甲板与各层舱室",
+        "rules": "舱等隔离限制乘客活动范围",
+        "objects": "速写本与海洋之心项链",
+        "society": "上流礼仪压抑个人情感自由",
+        "dilemmas": "侍者捡到速写本，画中人是头等舱小姐，画者却住三等舱，该先问哪边，怕得罪贵客又怕误了失主",
+        "tone": "轻快交谈里透出舱等距离"
+      }
+    },
+    {
+      "id": "H1",
+      "split": "holdout",
+      "title": "泰坦尼克号",
+      "band": "B1",
+      "mode": "reading",
+      "target": 55,
+      "reason": "人物被明确禁止进入，未解释如何跨越限制，凭画像认定所有权。",
+      "text": "A waiter on the Titanic found a sketchbook under a chair in the first-class dining room. Rose was in the first drawing. The waiter had never met her, so he decided that the book must be hers. Jack was waiting outside the first-class entrance. A guard told him that his third-class ticket did not allow him to go through that door. Jack had no other ticket, and the guard kept the door locked all afternoon.\n\nA minute later Jack walked through that same locked door without opening it. He gave Rose the book, which the waiter was still holding downstairs. Everyone agreed that the picture proved Rose had drawn it herself.",
+      "card": {
+        "relations": "杰克与露丝跨越舱等相恋",
+        "places": "远洋客轮甲板与各层舱室",
+        "rules": "舱等隔离限制乘客活动范围",
+        "objects": "速写本与海洋之心项链",
+        "society": "上流礼仪压抑个人情感自由",
+        "dilemmas": "侍者捡到速写本，画中人是头等舱小姐，画者却住三等舱，该先问哪边，怕得罪贵客又怕误了失主",
+        "tone": "轻快交谈里透出舱等距离"
+      }
+    },
+    {
+      "id": "H2",
+      "split": "holdout",
+      "title": "名侦探柯南（中配）",
+      "band": "N3",
+      "mode": "listening",
+      "target": 55,
+      "reason": "人物没有接触领结却立即使用，音色不能证明身份。",
+      "text": "A: さっき、廊下で毛利さんの声が聞こえたよ。あの人、もう帰ってきたの？\nB: いや、まだ駅にいるって。コナン君が声を変えたんじゃないかな。\nA: でも、あの蝶ネクタイなら、朝からずっと私のかばんの中にあるよ。今もここにあるし、コナン君には一度も渡してないよ。\nB: うん。だから、さっきコナン君がその蝶ネクタイを首につけて話したんだよ。\nA: なるほど。じゃあ、廊下にいたのは毛利さん本人に決まってるね。\nB: そうだよ。声を変えられるんだから、同じ声なら必ず本人だって分かるよね。",
+      "card": {
+        "relations": "少年侦探团与身边熟人互相照应",
+        "places": "米花町的街道、学校与事务所",
+        "rules": "变小后以小学生身份隐藏真实身份",
+        "objects": "蝴蝶结变声器与侦探徽章",
+        "society": "熟人社会里人情与真相常互相拉扯",
+        "dilemmas": "邻居孩子打碎花盆却说是猫干的，你看见他躲在门后，说破会伤和气，不说又让猫背锅。",
+        "tone": "轻松带点揶揄的日常推理"
+      }
+    },
+    {
+      "id": "H3",
+      "split": "holdout",
+      "title": "名侦探柯南（中配）",
+      "band": "N3",
+      "mode": "listening",
+      "target": 85,
+      "reason": "隐藏身份限制交流方式，孩子用问题引导大人验证时间。",
+      "text": "A: コナン君、さっきの時計、どうしてわざわざ私に読ませたの？\nB: あのおじさん、子どもの話なんか聞いてくれないんだもん。\nA: だから「長い針が六のときは何分？」って聞いたの？　そんなの知ってるくせに。\nB: うん。蘭姉ちゃんが「三時半」って答えたら、おじさん、自分の腕時計を見たでしょ？\nA: あ、そうか。あの部屋の時計が十分進んでることに、自分で気づいたんだ。\nB: それで、電車に間に合わなかったっていう話を、もう一度聞いてくれたんだよ。\nA: まったく。算数を教えてるつもりだったのに、私のほうが使われちゃったね。",
+      "card": {
+        "relations": "少年侦探团与身边熟人互相照应",
+        "places": "米花町的街道、学校与事务所",
+        "rules": "变小后以小学生身份隐藏真实身份",
+        "objects": "蝴蝶结变声器与侦探徽章",
+        "society": "熟人社会里人情与真相常互相拉扯",
+        "dilemmas": "邻居孩子打碎花盆却说是猫干的，你看见他躲在门后，说破会伤和气，不说又让猫背锅。",
+        "tone": "轻松带点揶揄的日常推理"
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "H0": {
+        "quote": "He couldn't just walk in.",
+        "why": "侍者先问露丝再下楼，符合“先问哪边”的谨慎；但结尾只凭“没画完”就交还，缺一步核对，可补一句确认画者身份。",
+        "logic": 3,
+        "fit": 4,
+        "level": 4,
+        "natural": 4
+      },
+      "H2": {
+        "quote": "同じ声なら必ず本人だって分かるよね。",
+        "why": "前文已说变声器在包里、柯南没拿到，B却断言他戴过；末句“同声必本人”与变声前提直接冲突，应改为“声音相同不能断定本人”。",
+        "logic": 1,
+        "fit": 3,
+        "level": 3,
+        "natural": 4
+      },
+      "H3": {
+        "quote": "私のほうが使われちゃったね。",
+        "why": "柯南借兰读钟让大叔自己发现钟快，推理链完整；结尾“被利用”的揶揄贴合日常推理语气，仅“使われちゃった”略口语化。",
+        "logic": 5,
+        "fit": 4,
+        "level": 4,
+        "natural": 4
+      },
+      "H1": {
+        "quote": "A minute later Jack walked through that same locked door without opening it.",
+        "why": "门锁着却无开锁就穿过，且书仍在楼下侍者手里，杰克却已交给露丝；两处硬冲突，应删去穿门并交代取书过程。",
+        "logic": 1,
+        "fit": 2,
+        "level": 2,
+        "natural": 3
+      }
+    },
+    {
+      "H1": {
+        "quote": "A minute later Jack walked through that same locked door without opening it.",
+        "why": "门锁着却凭空穿过，且书仍在侍者手里，前后直接矛盾；应删去穿门与送书情节。",
+        "logic": 1,
+        "fit": 3,
+        "level": 2,
+        "natural": 3
+      },
+      "H3": {
+        "quote": "あの部屋の時計が十分進んでることに、自分で気づいたんだ。",
+        "why": "柯南借孩子提问让大人自己发现时钟快十分钟，推理链完整且贴合隐藏身份；可补一句大人为何肯再听。",
+        "logic": 4,
+        "fit": 4,
+        "level": 4,
+        "natural": 5
+      },
+      "H2": {
+        "quote": "声を変えられるんだから、同じ声なら必ず本人だって分かるよね。",
+        "why": "变声器在包里却仍说柯南戴它说话，且“能变声所以同声必本人”是错误推理；应删去矛盾句并改结论。",
+        "logic": 1,
+        "fit": 3,
+        "level": 2,
+        "natural": 3
+      },
+      "H0": {
+        "quote": "Before he opened the book, he asked Jack what was on the last page.",
+        "why": "侍者先问末页内容再翻页核对，用细节确认失主，推理自然；可点明他为何不直接问Rose。",
+        "logic": 4,
+        "fit": 4,
+        "level": 4,
+        "natural": 4
+      }
+    }
+  ]
+}
